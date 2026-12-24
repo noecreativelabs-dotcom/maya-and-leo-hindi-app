@@ -3,7 +3,7 @@
   "series": {
     "id": "maya-and-leo-learn-marathi",
     "title_en": "Maya and Leo Learn Marathi",
-    "title_mr": "माया आणि लिओ मराठी शिकतात",
+    "title_mr": "माया और लिओ हिंदी सीखते हैं",
     "book_number": 1,
     "next_book_slug": "hindi-02-journey-to-school",
     "next_book_title_en": "Journey to School",
@@ -213,7 +213,7 @@
             "ry": 27
           },
           "bubble": {
-            "mr": "उठा!",
+            "mr": "उठो!",
             "en": "Wake up!",
             "x": 24,
             "y": 10
@@ -692,7 +692,7 @@
             "ry": 16
           },
           "bubble": {
-            "mr": "अरेरे!",
+            "mr": "अरे!",
             "en": "Oh no!",
             "x": 83,
             "y": 10
@@ -877,7 +877,7 @@
             "ry": 22
           },
           "bubble": {
-            "mr": "मोजा कुठे आहे?",
+            "mr": "मेरा मोज़ा कहाँ है?",
             "en": "Where is my sock?",
             "x": 63,
             "y": 14
@@ -2095,7 +2095,7 @@
             "ry": 23
           },
           "bubble": {
-            "mr": "चला!",
+            "mr": "चलो!",
             "en": "Let's go!",
             "x": 23,
             "y": 17
@@ -2135,7 +2135,7 @@
             "ry": 23
           },
           "bubble": {
-            "mr": "थांबा!",
+            "mr": "रुको!",
             "en": "Wait!",
             "x": 78,
             "y": 24

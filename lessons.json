@@ -1,5 +1,5 @@
 {
-  "app_version": "1.0.0",
+  "app_version": "1.1.0",
   "has_script": false,
   "series_title_en": "Maya and Leo Learn Hindi",
   "series_title_mr": "माया और लिओ हिंदी सीखते हैं",
@@ -23,10 +23,16 @@
     {
       "id": "hindi-02-journey-to-school",
       "book_number": 2,
-      "status": "coming_soon",
+      "status": "available",
       "title_mr": "स्कूल का रास्ता",
       "title_translit": "School Kaa Raastaa",
-      "title_en": "Way to School"
+      "title_en": "Way to School",
+      "word_count": 20,
+      "spread_count": 10,
+      "data_path": "books/hindi-02-journey-to-school/book_data.json",
+      "asset_base": "books/hindi-02-journey-to-school/",
+      "cover_image": "books/hindi-02-journey-to-school/assets/scenes/cover.jpg",
+      "description": "Walk down the path, spot puddles, flowers, bicycles, dogs, buses, friends, and umbrellas — with Silly Duck along for every laugh!"
     },
     {
       "id": "hindi-03-at-school",

@@ -1,0 +1,2081 @@
+{
+  "schema_version": "1.4.0",
+  "series": {
+    "id": "maya-and-leo-learn-marathi",
+    "title_en": "Maya and Leo Learn Marathi",
+    "title_mr": "माया और लिओ हिंदी सीखते हैं",
+    "book_number": 2,
+    "next_book_slug": "hindi-03-at-school",
+    "next_book_title_en": "At School",
+    "author_credit": "By Sukhada Fadnavis • Created with Antigravity",
+    "language_code": "mr-IN",
+    "target_age": "6-8",
+    "layout_mode": "two_word_minimal"
+  },
+  "book": {
+    "slug": "hindi-02-journey-to-school",
+    "title_mr": "स्कूल का रास्ता",
+    "title_translit": "School Kaa Raastaa",
+    "title_phonetic": "school kaa raas-taa",
+    "title_en": "Way to School",
+    "subtitle": "A Maya and Leo Learn Hindi Picture Book",
+    "cover_image": "assets/scenes/cover.jpg",
+    "welcome_note": "Read the story right from the pictures! Follow Maya, Leo, Calling Bird, and Silly Duck on their sunny walk to school—two everyday Hindi words on every page.",
+    "praise_text": "शाबाश! बहुत अच्छा पढ़ा!"
+  },
+  "app_flow": {
+    "sensory_guidelines": {
+      "philosophy": "calm_non_overstimulating",
+      "no_disruptive_noises": true,
+      "no_buzzers_or_alarms": true,
+      "no_flashing_or_confetti_explosions": true,
+      "audio_style": "Gentle, unhurried warm Marathi speech; zero loud or frantic noises.",
+      "pacing": "Child-led tap pacing with zero countdown timers and warm gentle transitions."
+    },
+    "stage_1_vocab_intro": {
+      "mode": "single_image_cards",
+      "cards_dir": "assets/vocab_cards/"
+    },
+    "stage_2_interactive_story": {
+      "mode": "choice_with_comedy_branch"
+    },
+    "stage_3_full_story_readaloud": {
+      "mode": "calm_leveled_readaloud_with_spotlights",
+      "default_level": "1",
+      "levels_meta": [
+        {
+          "id": "1",
+          "label_en": "Level 1 · Beginner",
+          "label_mr": "पहिली पायरी",
+          "desc": "Short, joyful first sentences for brand-new learners."
+        },
+        {
+          "id": "2",
+          "label_en": "Level 2 · Everyday",
+          "label_mr": "दुसरी पायरी",
+          "desc": "Simple spoken Marathi story with everyday words."
+        },
+        {
+          "id": "3",
+          "label_en": "Level 3 · Rich Story",
+          "label_mr": "तिसरी पायरी",
+          "desc": "Expressive picture-book Marathi storytelling."
+        }
+      ]
+    }
+  },
+  "spreads": [
+    {
+      "id": "scene_01",
+      "page_number": 1,
+      "setting": "sidewalk",
+      "image": "assets/scenes/scene_01.jpg",
+      "routine_word": {
+        "mr": "रास्ता",
+        "translit": "Raastaa",
+        "phonetic": "raas-taa",
+        "en": "Path / Road",
+        "pos": "noun",
+        "audio_slug": "mr_01_rasta",
+        "vocab_card_image": "assets/vocab_cards/card_01a_rasta.jpg",
+        "vocab_card_visual": "A clean sunny tree-lined cobblestone sidewalk path leading gently forward"
+      },
+      "comedy_word": {
+        "mr": "डबरा!",
+        "translit": "Dabraa!",
+        "phonetic": "dab-raa!",
+        "en": "Puddle!",
+        "pos": "noun",
+        "audio_slug": "mr_01_dabke",
+        "vocab_card_image": "assets/vocab_cards/card_01b_dabke.jpg",
+        "vocab_card_visual": "Silly Duck splashing joyfully belly-first inside a sparkling round blue rain puddle"
+      },
+      "visual_summary": "Maya and Leo walk happily along the sunny neighborhood path in their school backpacks while Silly Duck leaps belly-first into a sparkling rain puddle, splashing water past Calling Bird in a tiny yellow rain hat.",
+      "interactive_quiz": {
+        "question_en": "Maya and Leo start walking to school! Where should they walk?",
+        "question_mr": "माया और लिओ स्कूल के लिए निकले! वे कहाँ से चल रहे हैं?",
+        "question_phonetic": "Maya aur Leo school kay li-yay nik-lay! vay ka-haan say chal ra-hay hain?",
+        "question_audio_slug": "q_01_path",
+        "correct_sentence_mr": "माया और लिओ रास्ते पर चलते हैं।",
+        "correct_sentence_phonetic": "Maya aur Leo raas-tay par chal-tay hain.",
+        "correct_sentence_en": "Maya and Leo walk along the path.",
+        "correct_audio_slug": "ans_01_correct",
+        "comedy_sentence_mr": "छपाक! बत्तख डबरे में कूद गई!",
+        "comedy_sentence_phonetic": "chha-paak! bat-takh dab-ray main kood ga-ee!",
+        "comedy_sentence_en": "Splash! Duck jumped right into the puddle!",
+        "comedy_audio_slug": "ans_01_comedy",
+        "routine_choice": {
+          "mr": "रास्ते से",
+          "phonetic": "raas-tay say",
+          "en": "By the road",
+          "audio_slug": "qz_01_a"
+        },
+        "comedy_choice": {
+          "mr": "डबरे से!",
+          "phonetic": "dab-ray say!",
+          "en": "Through a puddle!",
+          "audio_slug": "qz_01_b"
+        }
+      },
+      "image_regions": {
+        "routine": {
+          "cx": 27,
+          "cy": 59,
+          "rx": 16,
+          "ry": 27
+        },
+        "comedy": {
+          "cx": 69,
+          "cy": 73,
+          "rx": 16,
+          "ry": 17
+        }
+      },
+      "speech_bubbles": [
+        {
+          "speaker": "leo",
+          "beat": "routine",
+          "mr": "देखो, डबरा!",
+          "en": "Look, a puddle!",
+          "x": 40,
+          "y": 12,
+          "tail": "bottom-left"
+        }
+      ],
+      "full_story": {
+        "comedy_split": 0.48,
+        "levels": {
+          "1": {
+            "story_mr": "माया और लिओ रास्ते पर चल रहे हैं। लिओ कहता है, \"देखो, डबरा!\" बत्तख डबरे में कूद गई!",
+            "story_phonetic": "Maya aur Leo raas-tay par chal ra-hay hain. Leo kah-taa hai, \"day-kho, dab-raa!\" bat-takh dab-ray main kood ga-ee!",
+            "story_en": "Maya and Leo are walking down the path. Leo says, \"Look, a puddle!\" Duck jumped into the puddle!",
+            "story_audio_slug": "story_l1_01"
+          },
+          "2": {
+            "story_mr": "माया और लिओ साफ़ रास्ते से स्कूल के लिए निकले। लिओ बोला, \"देखो, डबरा!\" और बत्तख सीधी डबरे में कूद गई!",
+            "story_phonetic": "Maya aur Leo saaf raas-tay say school kay li-yay nik-lay. Leo bo-laa, \"day-kho, dab-raa!\" aur bat-takh see-dhee dab-ray main kood ga-ee!",
+            "story_en": "Maya and Leo set off down the neat path to school. Leo said, \"Look, a puddle!\" and Duck jumped straight in!",
+            "story_audio_slug": "story_l2_01"
+          },
+          "3": {
+            "story_mr": "सुबह के शांत रास्ते पर माया और लिओ खुशी-खुशी स्कूल के लिए निकले। सामने बड़ा डबरा देखते ही नटखट बत्तख छपाक से उसमें कूद गई!",
+            "story_phonetic": "soo-bah kay shaant raas-tay par Maya aur Leo khoo-shee-khoo-shee school kay li-yay nik-lay. saam-nay ba-daa dab-raa daykh-tay hee nat-khat bat-takh chha-paak say oos-main kood ga-ee!",
+            "story_en": "Down the peaceful morning path, Maya and Leo strolled happily toward school. As soon as she spotted the big puddle, playful Duck leaped straight in with a gentle splash!",
+            "story_audio_slug": "story_l3_01"
+          }
+        }
+      },
+      "story_beats": [
+        {
+          "id": "kids_walk",
+          "type": "routine",
+          "scoped": "handoff",
+          "label_en": "Maya & Leo walk down street",
+          "region": {
+            "cx": 27,
+            "cy": 59,
+            "rx": 16,
+            "ry": 27
+          },
+          "match": {
+            "1": "माया और लिओ रास्ते पर चल रहे हैं।",
+            "2": "माया और लिओ साफ़ रास्ते से स्कूल के लिए निकले।",
+            "3": "सुबह के शांत रास्ते पर माया और लिओ खुशी-खुशी स्कूल के लिए निकले।"
+          }
+        },
+        {
+          "id": "leo_puddle",
+          "type": "routine",
+          "scoped": "handoff",
+          "label_en": "Leo points at puddle",
+          "region": {
+            "cx": 36,
+            "cy": 60,
+            "rx": 10,
+            "ry": 24
+          },
+          "bubble": {
+            "mr": "देखो, डबरा!",
+            "en": "Look, a puddle!",
+            "x": 40,
+            "y": 12
+          },
+          "match": {
+            "1": "लिओ कहता है, \"देखो, डबरा!\"",
+            "2": "लिओ बोला, \"देखो, डबरा!\""
+          }
+        },
+        {
+          "id": "duck_puddle",
+          "type": "comedy",
+          "scoped": "handoff",
+          "label_en": "Duck splashes in puddle",
+          "region": {
+            "cx": 69,
+            "cy": 73,
+            "rx": 16,
+            "ry": 17
+          },
+          "match": {
+            "1": "बत्तख डबरे में कूद गई!",
+            "2": "और बत्तख सीधी डबरे में कूद गई!",
+            "3": "सामने बड़ा डबरा देखते ही नटखट बत्तख छपाक से उसमें कूद गई!"
+          }
+        }
+      ],
+      "sentence_quiz": {
+        "prompt_en": "Duck jumped in the puddle!",
+        "target_mr": "बत्तख डबरे में कूद गई!",
+        "target_phonetic": "bat-takh dab-ray main kood ga-ee!",
+        "audio_slug": "sq_sent_01",
+        "spotlight_type": "comedy",
+        "sov_hint_en": "Who (बत्तख) + where (डबरे में) + jump (कूद गई!) at the end!",
+        "tokens": [
+          {
+            "mr": "बत्तख",
+            "phonetic": "bat-takh",
+            "en": "Duck",
+            "audio_slug": "sq_badakane"
+          },
+          {
+            "mr": "डबरे में",
+            "phonetic": "dab-ray main",
+            "en": "in puddle",
+            "audio_slug": "sq_dabkyat"
+          },
+          {
+            "mr": "कूद",
+            "phonetic": "kood",
+            "en": "a jump",
+            "audio_slug": "sq_udi"
+          },
+          {
+            "mr": "गई!",
+            "phonetic": "ga-ee",
+            "en": "jumped",
+            "audio_slug": "sq_marli"
+          }
+        ],
+        "distractors": [
+          {
+            "mr": "माया",
+            "phonetic": "Maya",
+            "en": "Maya",
+            "audio_slug": "sq_maya"
+          },
+          {
+            "mr": "रास्ता",
+            "phonetic": "raas-taa",
+            "en": "path",
+            "audio_slug": "mr_01_rasta"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_02",
+      "page_number": 2,
+      "setting": "sidewalk",
+      "image": "assets/scenes/scene_02.jpg",
+      "routine_word": {
+        "mr": "फूल",
+        "translit": "Phool",
+        "phonetic": "phool",
+        "en": "Flower",
+        "pos": "noun",
+        "audio_slug": "mr_02_phool",
+        "vocab_card_image": "assets/vocab_cards/card_02a_phool.jpg",
+        "vocab_card_visual": "A bright cheerful golden marigold flower with fresh green leaves"
+      },
+      "comedy_word": {
+        "mr": "मधुमक्खी!",
+        "translit": "Madhumakkhee!",
+        "phonetic": "ma-dhoo-mak-khee!",
+        "en": "Bee!",
+        "pos": "noun",
+        "audio_slug": "mr_02_madhmashi",
+        "vocab_card_image": "assets/vocab_cards/card_02b_madhmashi.jpg",
+        "vocab_card_visual": "A tiny cute fuzzy striped bumblebee hovering happily with delicate wings"
+      },
+      "visual_summary": "By a sunny garden fence, Maya admires bright golden marigolds while Silly Duck leans way too close and goes cross-eyed as a cheerful tiny bee lands right on its orange beak, watched by Calling Bird in a miniature beekeeper hat.",
+      "interactive_quiz": {
+        "question_en": "Look by the garden fence! What bright yellow thing does Maya admire?",
+        "question_mr": "बगीचे के पास पीली सुंदर चीज़ क्या है?",
+        "question_phonetic": "ba-gee-chay kay paas pee-lee soon-dar cheez kyaa hai?",
+        "question_audio_slug": "q_02_flower",
+        "correct_sentence_mr": "माया सुंदर पीला फूल देख रही है।",
+        "correct_sentence_phonetic": "Maya soon-dar pee-laa phool daykh ra-hee hai.",
+        "correct_sentence_en": "Maya admires the pretty yellow flower.",
+        "correct_audio_slug": "ans_02_correct",
+        "comedy_sentence_mr": "बत्तख की चोंच पर मधुमक्खी बैठ गई!",
+        "comedy_sentence_phonetic": "bat-takh kee chonch par ma-dhoo-mak-khee baith ga-ee!",
+        "comedy_sentence_en": "A bee landed right on Duck's beak!",
+        "comedy_audio_slug": "ans_02_comedy",
+        "routine_choice": {
+          "mr": "फूल",
+          "phonetic": "phool",
+          "en": "Flower",
+          "audio_slug": "qz_02_a"
+        },
+        "comedy_choice": {
+          "mr": "मधुमक्खी!",
+          "phonetic": "ma-dhoo-mak-khee!",
+          "en": "Bee!",
+          "audio_slug": "qz_02_b"
+        }
+      },
+      "image_regions": {
+        "routine": {
+          "cx": 31,
+          "cy": 64,
+          "rx": 28,
+          "ry": 31
+        },
+        "comedy": {
+          "cx": 74,
+          "cy": 71,
+          "rx": 14,
+          "ry": 24
+        }
+      },
+      "speech_bubbles": [],
+      "full_story": {
+        "comedy_split": 0.48,
+        "levels": {
+          "1": {
+            "story_mr": "माया एक पीला फूल देख रही है। बत्तख फूल के पास गई। उसकी चोंच पर एक मधुमक्खी बैठ गई!",
+            "story_phonetic": "Maya ayk pee-laa phool daykh ra-hee hai. bat-takh phool kay paas ga-ee. oos-kee chonch par ayk ma-dhoo-mak-khee baith ga-ee!",
+            "story_en": "Maya is looking at a yellow flower. Duck went near the flower. A bee landed on her beak!",
+            "story_audio_slug": "story_l1_02"
+          },
+          "2": {
+            "story_mr": "रास्ते में माया ने एक पीला फूल देखा। बत्तख पास गई, और फूल से एक मधुमक्खी उसकी चोंच पर बैठ गई!",
+            "story_phonetic": "raas-tay main Maya nay ayk pee-laa phool day-khaa. bat-takh paas ga-ee, aur phool say ayk ma-dhoo-mak-khee oos-kee chonch par baith ga-ee!",
+            "story_en": "Along the way, Maya spotted a yellow flower. Duck leaned close, and a tiny bee hopped right onto her beak!",
+            "story_audio_slug": "story_l2_02"
+          },
+          "3": {
+            "story_mr": "बगीचे की बाड़ के पास माया ने एक ताज़ा गेंदे का फूल देखा। बत्तख ने फूल सूँघने के लिए चोंच आगे की, तभी एक छोटी-सी भिनभिनाती मधुमक्खी उसकी चोंच पर आकर बैठ गई!",
+            "story_phonetic": "ba-gee-chay kee baad kay paas Maya nay ayk taa-zaa gayn-day kaa phool day-khaa. bat-takh nay phool soongh-nay kay li-yay chonch aa-gay kee, ta-bhee ayk chho-tee-see bhin-bhi-naa-tee ma-dhoo-mak-khee oos-kee chonch par aa-kar baith ga-ee!",
+            "story_en": "Beside the garden fence, Maya admired a fresh marigold flower. Duck stretched her beak forward to sniff—and a buzzing little bee landed right on the tip!",
+            "story_audio_slug": "story_l3_02"
+          }
+        }
+      },
+      "story_beats": [
+        {
+          "id": "maya_flower",
+          "type": "routine",
+          "scoped": "handoff",
+          "label_en": "Maya looks at yellow flower",
+          "region": {
+            "cx": 29,
+            "cy": 59,
+            "rx": 17,
+            "ry": 29
+          },
+          "match": {
+            "1": "माया एक पीला फूल देख रही है।",
+            "2": "रास्ते में माया ने एक पीला फूल देखा।",
+            "3": "बगीचे की बाड़ के पास माया ने एक ताज़ा गेंदे का फूल देखा।"
+          }
+        },
+        {
+          "id": "duck_sniffs",
+          "type": "comedy",
+          "scoped": "handoff",
+          "label_en": "Duck approaches flower",
+          "region": {
+            "cx": 75,
+            "cy": 72,
+            "rx": 14,
+            "ry": 23
+          },
+          "match": {
+            "1": "बत्तख फूल के पास गई।",
+            "2": "बत्तख पास गई,",
+            "3": "बत्तख ने फूल सूँघने के लिए चोंच आगे की,"
+          }
+        },
+        {
+          "id": "bee_on_beak",
+          "type": "comedy",
+          "scoped": "handoff",
+          "label_en": "Bee lands on Duck's beak",
+          "region": {
+            "cx": 73,
+            "cy": 57,
+            "rx": 9,
+            "ry": 11
+          },
+          "match": {
+            "1": "उसकी चोंच पर एक मधुमक्खी बैठ गई!",
+            "2": "और फूल से एक मधुमक्खी उसकी चोंच पर बैठ गई!",
+            "3": "तभी एक छोटी-सी भिनभिनाती मधुमक्खी उसकी चोंच पर आकर बैठ गई!"
+          }
+        }
+      ],
+      "sentence_quiz": {
+        "prompt_en": "Maya is looking at a yellow flower.",
+        "target_mr": "माया पीला फूल देख रही है।",
+        "target_phonetic": "Maya pee-laa phool daykh ra-hee hai.",
+        "audio_slug": "sq_sent_02",
+        "spotlight_type": "routine",
+        "sov_hint_en": "Who (माया) + color & flower (पीला फूल) + action (देख रही है।) last!",
+        "tokens": [
+          {
+            "mr": "माया",
+            "phonetic": "Maya",
+            "en": "Maya",
+            "audio_slug": "sq_maya"
+          },
+          {
+            "mr": "पीला",
+            "phonetic": "pee-laa",
+            "en": "yellow",
+            "audio_slug": "sq_pivle"
+          },
+          {
+            "mr": "फूल",
+            "phonetic": "phool",
+            "en": "flower",
+            "audio_slug": "mr_02_phool"
+          },
+          {
+            "mr": "देख रही है।",
+            "phonetic": "daykh ra-hee hai",
+            "en": "is looking at",
+            "audio_slug": "sq_baghtey"
+          }
+        ],
+        "distractors": [
+          {
+            "mr": "बत्तख",
+            "phonetic": "bat-takh",
+            "en": "Duck",
+            "audio_slug": "sq_badak"
+          },
+          {
+            "mr": "मधुमक्खी",
+            "phonetic": "ma-dhoo-mak-khee",
+            "en": "bee",
+            "audio_slug": "mr_02_madhmashi"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_03",
+      "page_number": 3,
+      "setting": "sidewalk",
+      "image": "assets/scenes/scene_03.jpg",
+      "routine_word": {
+        "mr": "साइकिल",
+        "translit": "Cycle",
+        "phonetic": "cycle",
+        "en": "Bicycle",
+        "pos": "noun",
+        "audio_slug": "mr_03_cycle",
+        "vocab_card_image": "assets/vocab_cards/card_03a_cycle.jpg",
+        "vocab_card_visual": "A cheerful vintage red bicycle with shiny handlebars and a woven front basket"
+      },
+      "comedy_word": {
+        "mr": "टोकरी!",
+        "translit": "Tokree!",
+        "phonetic": "tok-ree!",
+        "en": "Basket!",
+        "pos": "noun",
+        "audio_slug": "mr_03_topli",
+        "vocab_card_image": "assets/vocab_cards/card_03b_topli.jpg",
+        "vocab_card_visual": "Silly Duck sitting proudly inside a woven wicker bicycle basket waving a wing"
+      },
+      "visual_summary": "Maya and Leo step neatly aside on the path waving at a cheerful parked red bicycle, while Silly Duck hops right into the woven front basket looking proud as Calling Bird perches on the handlebars wearing vintage cyclist goggles.",
+      "interactive_quiz": {
+        "question_en": "Ring-ring! What two-wheeled ride is parked along the path?",
+        "question_mr": "ट्रिन-ट्रिन बजने वाली दो पहियों की क्या आई?",
+        "question_phonetic": "trin-trin baj-nay vaa-lee do pa-hi-yon kee kyaa aa-ee?",
+        "question_audio_slug": "q_03_cycle",
+        "correct_sentence_mr": "रास्ते पर प्यारी लाल साइकिल है।",
+        "correct_sentence_phonetic": "raas-tay par pyaa-ree laal cycle hai.",
+        "correct_sentence_en": "There is a nice red bicycle by the path.",
+        "correct_audio_slug": "ans_03_correct",
+        "comedy_sentence_mr": "बत्तख साइकिल की टोकरी में बैठ गई!",
+        "comedy_sentence_phonetic": "bat-takh cycle kee tok-ree main baith ga-ee!",
+        "comedy_sentence_en": "Duck hopped right into the bicycle basket!",
+        "comedy_audio_slug": "ans_03_comedy",
+        "routine_choice": {
+          "mr": "साइकिल",
+          "phonetic": "cycle",
+          "en": "Bicycle",
+          "audio_slug": "qz_03_a"
+        },
+        "comedy_choice": {
+          "mr": "टोकरी!",
+          "phonetic": "tok-ree!",
+          "en": "Basket!",
+          "audio_slug": "qz_03_b"
+        }
+      },
+      "image_regions": {
+        "routine": {
+          "cx": 70,
+          "cy": 68,
+          "rx": 15,
+          "ry": 23
+        },
+        "comedy": {
+          "cx": 64,
+          "cy": 44,
+          "rx": 11,
+          "ry": 17
+        }
+      },
+      "speech_bubbles": [],
+      "full_story": {
+        "comedy_split": 0.5,
+        "levels": {
+          "1": {
+            "story_mr": "पेड़ के नीचे लाल साइकिल है। पंछी साइकिल पर बैठता है। बत्तख टोकरी में बैठी है!",
+            "story_phonetic": "ped kay nee-chay laal cycle hai. pan-chhee cycle par baith-taa hai. bat-takh tok-ree main bai-thee hai!",
+            "story_en": "There is a red bicycle under the tree. Calling Bird hops on the bicycle. Duck sits in the basket!",
+            "story_audio_slug": "story_l1_03"
+          },
+          "2": {
+            "story_mr": "रास्ते में एक लाल साइकिल आई। माया और लिओ एक तरफ़ खड़े हो गए, पर बत्तख उछलकर साइकिल की टोकरी में बैठ गई!",
+            "story_phonetic": "raas-tay main ayk laal cycle aa-ee. Maya aur Leo ayk ta-raf kha-day ho ga-yay, par bat-takh oo-chhal-kar cycle kee tok-ree main baith ga-ee!",
+            "story_en": "A red bicycle appeared on the path. Maya and Leo stepped aside, while Duck hopped straight into the front basket!",
+            "story_audio_slug": "story_l2_03"
+          },
+          "3": {
+            "story_mr": "रास्ते पर ट्रिन-ट्रिन करती हुई एक प्यारी साइकिल आई। माया और लिओ आराम से किनारे हट गए, पर थकी हुई बत्तख आगे लगी टोकरी में मज़े से बैठ गई!",
+            "story_phonetic": "raas-tay par trin-trin kar-tee hoo-ee ayk pyaa-ree cycle aa-ee. Maya aur Leo aa-raam say ki-naa-ray hat ga-yay, par tha-kee hoo-ee bat-takh aa-gay la-gee tok-ree main ma-zay say baith ga-ee!",
+            "story_en": "With a cheerful ring, a shiny bicycle rolled up. Maya and Leo politely stepped aside, while tired little Duck climbed right into the woven basket for a free ride!",
+            "story_audio_slug": "story_l3_03"
+          }
+        }
+      },
+      "story_beats": [
+        {
+          "id": "red_bike",
+          "type": "routine",
+          "scoped": "handoff",
+          "label_en": "Red bicycle under tree",
+          "region": {
+            "cx": 70,
+            "cy": 68,
+            "rx": 15,
+            "ry": 23
+          },
+          "match": {
+            "1": "पेड़ के नीचे लाल साइकिल है।",
+            "2": "रास्ते में एक लाल साइकिल आई।",
+            "3": "रास्ते पर ट्रिन-ट्रिन करती हुई एक प्यारी साइकिल आई।"
+          }
+        },
+        {
+          "id": "bird_bike",
+          "type": "routine",
+          "scoped": "handoff",
+          "label_en": "Bird sits on bicycle",
+          "region": {
+            "cx": 75,
+            "cy": 38,
+            "rx": 9,
+            "ry": 12
+          },
+          "match": {
+            "1": "पंछी साइकिल पर बैठता है।"
+          }
+        },
+        {
+          "id": "kids_step_aside",
+          "type": "routine",
+          "scoped": "handoff",
+          "label_en": "Maya & Leo step aside",
+          "region": {
+            "cx": 30,
+            "cy": 59,
+            "rx": 16,
+            "ry": 28
+          },
+          "match": {
+            "2": "माया और लिओ एक तरफ़ खड़े हो गए,",
+            "3": "माया और लिओ आराम से किनारे हट गए,"
+          }
+        },
+        {
+          "id": "duck_basket",
+          "type": "comedy",
+          "scoped": "handoff",
+          "label_en": "Duck rides in bicycle basket",
+          "region": {
+            "cx": 64,
+            "cy": 44,
+            "rx": 10,
+            "ry": 17
+          },
+          "match": {
+            "1": "बत्तख टोकरी में बैठी है!",
+            "2": "पर बत्तख उछलकर साइकिल की टोकरी में बैठ गई!",
+            "3": "पर थकी हुई बत्तख आगे लगी टोकरी में मज़े से बैठ गई!"
+          }
+        }
+      ],
+      "sentence_quiz": {
+        "prompt_en": "The bird sits on the bicycle.",
+        "target_mr": "पंछी साइकिल पर बैठता है।",
+        "target_phonetic": "pan-chhee cycle par baith-taa hai.",
+        "audio_slug": "sq_sent_03",
+        "spotlight_type": "routine",
+        "sov_hint_en": "Who (पंछी) + where (साइकिल पर) + action (बैठता है।) at the end!",
+        "tokens": [
+          {
+            "mr": "पंछी",
+            "phonetic": "pan-chhee",
+            "en": "Bird",
+            "audio_slug": "sq_pakshi"
+          },
+          {
+            "mr": "साइकिल पर",
+            "phonetic": "cycle par",
+            "en": "on the bicycle",
+            "audio_slug": "sq_cyclevar"
+          },
+          {
+            "mr": "बैठता है।",
+            "phonetic": "baith-taa hai",
+            "en": "sits",
+            "audio_slug": "sq_basto"
+          }
+        ],
+        "distractors": [
+          {
+            "mr": "बत्तख",
+            "phonetic": "bat-takh",
+            "en": "Duck",
+            "audio_slug": "sq_badak"
+          },
+          {
+            "mr": "टोकरी में",
+            "phonetic": "tok-ree main",
+            "en": "in the basket",
+            "audio_slug": "sq_toplit"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_04",
+      "page_number": 4,
+      "setting": "crosswalk",
+      "image": "assets/scenes/scene_04.jpg",
+      "routine_word": {
+        "mr": "लाल",
+        "translit": "Laal",
+        "phonetic": "laal",
+        "en": "Red (light)",
+        "pos": "adjective",
+        "audio_slug": "mr_04_laal",
+        "vocab_card_image": "assets/vocab_cards/card_04a_laal.jpg",
+        "vocab_card_visual": "A friendly street traffic signal glowing bright red on top"
+      },
+      "comedy_word": {
+        "mr": "उड़ गई!",
+        "translit": "Ud gai!",
+        "phonetic": "ood ga-ee!",
+        "en": "Flew!",
+        "pos": "noun",
+        "audio_slug": "mr_04_udale",
+        "vocab_card_image": "assets/vocab_cards/card_04b_udi.jpg",
+        "vocab_card_visual": "Silly Duck flapping both wide wings happily flying high in the sunny sky"
+      },
+      "visual_summary": "At the sunny street corner, Maya holds Leo's hand safely up on the raised sidewalk behind the curb waiting at the glowing red traffic light. High up in the open sky above the empty crosswalk, Silly Duck flaps both wings and safely flies right over while Calling Bird in a traffic-officer cap blows a whistle!",
+      "interactive_quiz": {
+        "question_en": "At the red light before crossing, what does everyone do?",
+        "question_mr": "रास्ता पार करते समय लाल बत्ती जलने पर सब क्या करते हैं?",
+        "question_phonetic": "raas-taa paar kar-tay sa-may laal bat-tee jal-nay par sab kyaa kar-tay hain?",
+        "question_audio_slug": "q_04_red",
+        "correct_sentence_mr": "लाल बत्ती जली है—माया और लिओ फुटपाथ पर रुके हैं!",
+        "correct_sentence_phonetic": "laal bat-tee ja-lee hai—Maya aur Leo footpath par roo-kay hain!",
+        "correct_sentence_en": "The red light is on—Maya and Leo are waiting safely on the sidewalk!",
+        "correct_audio_slug": "ans_04_correct",
+        "comedy_sentence_mr": "बत्तख रास्ते पर नहीं—वह ऊपर से उड़ गई!",
+        "comedy_sentence_phonetic": "bat-takh raas-tay par na-heen—vah oo-par say ood ga-ee!",
+        "comedy_sentence_en": "Duck didn't step in the road—she flew right over!",
+        "comedy_audio_slug": "ans_04_comedy",
+        "routine_choice": {
+          "mr": "फुटपाथ पर रुकें",
+          "phonetic": "footpath par roo-kain",
+          "en": "Stopping on sidewalk",
+          "audio_slug": "qz_04_a"
+        },
+        "comedy_choice": {
+          "mr": "ऊपर से उड़ें!",
+          "phonetic": "oo-par say oo-dain!",
+          "en": "Flying overhead!",
+          "audio_slug": "qz_04_b"
+        }
+      },
+      "image_regions": {
+        "routine": {
+          "cx": 27,
+          "cy": 61,
+          "rx": 14,
+          "ry": 26
+        },
+        "comedy": {
+          "cx": 70,
+          "cy": 23,
+          "rx": 12,
+          "ry": 16
+        }
+      },
+      "speech_bubbles": [
+        {
+          "speaker": "maya",
+          "beat": "routine",
+          "mr": "लाल बत्ती, रुको!",
+          "en": "Red light, wait!",
+          "x": 22,
+          "y": 14,
+          "tail": "bottom-left"
+        }
+      ],
+      "full_story": {
+        "comedy_split": 0.52,
+        "levels": {
+          "1": {
+            "story_mr": "लाल बत्ती जली है। माया और लिओ फुटपाथ पर रुके हैं। बत्तख ऊपर से उड़ गई!",
+            "story_phonetic": "laal bat-tee ja-lee hai. Maya aur Leo footpath par roo-kay hain. bat-takh oo-par say ood ga-ee!",
+            "story_en": "The red light is on. Maya and Leo are waiting on the sidewalk. Duck flew right over!",
+            "story_audio_slug": "story_l1_04"
+          },
+          "2": {
+            "story_mr": "चौराहे पर लाल बत्ती जल गई। माया बोली, \"लाल बत्ती, रुको!\" बच्चे फुटपाथ पर शांत खड़े रहे, पर बत्तख पंख फैलाकर ऊपर से उड़ गई!",
+            "story_phonetic": "chau-raa-hay par laal bat-tee jal ga-ee. Maya bo-lee, \"laal bat-tee, roo-ko!\" bach-chay footpath par shaant kha-day ra-hay, par bat-takh pankh phai-laa-kar oo-par say ood ga-ee!",
+            "story_en": "At the crosswalk the red light turned on. Maya said, \"Red light, wait!\" The kids waited calmly on the sidewalk, while Duck spread her wings and flew right over!",
+            "story_audio_slug": "story_l2_04"
+          },
+          "3": {
+            "story_mr": "चौराहे के पास आते ही सिग्नल की लाल बत्ती चमकी। माया बोली, \"लाल बत्ती, रुको!\" माया और लिओ फुटपाथ पर समझदारी से रुके, पर बत्तख ने अपने पंख फैलाए और आसमान में ऊपर से उड़ गई!",
+            "story_phonetic": "chau-raa-hay kay paas aa-tay hee signal kee laal bat-tee cham-kee. Maya bo-lee, \"laal bat-tee, roo-ko!\" Maya aur Leo footpath par sa-majh-daa-ree say roo-kay, par bat-takh nay ap-nay pankh phai-laa-yay aur aas-maan main oo-par say ood ga-ee!",
+            "story_en": "Reaching the corner, the red signal glowed bright. Maya said, \"Red light, wait!\" Maya and Leo waited carefully on the sidewalk, while Duck spread her wings and soared right over through the sky!",
+            "story_audio_slug": "story_l3_04"
+          }
+        }
+      },
+      "story_beats": [
+        {
+          "id": "red_signal",
+          "type": "routine",
+          "scoped": "handoff",
+          "label_en": "Red traffic signal",
+          "region": {
+            "cx": 38,
+            "cy": 32,
+            "rx": 6,
+            "ry": 13
+          },
+          "match": {
+            "1": "लाल बत्ती जली है।",
+            "2": "चौराहे पर लाल बत्ती जल गई।",
+            "3": "चौराहे के पास आते ही सिग्नल की लाल बत्ती चमकी।"
+          }
+        },
+        {
+          "id": "maya_wait",
+          "type": "routine",
+          "scoped": "handoff",
+          "label_en": "Maya & Leo wait safely",
+          "region": {
+            "cx": 28,
+            "cy": 63,
+            "rx": 13.5,
+            "ry": 24
+          },
+          "bubble": {
+            "mr": "लाल बत्ती, रुको!",
+            "en": "Red light, wait!",
+            "x": 22,
+            "y": 14
+          },
+          "match": {
+            "1": "माया और लिओ फुटपाथ पर रुके हैं।",
+            "2": "माया बोली, \"लाल बत्ती, रुको!\" बच्चे फुटपाथ पर शांत खड़े रहे,",
+            "3": "माया बोली, \"लाल बत्ती, रुको!\" माया और लिओ फुटपाथ पर समझदारी से रुके,"
+          }
+        },
+        {
+          "id": "duck_flies",
+          "type": "comedy",
+          "scoped": "handoff",
+          "label_en": "Duck flies high above",
+          "region": {
+            "cx": 70,
+            "cy": 23,
+            "rx": 12,
+            "ry": 16
+          },
+          "match": {
+            "1": "बत्तख ऊपर से उड़ गई!",
+            "2": "पर बत्तख पंख फैलाकर ऊपर से उड़ गई!",
+            "3": "पर बत्तख ने अपने पंख फैलाए और आसमान में ऊपर से उड़ गई!"
+          }
+        }
+      ],
+      "sentence_quiz": {
+        "prompt_en": "The duck flew overhead!",
+        "target_mr": "बत्तख ऊपर से उड़ गई!",
+        "target_phonetic": "bat-takh oo-par say ood ga-ee!",
+        "audio_slug": "ans_04_comedy",
+        "spotlight_type": "comedy",
+        "sov_hint_en": "Who (बत्तख) + where (ऊपर से) + action (उड़ गई!) at the end!",
+        "tokens": [
+          {
+            "mr": "बत्तख",
+            "phonetic": "bat-takh",
+            "en": "Duck",
+            "audio_slug": "sq_badak"
+          },
+          {
+            "mr": "ऊपर से",
+            "phonetic": "oo-par say",
+            "en": "overhead",
+            "audio_slug": "sq_varun"
+          },
+          {
+            "mr": "उड़ गई!",
+            "phonetic": "ood ga-ee",
+            "en": "flew",
+            "audio_slug": "sq_udala"
+          }
+        ],
+        "distractors": [
+          {
+            "mr": "लाल",
+            "phonetic": "laal",
+            "en": "red",
+            "audio_slug": "mr_04_laal"
+          },
+          {
+            "mr": "माया",
+            "phonetic": "Maya",
+            "en": "Maya",
+            "audio_slug": "sq_maya"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_05",
+      "page_number": 5,
+      "setting": "sidewalk",
+      "image": "assets/scenes/scene_05.jpg",
+      "routine_word": {
+        "mr": "पेड़",
+        "translit": "Ped",
+        "phonetic": "ped",
+        "en": "Tree",
+        "pos": "noun",
+        "audio_slug": "mr_05_jhad",
+        "vocab_card_image": "assets/vocab_cards/card_05a_jhad.jpg",
+        "vocab_card_visual": "A friendly leafy green watercolor tree with warm brown trunk and soft sunlight"
+      },
+      "comedy_word": {
+        "mr": "पत्ता!",
+        "translit": "Pattaa!",
+        "phonetic": "pat-taa!",
+        "en": "Leaf!",
+        "pos": "noun",
+        "audio_slug": "mr_05_paan",
+        "vocab_card_image": "assets/vocab_cards/card_05b_paan.jpg",
+        "vocab_card_visual": "One big golden-green autumn leaf drifting gently downward"
+      },
+      "visual_summary": "Walking beneath a shady leafy tree along the path, Maya and Leo point up smiling at the green canopy while a giant golden-green leaf lands right across Silly Duck's eyes so it waddles blind as Calling Bird giggles in an autumn beret.",
+      "interactive_quiz": {
+        "question_en": "What tall green shade giver stands beside the sidewalk?",
+        "question_mr": "रास्ते के किनारे ऊँचा हरा क्या खड़ा है?",
+        "question_phonetic": "raas-tay kay ki-naa-ray oon-chaa ha-raa kyaa kha-daa hai?",
+        "question_audio_slug": "q_05_tree",
+        "correct_sentence_mr": "रास्ते के किनारे बड़ा हरा पेड़ है।",
+        "correct_sentence_phonetic": "raas-tay kay ki-naa-ray ba-daa ha-raa ped hai.",
+        "correct_sentence_en": "There is a big green tree beside the path.",
+        "correct_audio_slug": "ans_05_correct",
+        "comedy_sentence_mr": "बत्तख की आँखों पर बड़ा पत्ता गिर गया!",
+        "comedy_sentence_phonetic": "bat-takh kee aan-khon par ba-daa pat-taa gir ga-yaa!",
+        "comedy_sentence_en": "A giant leaf landed right over Duck's eyes!",
+        "comedy_audio_slug": "ans_05_comedy",
+        "routine_choice": {
+          "mr": "पेड़",
+          "phonetic": "ped",
+          "en": "Tree",
+          "audio_slug": "qz_05_a"
+        },
+        "comedy_choice": {
+          "mr": "पत्ता!",
+          "phonetic": "pat-taa!",
+          "en": "Leaf!",
+          "audio_slug": "qz_05_b"
+        }
+      },
+      "image_regions": {
+        "routine": {
+          "cx": 30,
+          "cy": 48,
+          "rx": 17,
+          "ry": 28
+        },
+        "comedy": {
+          "cx": 70,
+          "cy": 69,
+          "rx": 13,
+          "ry": 20
+        }
+      },
+      "speech_bubbles": [],
+      "full_story": {
+        "comedy_split": 0.48,
+        "levels": {
+          "1": {
+            "story_mr": "रास्ते पर एक बड़ा हरा पेड़ है। माया और लिओ छाँव में चल रहे हैं। बत्तख की आँखों पर एक पत्ता गिर गया!",
+            "story_phonetic": "raas-tay par ayk ba-daa ha-raa ped hai. Maya aur Leo chhaanv main chal ra-hay hain. bat-takh kee aan-khon par ayk pat-taa gir ga-yaa!",
+            "story_en": "There is a big green tree by the path. Maya and Leo are walking in the shade. A leaf fell over Duck's eyes!",
+            "story_audio_slug": "story_l1_05"
+          },
+          "2": {
+            "story_mr": "रास्ते के किनारे बड़ा पेड़ था। हवा से एक बड़ा पत्ता नीचे गिरा और सीधा बत्तख की आँखों पर बैठ गया!",
+            "story_phonetic": "raas-tay kay ki-naa-ray ba-daa ped thaa. ha-vaa say ayk ba-daa pat-taa nee-chay gi-raa aur see-dhaa bat-takh kee aan-khon par baith ga-yaa!",
+            "story_en": "There was a big tree beside the path. A large leaf drifted down and landed right across Duck's eyes!",
+            "story_audio_slug": "story_l2_05"
+          },
+          "3": {
+            "story_mr": "रास्ते के किनारे फैले हरे-भरे पेड़ के नीचे ठंडी छाँव थी। तभी एक बड़ा पत्ता लहराते हुए नीचे आया और बिल्कुल बत्तख की आँखों पर पट्टी की तरह बैठ गया!",
+            "story_phonetic": "raas-tay kay ki-naa-ray phai-lay ha-ray-bha-ray ped kay nee-chay than-dee chhaanv thee. ta-bhee ayk ba-daa pat-taa lah-raa-tay hoo-ay nee-chay aa-yaa aur bil-kool bat-takh kee aan-khon par pat-tee kee ta-rah baith ga-yaa!",
+            "story_en": "Cool shade pooled beneath a spreading green tree along the sidewalk. Just then a giant leaf floated gently down and landed squarely over Duck's eyes like a blindfold!",
+            "story_audio_slug": "story_l3_05"
+          }
+        }
+      },
+      "story_beats": [
+        {
+          "id": "big_tree",
+          "type": "routine",
+          "scoped": "handoff",
+          "label_en": "Big leafy green tree",
+          "region": {
+            "cx": 28,
+            "cy": 24,
+            "rx": 21,
+            "ry": 18
+          },
+          "match": {
+            "1": "रास्ते पर एक बड़ा हरा पेड़ है।",
+            "2": "रास्ते के किनारे बड़ा पेड़ था।",
+            "3": "रास्ते के किनारे फैले हरे-भरे पेड़ के नीचे"
+          }
+        },
+        {
+          "id": "cool_shade",
+          "type": "routine",
+          "scoped": "handoff",
+          "label_en": "Cool shade over kids",
+          "region": {
+            "cx": 30,
+            "cy": 64,
+            "rx": 15,
+            "ry": 25
+          },
+          "match": {
+            "1": "माया और लिओ छाँव में चल रहे हैं।",
+            "3": "ठंडी छाँव थी।"
+          }
+        },
+        {
+          "id": "leaf_on_duck",
+          "type": "comedy",
+          "scoped": "handoff",
+          "label_en": "Big leaf lands over Duck's eyes",
+          "region": {
+            "cx": 70,
+            "cy": 69,
+            "rx": 13,
+            "ry": 20
+          },
+          "match": {
+            "1": "बत्तख की आँखों पर एक पत्ता गिर गया!",
+            "2": "हवा से एक बड़ा पत्ता नीचे गिरा और सीधा बत्तख की आँखों पर बैठ गया!",
+            "3": "तभी एक बड़ा पत्ता लहराते हुए नीचे आया और बिल्कुल बत्तख की आँखों पर पट्टी की तरह बैठ गया!"
+          }
+        }
+      ],
+      "sentence_quiz": {
+        "prompt_en": "There is a big green tree.",
+        "target_mr": "बड़ा हरा पेड़ है।",
+        "target_phonetic": "ba-daa ha-raa ped hai.",
+        "audio_slug": "ans_05_correct",
+        "spotlight_type": "routine",
+        "sov_hint_en": "Size (बड़ा) + color (हरा) + tree (पेड़) + is (है।) at the end!",
+        "tokens": [
+          {
+            "mr": "बड़ा",
+            "phonetic": "ba-daa",
+            "en": "Big",
+            "audio_slug": "sq_mothe"
+          },
+          {
+            "mr": "हरा",
+            "phonetic": "ha-raa",
+            "en": "green",
+            "audio_slug": "sq_hirve"
+          },
+          {
+            "mr": "पेड़",
+            "phonetic": "ped",
+            "en": "tree",
+            "audio_slug": "mr_05_jhad"
+          },
+          {
+            "mr": "है।",
+            "phonetic": "hai",
+            "en": "there is",
+            "audio_slug": "sq_aahe"
+          }
+        ],
+        "distractors": [
+          {
+            "mr": "बस",
+            "phonetic": "bus",
+            "en": "bus",
+            "audio_slug": "mr_07_bus"
+          },
+          {
+            "mr": "हँसे!",
+            "phonetic": "han-say!",
+            "en": "laughed",
+            "audio_slug": "mr_08_hasle"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_06",
+      "page_number": 6,
+      "setting": "sidewalk",
+      "image": "assets/scenes/scene_06.jpg",
+      "routine_word": {
+        "mr": "कुत्ता",
+        "translit": "Kuttaa",
+        "phonetic": "koot-taa",
+        "en": "Dog",
+        "pos": "noun",
+        "audio_slug": "mr_06_kutra",
+        "vocab_card_image": "assets/vocab_cards/card_06a_kutra.jpg",
+        "vocab_card_visual": "A friendly little honey-brown fluffy puppy wagging its tail happily"
+      },
+      "comedy_word": {
+        "mr": "दौड़ गई!",
+        "translit": "Daud gai!",
+        "phonetic": "daud ga-ee!",
+        "en": "Ran!",
+        "pos": "verb_past_neuter",
+        "audio_slug": "mr_06_dhavle",
+        "vocab_card_image": "assets/vocab_cards/card_06b_dhavle.jpg",
+        "vocab_card_visual": "Silly Duck sprinting comically fast with tiny dust puffs and flapping wings"
+      },
+      "visual_summary": "Leo kneels happily petting a friendly fluffy honey-brown puppy on the sidewalk with Maya smiling beside him, while startled Silly Duck sprints away dramatically flapping its wings as Calling Bird watches in a tiny park-ranger hat.",
+      "interactive_quiz": {
+        "question_en": "Meeting the little puppy on the path, what do Leo and Duck do?",
+        "question_mr": "रास्ते में छोटा कुत्ता मिलने पर लिओ और बत्तख क्या करते हैं?",
+        "question_phonetic": "raas-tay main chho-taa koot-taa mil-nay par Leo aur bat-takh kyaa kar-tay hain?",
+        "question_audio_slug": "q_06_dog",
+        "correct_sentence_mr": "लिओ प्यारे छोटे कुत्ते को सहलाता है।",
+        "correct_sentence_phonetic": "Leo pyaa-ray chho-tay koot-tay ko sah-laa-taa hai.",
+        "correct_sentence_en": "Leo pets the sweet little dog.",
+        "correct_audio_slug": "ans_06_correct",
+        "comedy_sentence_mr": "कुत्ते को देखकर बत्तख तेज़ी से दौड़ गई!",
+        "comedy_sentence_phonetic": "koot-tay ko daykh-kar bat-takh tay-zee say daud ga-ee!",
+        "comedy_sentence_en": "Seeing the puppy, Duck ran super fast!",
+        "comedy_audio_slug": "ans_06_comedy",
+        "routine_choice": {
+          "mr": "सहला रहा है",
+          "phonetic": "sah-laa ra-haa hai",
+          "en": "Petting gently",
+          "audio_slug": "qz_06_a"
+        },
+        "comedy_choice": {
+          "mr": "दौड़ रही है!",
+          "phonetic": "daud ra-hee hai!",
+          "en": "Scurrying away!",
+          "audio_slug": "qz_06_b"
+        }
+      },
+      "image_regions": {
+        "routine": {
+          "cx": 34,
+          "cy": 70,
+          "rx": 14,
+          "ry": 21
+        },
+        "comedy": {
+          "cx": 78,
+          "cy": 70,
+          "rx": 13,
+          "ry": 19
+        }
+      },
+      "speech_bubbles": [],
+      "full_story": {
+        "comedy_split": 0.5,
+        "levels": {
+          "1": {
+            "story_mr": "एक छोटा कुत्ता आया है। लिओ कुत्ते को सहला रहा है। कुत्ता भौंका। बत्तख दौड़ गई!",
+            "story_phonetic": "ayk chho-taa koot-taa aa-yaa hai. Leo koot-tay ko sah-laa ra-haa hai. koot-taa bhaun-kaa. bat-takh daud ga-ee!",
+            "story_en": "A little dog came by. Leo is petting the dog. The dog barked. Duck ran off!",
+            "story_audio_slug": "story_l1_06"
+          },
+          "2": {
+            "story_mr": "रास्ते में एक प्यारा छोटा कुत्ता मिला। लिओ उसे प्यार से सहलाता है, पर कुत्ते की पूँछ देखकर बत्तख तेज़ी से दौड़ गई!",
+            "story_phonetic": "raas-tay main ayk pyaa-raa chho-taa koot-taa mi-laa. Leo oo-say pyaar say sah-laa-taa hai, par koot-tay kee poonchh daykh-kar bat-takh tay-zee say daud ga-ee!",
+            "story_en": "A sweet little dog met them on the path. Leo pets him gently, while Duck saw the wagging tail and sprinted away!",
+            "story_audio_slug": "story_l2_06"
+          },
+          "3": {
+            "story_mr": "बगीचे के पास एक प्यारा छोटा कुत्ता पूँछ हिलाता हुआ आया। लिओ ने उसे प्यार से सहलाया, पर नटखट कुत्ते के पास आते ही बत्तख पंख फड़फड़ाकर दौड़ गई!",
+            "story_phonetic": "ba-gee-chay kay paas ayk pyaa-raa chho-taa koot-taa poonchh hi-laa-taa hoo-aa aa-yaa. Leo nay oo-say pyaar say sah-laa-yaa, par nat-khat koot-tay kay paas aa-tay hee bat-takh pankh phad-pha-daa-kar daud ga-ee!",
+            "story_en": "Near the garden, a cute puppy trotted up wagging its tail. Leo gave it gentle pats, while playful Duck flapped her wings and zoomed off down the path!",
+            "story_audio_slug": "story_l3_06"
+          }
+        }
+      },
+      "story_beats": [
+        {
+          "id": "cute_puppy",
+          "type": "routine",
+          "scoped": "handoff",
+          "label_en": "Little puppy arrives",
+          "region": {
+            "cx": 40,
+            "cy": 78,
+            "rx": 10,
+            "ry": 14
+          },
+          "match": {
+            "1": "एक छोटा कुत्ता आया है।",
+            "2": "रास्ते में एक प्यारा छोटा कुत्ता मिला।",
+            "3": "बगीचे के पास एक प्यारा छोटा कुत्ता पूँछ हिलाता हुआ आया।"
+          }
+        },
+        {
+          "id": "leo_pets",
+          "type": "routine",
+          "scoped": "handoff",
+          "label_en": "Leo gently pets puppy",
+          "region": {
+            "cx": 32,
+            "cy": 69,
+            "rx": 14,
+            "ry": 22
+          },
+          "match": {
+            "1": "लिओ कुत्ते को सहला रहा है।",
+            "2": "लिओ उसे प्यार से सहलाता है,",
+            "3": "लिओ ने उसे प्यार से सहलाया,"
+          }
+        },
+        {
+          "id": "duck_runs",
+          "type": "comedy",
+          "scoped": "handoff",
+          "label_en": "Duck flaps and runs away",
+          "region": {
+            "cx": 78,
+            "cy": 70,
+            "rx": 13,
+            "ry": 19
+          },
+          "match": {
+            "1": "कुत्ता भौंका। बत्तख दौड़ गई!",
+            "2": "पर कुत्ते की पूँछ देखकर बत्तख तेज़ी से दौड़ गई!",
+            "3": "पर नटखट कुत्ते के पास आते ही बत्तख पंख फड़फड़ाकर दौड़ गई!"
+          }
+        }
+      ],
+      "sentence_quiz": {
+        "prompt_en": "A small dog has come.",
+        "target_mr": "एक छोटा कुत्ता आया है।",
+        "target_phonetic": "ayk chho-taa koot-taa aa-yaa hai.",
+        "audio_slug": "sq_sent_06",
+        "spotlight_type": "routine",
+        "sov_hint_en": "एक (A) + छोटा (small) + कुत्ता (dog) + आया है (has come) at the end!",
+        "tokens": [
+          {
+            "mr": "एक",
+            "phonetic": "ek",
+            "en": "A / One",
+            "audio_slug": "sq_ek"
+          },
+          {
+            "mr": "छोटा",
+            "phonetic": "chho-taa",
+            "en": "small",
+            "audio_slug": "sq_chhota"
+          },
+          {
+            "mr": "कुत्ता",
+            "phonetic": "koot-taa",
+            "en": "dog",
+            "audio_slug": "mr_06_kutra"
+          },
+          {
+            "mr": "आया है।",
+            "phonetic": "aa-yaa hai",
+            "en": "has come",
+            "audio_slug": "sq_aalay"
+          }
+        ],
+        "distractors": [
+          {
+            "mr": "बत्तख",
+            "phonetic": "bat-takh",
+            "en": "Duck",
+            "audio_slug": "sq_badak"
+          },
+          {
+            "mr": "छतरी",
+            "phonetic": "chhat-ree",
+            "en": "umbrella",
+            "audio_slug": "mr_09_chatri"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_07",
+      "page_number": 7,
+      "setting": "crosswalk",
+      "image": "assets/scenes/scene_07.jpg",
+      "routine_word": {
+        "mr": "बस",
+        "translit": "Bus",
+        "phonetic": "bus",
+        "en": "Bus",
+        "pos": "noun",
+        "audio_slug": "mr_07_bus",
+        "vocab_card_image": "assets/vocab_cards/card_07a_bus.jpg",
+        "vocab_card_visual": "A friendly rounded bright-yellow school bus with shiny windows"
+      },
+      "comedy_word": {
+        "mr": "खिड़की!",
+        "translit": "Khidkee!",
+        "phonetic": "khid-kee!",
+        "en": "Window!",
+        "pos": "noun",
+        "audio_slug": "mr_07_khidki",
+        "vocab_card_image": "assets/vocab_cards/card_07b_khidki.jpg",
+        "vocab_card_visual": "Silly Duck squishing its rosy cheeks and orange beak comically against a bus window"
+      },
+      "visual_summary": "A cheerful yellow school bus pauses at the sunny stop as Maya and Leo wave to smiling classmates inside, while Silly Duck stands on tiptoe squishing its funny beak right against the bus window beside Calling Bird in a conductor cap.",
+      "interactive_quiz": {
+        "question_en": "At the bus stop, which yellow vehicle arrived and where does Duck peek?",
+        "question_mr": "बस स्टॉप पर कौन-सी पीली गाड़ी आई और बत्तख कहाँ देख रही है?",
+        "question_phonetic": "bus stop par kaun-see pee-lee gaa-dee aa-ee aur bat-takh ka-haan daykh ra-hee hai?",
+        "question_audio_slug": "q_07_bus",
+        "correct_sentence_mr": "बस स्टॉप पर पीली स्कूल बस आई।",
+        "correct_sentence_phonetic": "bus stop par pee-lee school bus aa-ee.",
+        "correct_sentence_en": "The yellow school bus arrived at the stop.",
+        "correct_audio_slug": "ans_07_correct",
+        "comedy_sentence_mr": "बत्तख की चोंच बस की खिड़की से सट गई!",
+        "comedy_sentence_phonetic": "bat-takh kee chonch bus kee khid-kee say sat ga-ee!",
+        "comedy_sentence_en": "Duck squished her beak right onto the bus window!",
+        "comedy_audio_slug": "ans_07_comedy",
+        "routine_choice": {
+          "mr": "बस",
+          "phonetic": "bus",
+          "en": "Bus",
+          "audio_slug": "qz_07_a"
+        },
+        "comedy_choice": {
+          "mr": "खिड़की!",
+          "phonetic": "khid-kee!",
+          "en": "Window!",
+          "audio_slug": "qz_07_b"
+        }
+      },
+      "image_regions": {
+        "routine": {
+          "cx": 77,
+          "cy": 52,
+          "rx": 20,
+          "ry": 24
+        },
+        "comedy": {
+          "cx": 64,
+          "cy": 57,
+          "rx": 10,
+          "ry": 17
+        }
+      },
+      "speech_bubbles": [],
+      "full_story": {
+        "comedy_split": 0.5,
+        "levels": {
+          "1": {
+            "story_mr": "एक पीली बस आई। बच्चे हाथ हिला रहे हैं। बत्तख खिड़की से अंदर देख रही है!",
+            "story_phonetic": "ayk pee-lee bus aa-ee. bach-chay haath hi-laa ra-hay hain. bat-takh khid-kee say an-dar daykh ra-hee hai!",
+            "story_en": "A yellow bus arrived. The kids are waving. Duck is peeking inside through the window!",
+            "story_audio_slug": "story_l1_07"
+          },
+          "2": {
+            "story_mr": "बस स्टॉप पर पीली स्कूल बस आई। बच्चे बस से हाथ हिलाते हैं, और बत्तख ने अपनी चोंच बस की खिड़की पर लगा दी!",
+            "story_phonetic": "bus stop par pee-lee school bus aa-ee. bach-chay bus say haath hi-laa-tay hain, aur bat-takh nay ap-nee chonch bus kee khid-kee par la-gaa dee!",
+            "story_en": "The yellow school bus arrived at the stop. Kids waved from inside, while Duck pressed her beak flat against the bus window!",
+            "story_audio_slug": "story_l2_07"
+          },
+          "3": {
+            "story_mr": "बस स्टॉप पर चमकती हुई पीली स्कूल बस आकर रुकी। अंदर बैठे दोस्तों ने खुशी से हाथ हिलाया, तो बत्तख ने भी अपनी चोंच बस की खिड़की से सटा दी!",
+            "story_phonetic": "bus stop par cha-mak-tee hoo-ee pee-lee school bus aa-kar roo-kee. an-dar bai-thay dos-ton nay khoo-shee say haath hi-laa-yaa, to bat-takh nay bhee ap-nee chonch bus kee khid-kee say sa-taa dee!",
+            "story_en": "A gleaming yellow school bus pulled up to the corner. Classmates waved warmly from their seats, while curious Duck pressed her orange beak straight onto the glass window!",
+            "story_audio_slug": "story_l3_07"
+          }
+        }
+      },
+      "story_beats": [
+        {
+          "id": "yellow_bus",
+          "type": "routine",
+          "scoped": "handoff",
+          "label_en": "Yellow school bus arrives",
+          "region": {
+            "cx": 77,
+            "cy": 52,
+            "rx": 20,
+            "ry": 24
+          },
+          "match": {
+            "1": "एक पीली बस आई।",
+            "2": "बस स्टॉप पर पीली स्कूल बस आई।",
+            "3": "बस स्टॉप पर चमकती हुई पीली स्कूल बस आकर रुकी।"
+          }
+        },
+        {
+          "id": "kids_wave_bus",
+          "type": "routine",
+          "scoped": "handoff",
+          "label_en": "Maya & Leo wave at bus",
+          "region": {
+            "cx": 29,
+            "cy": 63,
+            "rx": 13,
+            "ry": 24
+          },
+          "match": {
+            "1": "बच्चे हाथ हिला रहे हैं।"
+          }
+        },
+        {
+          "id": "bus_kids_wave",
+          "type": "routine",
+          "scoped": "handoff",
+          "label_en": "Friends wave from bus windows",
+          "region": {
+            "cx": 77,
+            "cy": 48,
+            "rx": 14,
+            "ry": 10
+          },
+          "match": {
+            "2": "बच्चे बस से हाथ हिलाते हैं,",
+            "3": "अंदर बैठे दोस्तों ने खुशी से हाथ हिलाया,"
+          }
+        },
+        {
+          "id": "duck_window",
+          "type": "comedy",
+          "scoped": "handoff",
+          "label_en": "Duck presses beak to window",
+          "region": {
+            "cx": 63,
+            "cy": 58,
+            "rx": 10,
+            "ry": 17
+          },
+          "match": {
+            "1": "बत्तख खिड़की से अंदर देख रही है!",
+            "2": "और बत्तख ने अपनी चोंच बस की खिड़की पर लगा दी!",
+            "3": "तो बत्तख ने भी अपनी चोंच बस की खिड़की से सटा दी!"
+          }
+        }
+      ],
+      "sentence_quiz": {
+        "prompt_en": "A yellow bus came.",
+        "target_mr": "एक पीली बस आई।",
+        "target_phonetic": "ayk pee-lee bus aa-ee.",
+        "audio_slug": "sq_sent_07",
+        "spotlight_type": "routine",
+        "sov_hint_en": "एक (A) + पीली (yellow) + बस (bus) + आई (came) at the end!",
+        "tokens": [
+          {
+            "mr": "एक",
+            "phonetic": "ek",
+            "en": "A / One",
+            "audio_slug": "sq_ek"
+          },
+          {
+            "mr": "पीली",
+            "phonetic": "pee-lee",
+            "en": "yellow",
+            "audio_slug": "sq_pivli"
+          },
+          {
+            "mr": "बस",
+            "phonetic": "bus",
+            "en": "bus",
+            "audio_slug": "mr_07_bus"
+          },
+          {
+            "mr": "आई।",
+            "phonetic": "aa-ee",
+            "en": "came",
+            "audio_slug": "sq_aali"
+          }
+        ],
+        "distractors": [
+          {
+            "mr": "कुत्ता",
+            "phonetic": "koot-taa",
+            "en": "dog",
+            "audio_slug": "mr_06_kutra"
+          },
+          {
+            "mr": "खिड़की!",
+            "phonetic": "khid-kee",
+            "en": "window",
+            "audio_slug": "mr_07_khidki"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_08",
+      "page_number": 8,
+      "setting": "school_gate",
+      "image": "assets/scenes/scene_08.jpg",
+      "routine_word": {
+        "mr": "दोस्त",
+        "translit": "Dost",
+        "phonetic": "dost",
+        "en": "Friend",
+        "pos": "noun",
+        "audio_slug": "mr_08_mitra",
+        "vocab_card_image": "assets/vocab_cards/card_08a_mitra.jpg",
+        "vocab_card_visual": "Two happy school children waving warmly side by side wearing backpacks"
+      },
+      "comedy_word": {
+        "mr": "हँसे!",
+        "translit": "Hanse!",
+        "phonetic": "han-say!",
+        "en": "Laughed!",
+        "pos": "verb_past",
+        "audio_slug": "mr_08_hasle",
+        "vocab_card_image": "assets/vocab_cards/card_08b_hasle.jpg",
+        "vocab_card_visual": "Silly Duck doing a goofy wobbly bow while giggling happily"
+      },
+      "visual_summary": "Near the sunny school entrance, Maya and Leo greet two happy school friends waving warmly, while Silly Duck tries a fancy theatrical bow and wobbles onto its beak making everyone laugh, watched by Calling Bird in a tiny bowler hat and monocle.",
+      "interactive_quiz": {
+        "question_en": "Near school, who do Maya and Leo chat happily with?",
+        "question_mr": "स्कूल के पास माया और लिओ किससे हँसकर बात करते हैं?",
+        "question_phonetic": "school kay paas Maya aur Leo kis-say hans-kar baat kar-tay hain?",
+        "question_audio_slug": "q_08_friend",
+        "correct_sentence_mr": "स्कूल के पास माया और लिओ के दोस्त मिले।",
+        "correct_sentence_phonetic": "school kay paas Maya aur Leo kay dost mi-lay.",
+        "correct_sentence_en": "Maya and Leo met their friends near school.",
+        "correct_audio_slug": "ans_08_correct",
+        "comedy_sentence_mr": "बत्तख की मस्ती देखकर सब खूब हँसे!",
+        "comedy_sentence_phonetic": "bat-takh kee mas-tee daykh-kar sab khoob han-say!",
+        "comedy_sentence_en": "Everyone laughed at Duck's silly bow!",
+        "comedy_audio_slug": "ans_08_comedy",
+        "routine_choice": {
+          "mr": "दोस्तों से",
+          "phonetic": "dos-ton say",
+          "en": "With friends",
+          "audio_slug": "qz_08_a"
+        },
+        "comedy_choice": {
+          "mr": "बत्तख से!",
+          "phonetic": "bat-takh say!",
+          "en": "With Duck!",
+          "audio_slug": "qz_08_b"
+        }
+      },
+      "image_regions": {
+        "routine": {
+          "cx": 53,
+          "cy": 54,
+          "rx": 13,
+          "ry": 21
+        },
+        "comedy": {
+          "cx": 69,
+          "cy": 73,
+          "rx": 13,
+          "ry": 16
+        }
+      },
+      "speech_bubbles": [
+        {
+          "speaker": "friend",
+          "beat": "routine",
+          "mr": "हाय!",
+          "en": "Hi!",
+          "x": 52,
+          "y": 18,
+          "tail": "bottom-left"
+        }
+      ],
+      "full_story": {
+        "comedy_split": 0.52,
+        "levels": {
+          "1": {
+            "story_mr": "स्कूल के पास दोस्त मिले। सब \"हाय!\" कह रहे हैं। बत्तख की मस्ती देखकर सब हँसे!",
+            "story_phonetic": "school kay paas dost mi-lay. sab \"hi!\" kah ra-hay hain. bat-takh kee mas-tee daykh-kar sab han-say!",
+            "story_en": "Friends met near school. Everyone is saying \"Hi!\" Seeing Duck's antics, everyone laughed!",
+            "story_audio_slug": "story_l1_08"
+          },
+          "2": {
+            "story_mr": "स्कूल के पास माया और लिओ के दोस्त मिले। उन्होंने मुस्कुराकर \"हाय!\" कहा, और बत्तख की मस्ती देखकर सब खूब हँसे!",
+            "story_phonetic": "school kay paas Maya aur Leo kay dost mi-lay. oon-hon-nay moos-koo-raa-kar \"hi!\" ka-haa, aur bat-takh kee mas-tee daykh-kar sab khoob han-say!",
+            "story_en": "Near school, Maya and Leo met their friends. They smiled and said \"Hi!\"—and watching Duck's silly bow made everyone laugh!",
+            "story_audio_slug": "story_l2_08"
+          },
+          "3": {
+            "story_mr": "स्कूल के रास्ते पर माया और लिओ के प्यारे दोस्त मिले और उन्होंने मुस्कुराकर हाथ हिलाया। उन्हें देखकर बत्तख ने शान से सलाम किया, पर थोड़ा डगमगा गई और सब खिलखिलाकर हँसे!",
+            "story_phonetic": "school kay raas-tay par Maya aur Leo kay pyaa-ray dost mi-lay aur oon-hon-nay moos-koo-raa-kar haath hi-laa-yaa. oon-hain daykh-kar bat-takh nay shaan say sa-laam ki-yaa, par tho-daa dag-ma-gaa ga-ee aur sab khil-khi-laa-kar han-say!",
+            "story_en": "Along the walkway, Maya and Leo's favorite friends waved \"Hi!\" Showing off with a grand bow, Duck wobbled slightly and made everyone burst out laughing!",
+            "story_audio_slug": "story_l3_08"
+          }
+        }
+      },
+      "story_beats": [
+        {
+          "id": "meet_friends",
+          "type": "routine",
+          "scoped": "handoff",
+          "label_en": "Meeting friends near school",
+          "region": {
+            "cx": 45,
+            "cy": 56,
+            "rx": 21,
+            "ry": 25
+          },
+          "match": {
+            "1": "स्कूल के पास दोस्त मिले।",
+            "2": "स्कूल के पास माया और लिओ के दोस्त मिले।",
+            "3": "स्कूल के रास्ते पर माया और लिओ के प्यारे दोस्त मिले"
+          }
+        },
+        {
+          "id": "friends_hi",
+          "type": "routine",
+          "scoped": "handoff",
+          "label_en": "Friends wave and say Hi!",
+          "region": {
+            "cx": 56,
+            "cy": 55,
+            "rx": 11,
+            "ry": 21
+          },
+          "bubble": {
+            "mr": "हाय!",
+            "en": "Hi!",
+            "x": 53,
+            "y": 12
+          },
+          "match": {
+            "1": "सब \"हाय!\" कह रहे हैं।",
+            "2": "उन्होंने मुस्कुराकर \"हाय!\" कहा,",
+            "3": "और उन्होंने मुस्कुराकर हाथ हिलाया।"
+          }
+        },
+        {
+          "id": "duck_laughs",
+          "type": "comedy",
+          "scoped": "handoff",
+          "label_en": "Duck's silly tumble",
+          "region": {
+            "cx": 72,
+            "cy": 71,
+            "rx": 12,
+            "ry": 15
+          },
+          "match": {
+            "1": "बत्तख की मस्ती देखकर सब हँसे!",
+            "2": "और बत्तख की मस्ती देखकर सब खूब हँसे!",
+            "3": "उन्हें देखकर बत्तख ने शान से सलाम किया, पर थोड़ा डगमगा गई और सब खिलखिलाकर हँसे!"
+          }
+        }
+      ],
+      "sentence_quiz": {
+        "prompt_en": "Friends met near school.",
+        "target_mr": "स्कूल के पास दोस्त मिले।",
+        "target_phonetic": "school kay paas dost mi-lay.",
+        "audio_slug": "ans_08_correct",
+        "spotlight_type": "routine",
+        "sov_hint_en": "Where (स्कूल के पास) + who (दोस्त) + action (मिले।) at the end!",
+        "tokens": [
+          {
+            "mr": "स्कूल के पास",
+            "phonetic": "school kay paas",
+            "en": "Near school",
+            "audio_slug": "sq_shalejawal"
+          },
+          {
+            "mr": "दोस्त",
+            "phonetic": "dost",
+            "en": "friends",
+            "audio_slug": "mr_08_mitra"
+          },
+          {
+            "mr": "मिले।",
+            "phonetic": "mi-lay",
+            "en": "met",
+            "audio_slug": "sq_bhetle"
+          }
+        ],
+        "distractors": [
+          {
+            "mr": "बत्तख",
+            "phonetic": "bat-takh",
+            "en": "Duck",
+            "audio_slug": "sq_badak"
+          },
+          {
+            "mr": "हँसे!",
+            "phonetic": "han-say",
+            "en": "laughed",
+            "audio_slug": "mr_08_hasle"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_09",
+      "page_number": 9,
+      "setting": "sidewalk",
+      "image": "assets/scenes/scene_09.jpg",
+      "routine_word": {
+        "mr": "छतरी",
+        "translit": "Chhatree",
+        "phonetic": "chhat-ree",
+        "en": "Umbrella",
+        "pos": "noun",
+        "audio_slug": "mr_09_chatri",
+        "vocab_card_image": "assets/vocab_cards/card_09a_chatri.jpg",
+        "vocab_card_visual": "A cozy colorful watercolor rain umbrella with a wooden curved handle"
+      },
+      "comedy_word": {
+        "mr": "हवा!",
+        "translit": "Havaa!",
+        "phonetic": "ha-vaa!",
+        "en": "Wind!",
+        "pos": "noun",
+        "audio_slug": "mr_09_vara",
+        "vocab_card_image": "assets/vocab_cards/card_09b_vara.jpg",
+        "vocab_card_visual": "Swirling watercolor wind gusts flipping a tiny umbrella upside-down"
+      },
+      "visual_summary": "A gentle morning drizzle starts and Maya opens a sunny yellow-and-green umbrella over herself and Leo, while a playful gust of wind flips Silly Duck's miniature umbrella completely inside-out as Calling Bird holds onto its yellow rain hat.",
+      "interactive_quiz": {
+        "question_en": "Drip-drop! A light drizzle starts—what does Maya open?",
+        "question_mr": "रिमझिम बारिश आ गई! माया क्या खोलती है?",
+        "question_phonetic": "rim-jhim baa-rish aa ga-ee! Maya kyaa khol-tee hai?",
+        "question_audio_slug": "q_09_umbrella",
+        "correct_sentence_mr": "बारिश में माया छतरी खोलती है।",
+        "correct_sentence_phonetic": "baa-rish main Maya chhat-ree khol-tee hai.",
+        "correct_sentence_en": "Maya opens an umbrella in the rain.",
+        "correct_audio_slug": "ans_09_correct",
+        "comedy_sentence_mr": "तेज़ हवा चली और बत्तख की छतरी उलटी हो गई!",
+        "comedy_sentence_phonetic": "tayz ha-vaa cha-lee aur bat-takh kee chhat-ree ool-tee ho ga-ee!",
+        "comedy_sentence_en": "A big gust of wind flipped Duck's umbrella inside-out!",
+        "comedy_audio_slug": "ans_09_comedy",
+        "routine_choice": {
+          "mr": "छतरी",
+          "phonetic": "chhat-ree",
+          "en": "Umbrella",
+          "audio_slug": "qz_09_a"
+        },
+        "comedy_choice": {
+          "mr": "हवा!",
+          "phonetic": "ha-vaa!",
+          "en": "Wind!",
+          "audio_slug": "qz_09_b"
+        }
+      },
+      "image_regions": {
+        "routine": {
+          "cx": 28,
+          "cy": 54,
+          "rx": 15,
+          "ry": 27
+        },
+        "comedy": {
+          "cx": 69,
+          "cy": 70,
+          "rx": 15,
+          "ry": 21
+        }
+      },
+      "speech_bubbles": [
+        {
+          "speaker": "calling_bird",
+          "beat": "comedy",
+          "mr": "अरे, हवा!",
+          "en": "Oh no, wind!",
+          "x": 82,
+          "y": 14,
+          "tail": "bottom-left"
+        }
+      ],
+      "full_story": {
+        "comedy_split": 0.48,
+        "levels": {
+          "1": {
+            "story_mr": "बारिश हो रही है। माया ने छतरी खोली। तेज़ हवा चली। बत्तख की छतरी उलटी हो गई!",
+            "story_phonetic": "baa-rish ho ra-hee hai. Maya nay chhat-ree kho-lee. tayz ha-vaa cha-lee. bat-takh kee chhat-ree ool-tee ho ga-ee!",
+            "story_en": "It's raining. Maya opened her umbrella. Strong wind blew. Duck's umbrella flipped upside-down!",
+            "story_audio_slug": "story_l1_09"
+          },
+          "2": {
+            "story_mr": "हल्की बारिश शुरू हुई इसलिए माया ने छतरी खोली। लेकिन तेज़ हवा चली और बत्तख की छतरी उलटी हो गई!",
+            "story_phonetic": "hal-kee baa-rish shoo-roo hoo-ee is-li-yay Maya nay chhat-ree kho-lee. lay-kin tayz ha-vaa cha-lee aur bat-takh kee chhat-ree ool-tee ho ga-ee!",
+            "story_en": "A gentle drizzle began so Maya opened her umbrella. Then a strong wind gusted and flipped Duck's umbrella inside-out!",
+            "story_audio_slug": "story_l2_09"
+          },
+          "3": {
+            "story_mr": "आसमान से बारिश की हल्की बूँदें गिरने लगीं और माया ने अपनी छतरी खोली। तभी हवा का एक नटखट झोंका आया और बत्तख की छोटी-सी छतरी पूरी उलटी पलट गई!",
+            "story_phonetic": "aas-maan say baa-rish kee hal-kee boon-dain gir-nay la-geen aur Maya nay ap-nee chhat-ree kho-lee. ta-bhee ha-vaa kaa ayk nat-khat jhon-kaa aa-yaa aur bat-takh kee chho-tee-see chhat-ree poo-ree ool-tee pa-lat ga-ee!",
+            "story_en": "Soft raindrops drifted from the sky and Maya popped open her umbrella. Just then, a playful gust of wind swept by and flipped Duck's little umbrella right inside-out!",
+            "story_audio_slug": "story_l3_09"
+          }
+        }
+      },
+      "story_beats": [
+        {
+          "id": "maya_umbrella",
+          "type": "routine",
+          "scoped": "handoff",
+          "label_en": "Maya opens umbrella",
+          "region": {
+            "cx": 28,
+            "cy": 54,
+            "rx": 15,
+            "ry": 29
+          },
+          "match": {
+            "1": "माया ने छतरी खोली।",
+            "2": "माया ने छतरी खोली।",
+            "3": "माया ने अपनी छतरी खोली।"
+          }
+        },
+        {
+          "id": "gusty_wind",
+          "type": "comedy",
+          "scoped": "handoff",
+          "label_en": "Strong gust of wind",
+          "region": {
+            "cx": 82,
+            "cy": 48,
+            "rx": 14,
+            "ry": 17
+          },
+          "bubble": {
+            "mr": "अरे, हवा!",
+            "en": "Oh no, wind!",
+            "x": 82,
+            "y": 14
+          },
+          "match": {
+            "1": "तेज़ हवा चली।",
+            "2": "लेकिन तेज़ हवा चली",
+            "3": "तभी हवा का एक नटखट झोंका आया"
+          }
+        },
+        {
+          "id": "duck_umbrella_flip",
+          "type": "comedy",
+          "scoped": "handoff",
+          "label_en": "Duck's umbrella flips inside out",
+          "region": {
+            "cx": 69,
+            "cy": 70,
+            "rx": 14,
+            "ry": 21
+          },
+          "match": {
+            "1": "बत्तख की छतरी उलटी हो गई!",
+            "2": "और बत्तख की छतरी उलटी हो गई!",
+            "3": "और बत्तख की छोटी-सी छतरी पूरी उलटी पलट गई!"
+          }
+        }
+      ],
+      "sentence_quiz": {
+        "prompt_en": "Maya opened the umbrella.",
+        "target_mr": "माया ने छतरी खोली।",
+        "target_phonetic": "Maya nay chhat-ree kho-lee.",
+        "audio_slug": "ans_09_correct",
+        "spotlight_type": "routine",
+        "sov_hint_en": "Who (माया ने) + what (छतरी) + action (खोली।) at the end!",
+        "tokens": [
+          {
+            "mr": "माया ने",
+            "phonetic": "Maya nay",
+            "en": "Maya",
+            "audio_slug": "sq_mayane"
+          },
+          {
+            "mr": "छतरी",
+            "phonetic": "chhat-ree",
+            "en": "umbrella",
+            "audio_slug": "mr_09_chatri"
+          },
+          {
+            "mr": "खोली।",
+            "phonetic": "kho-lee",
+            "en": "opened",
+            "audio_slug": "sq_ughadli"
+          }
+        ],
+        "distractors": [
+          {
+            "mr": "हवा",
+            "phonetic": "ha-vaa",
+            "en": "wind",
+            "audio_slug": "mr_09_vara"
+          },
+          {
+            "mr": "बत्तख",
+            "phonetic": "bat-takh",
+            "en": "Duck",
+            "audio_slug": "sq_badak"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_10",
+      "page_number": 10,
+      "setting": "school_gate",
+      "image": "assets/scenes/scene_10.jpg",
+      "routine_word": {
+        "mr": "स्कूल",
+        "translit": "School",
+        "phonetic": "school",
+        "en": "School",
+        "pos": "noun",
+        "audio_slug": "mr_10_shala",
+        "vocab_card_image": "assets/vocab_cards/card_10a_shala.jpg",
+        "vocab_card_visual": "A cheerful sunny warm-brick storybook elementary school with open doorway and green trees"
+      },
+      "comedy_word": {
+        "mr": "घंटी!",
+        "translit": "Ghantee!",
+        "phonetic": "ghan-tee!",
+        "en": "School bell!",
+        "pos": "noun",
+        "audio_slug": "mr_10_ghanta",
+        "vocab_card_image": "assets/vocab_cards/card_10b_ghanta.jpg",
+        "vocab_card_visual": "A gleaming golden brass school bell swinging cheerfully"
+      },
+      "visual_summary": "Maya and Leo arrive smiling at the sunlit welcoming school gate ready to step inside for Book 3, while Calling Bird in its iconic Book 1 French tricolor beret pulls the rope to ring the gleaming brass school bell as Silly Duck peeks curiously through the gate bars.",
+      "interactive_quiz": {
+        "question_en": "Hooray, they made it! Where have Maya and Leo arrived?",
+        "question_mr": "माया और लिओ आखिरकार कहाँ पहुँच गए?",
+        "question_phonetic": "Maya aur Leo aa-khir-kaar ka-haan pa-hoonch ga-yay?",
+        "question_audio_slug": "q_10_school",
+        "correct_sentence_mr": "माया और लिओ स्कूल पहुँच गए!",
+        "correct_sentence_phonetic": "Maya aur Leo school pa-hoonch ga-yay!",
+        "correct_sentence_en": "Maya and Leo arrived at school!",
+        "correct_audio_slug": "ans_10_correct",
+        "comedy_sentence_mr": "टन-टन! पंछी ने स्कूल की घंटी बजाई!",
+        "comedy_sentence_phonetic": "tan-tan! pan-chhee nay school kee ghan-tee ba-jaa-ee!",
+        "comedy_sentence_en": "Ring-ring! Calling Bird rang the school bell!",
+        "comedy_audio_slug": "ans_10_comedy",
+        "routine_choice": {
+          "mr": "स्कूल में",
+          "phonetic": "school main",
+          "en": "At school",
+          "audio_slug": "qz_10_a"
+        },
+        "comedy_choice": {
+          "mr": "घंटी के पास!",
+          "phonetic": "ghan-tee kay paas!",
+          "en": "Near the bell!",
+          "audio_slug": "qz_10_b"
+        }
+      },
+      "image_regions": {
+        "routine": {
+          "cx": 34,
+          "cy": 68,
+          "rx": 15,
+          "ry": 25
+        },
+        "comedy": {
+          "cx": 86,
+          "cy": 36,
+          "rx": 11,
+          "ry": 17
+        }
+      },
+      "speech_bubbles": [
+        {
+          "speaker": "maya_leo",
+          "beat": "routine",
+          "mr": "स्कूल आ गया!",
+          "en": "Here's school!",
+          "x": 36,
+          "y": 14,
+          "tail": "bottom-left"
+        },
+        {
+          "speaker": "calling_bird",
+          "beat": "comedy",
+          "mr": "टन-टन!",
+          "en": "Ring-a-ring!",
+          "x": 78,
+          "y": 14,
+          "tail": "bottom-left"
+        }
+      ],
+      "full_story": {
+        "comedy_split": 0.48,
+        "levels": {
+          "1": {
+            "story_mr": "माया और लिओ कहते हैं, \"स्कूल आ गया!\" पंछी घंटी बजा रहा है। बत्तख दरवाज़े से झाँक रही है!",
+            "story_phonetic": "Maya aur Leo kah-tay hain, \"school aa ga-yaa!\" pan-chhee ghan-tee ba-jaa ra-haa hai. bat-takh dar-vaa-zay say jhaank ra-hee hai!",
+            "story_en": "Maya and Leo say, \"School is here!\" Calling Bird is ringing the bell. Duck is peeking through the gate!",
+            "story_audio_slug": "story_l1_10"
+          },
+          "2": {
+            "story_mr": "आखिरकार स्कूल आ गया! माया और लिओ खुशी से अंदर गए। पंछी ने बड़ी घंटी बजाई और बत्तख दरवाज़े से झाँकने लगी!",
+            "story_phonetic": "aa-khir-kaar school aa ga-yaa! Maya aur Leo khoo-shee say an-dar ga-yay. pan-chhee nay ba-dee ghan-tee ba-jaa-ee aur bat-takh dar-vaa-zay say jhaank-nay la-gee!",
+            "story_en": "Finally, school is here! Maya and Leo stepped happily inside. Calling Bird rang the big bell while Duck peeked eagerly through the gate!",
+            "story_audio_slug": "story_l2_10"
+          },
+          "3": {
+            "story_mr": "देखते ही देखते प्यारा स्कूल आ गया और माया और लिओ खुशी से अंदर चले। पंछी ने पूरे जोश से पीतल की घंटी बजाई, और बत्तख दरवाज़े के पीछे से अंदर झाँकने लगी!",
+            "story_phonetic": "daykh-tay hee daykh-tay pyaa-raa school aa ga-yaa aur Maya aur Leo khoo-shee say an-dar cha-lay. pan-chhee nay poo-ray josh say pee-tal kee ghan-tee ba-jaa-ee, aur bat-takh dar-vaa-zay kay pee-chhay say an-dar jhaank-nay la-gee!",
+            "story_en": "Before they knew it, the welcoming school gate appeared and Maya and Leo cheered, \"Here's school!\" Calling Bird enthusiastically rang the gleaming brass bell while curious Duck peeked inside!",
+            "story_audio_slug": "story_l3_10"
+          }
+        }
+      },
+      "story_beats": [
+        {
+          "id": "kids_school",
+          "type": "routine",
+          "scoped": "handoff",
+          "label_en": "Maya & Leo reach school",
+          "region": {
+            "cx": 34,
+            "cy": 66,
+            "rx": 15,
+            "ry": 25
+          },
+          "bubble": {
+            "mr": "स्कूल आ गया!",
+            "en": "Here's school!",
+            "x": 34,
+            "y": 20
+          },
+          "match": {
+            "1": "माया और लिओ कहते हैं, \"स्कूल आ गया!\"",
+            "2": "आखिरकार स्कूल आ गया! माया और लिओ खुशी से अंदर गए।",
+            "3": "देखते ही देखते प्यारा स्कूल आ गया और माया और लिओ खुशी से अंदर चले।"
+          }
+        },
+        {
+          "id": "bird_bell",
+          "type": "comedy",
+          "scoped": "handoff",
+          "label_en": "Bird rings school bell",
+          "region": {
+            "cx": 86,
+            "cy": 36,
+            "rx": 11,
+            "ry": 17
+          },
+          "bubble": {
+            "mr": "टन-टन!",
+            "en": "Ring-a-ring!",
+            "x": 78,
+            "y": 6
+          },
+          "match": {
+            "1": "पंछी घंटी बजा रहा है।",
+            "2": "पंछी ने बड़ी घंटी बजाई",
+            "3": "पंछी ने पूरे जोश से पीतल की घंटी बजाई,"
+          }
+        },
+        {
+          "id": "duck_peeks_gate",
+          "type": "comedy",
+          "scoped": "handoff",
+          "label_en": "Duck peeks through gate",
+          "region": {
+            "cx": 78,
+            "cy": 75,
+            "rx": 8,
+            "ry": 12
+          },
+          "match": {
+            "1": "बत्तख दरवाज़े से झाँक रही है!",
+            "2": "और बत्तख दरवाज़े से झाँकने लगी!",
+            "3": "और बत्तख दरवाज़े के पीछे से अंदर झाँकने लगी!"
+          }
+        }
+      ],
+      "sentence_quiz": {
+        "prompt_en": "The bird is ringing the bell.",
+        "target_mr": "पंछी घंटी बजा रहा है।",
+        "target_phonetic": "pan-chhee ghan-tee ba-jaa ra-haa hai.",
+        "audio_slug": "sq_sent_10",
+        "spotlight_type": "comedy",
+        "sov_hint_en": "Who (पंछी) + what (घंटी) + action (बजा रहा है।) at the end!",
+        "tokens": [
+          {
+            "mr": "पंछी",
+            "phonetic": "pan-chhee",
+            "en": "Bird",
+            "audio_slug": "sq_pakshi"
+          },
+          {
+            "mr": "घंटी",
+            "phonetic": "ghan-tee",
+            "en": "bell",
+            "audio_slug": "mr_10_ghanta"
+          },
+          {
+            "mr": "बजा रहा है।",
+            "phonetic": "ba-jaa ra-haa hai",
+            "en": "is ringing",
+            "audio_slug": "sq_vajavtoy"
+          }
+        ],
+        "distractors": [
+          {
+            "mr": "बत्तख",
+            "phonetic": "bat-takh",
+            "en": "Duck",
+            "audio_slug": "sq_badak"
+          },
+          {
+            "mr": "स्कूल",
+            "phonetic": "school",
+            "en": "school",
+            "audio_slug": "mr_10_shala"
+          }
+        ]
+      }
+    }
+  ],
+  "language": "hi"
+}
