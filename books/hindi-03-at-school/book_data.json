@@ -96,9 +96,9 @@
         "correct_sentence_phonetic": "Maya aur Leo kak-shaa main aa-yay.",
         "correct_sentence_en": "Maya and Leo came into the classroom.",
         "correct_audio_slug": "ans_01_correct",
-        "comedy_sentence_mr": "बत्तख शिक्षक की कुर्सी पर चढ़ गई!",
-        "comedy_sentence_phonetic": "bat-takh shik-shak kee koor-see par chadh ga-ee!",
-        "comedy_sentence_en": "Silly Duck climbed onto the teacher's chair!",
+        "comedy_sentence_mr": "घर में नहीं—माया और लिओ कक्षा में आए, और बत्तख शिक्षक की कुर्सी पर चढ़ गई!",
+        "comedy_sentence_phonetic": "ghar mayn na-heen—Maya aur Leo kak-shaa mayn aa-yay, aur bat-takh shik-shak kee kur-see par chadh ga-ee!",
+        "comedy_sentence_en": "Not at home—Maya and Leo came into the classroom, and Duck climbed onto the teacher's chair!",
         "comedy_audio_slug": "ans_01_comedy",
         "routine_choice": {
           "mr": "कक्षा में",
@@ -107,9 +107,9 @@
           "audio_slug": "qz_01_a"
         },
         "comedy_choice": {
-          "mr": "कुर्सी पर!",
-          "phonetic": "koor-see par!",
-          "en": "On the chair!",
+          "mr": "घर में!",
+          "phonetic": "ghar mayn!",
+          "en": "At home!",
           "audio_slug": "qz_01_b"
         }
       },
@@ -698,9 +698,9 @@
         "correct_sentence_phonetic": "Maya aur Leo chi-tra ba-naa ra-hay hain.",
         "correct_sentence_en": "Maya and Leo are drawing a picture.",
         "correct_audio_slug": "ans_04_correct",
-        "comedy_sentence_mr": "बत्तख की चोंच पर नीला रंग लग गया!",
-        "comedy_sentence_phonetic": "bat-takh kee chonch par nee-laa rang lag ga-yaa!",
-        "comedy_sentence_en": "Blue paint got on Silly Duck's beak!",
+        "comedy_sentence_mr": "लड्डू नहीं—वे चित्र बना रहे हैं, और बत्तख की चोंच पर नीला रंग लग गया!",
+        "comedy_sentence_phonetic": "lad-doo na-heen—way chi-tra ba-naa ra-hay hain, aur bat-takh kee chonch par nee-laa ran-g lag ga-yaa!",
+        "comedy_sentence_en": "Not a ladoo—they are painting a picture, and Duck got blue paint on its beak!",
         "comedy_audio_slug": "ans_04_comedy",
         "routine_choice": {
           "mr": "चित्र",
@@ -709,9 +709,9 @@
           "audio_slug": "qz_04_a"
         },
         "comedy_choice": {
-          "mr": "रंग!",
-          "phonetic": "rang!",
-          "en": "Paint!",
+          "mr": "लड्डू!",
+          "phonetic": "lad-doo!",
+          "en": "Ladoo!",
           "audio_slug": "qz_04_b"
         }
       },
@@ -1077,9 +1077,9 @@
         "vocab_card_visual": "Chubby cream-white Silly Duck (curly head feather) standing joyfully on top of a big round warm-wood classroom drum tapping it with both webbed feet"
       },
       "interactive_quiz": {
-        "question_en": "What are Maya and Leo singing together?",
-        "question_mr": "माया और लिओ मिलकर क्या गा रहे हैं?",
-        "question_phonetic": "Maya aur Leo mil-kar kyaa gaa ra-hay hain?",
+        "question_en": "During music time, what are Maya and Leo doing?",
+        "question_mr": "संगीत के समय माया और लिओ क्या कर रहे हैं?",
+        "question_phonetic": "san-geet kay sa-may Maya aur Leo kyaa kar ra-hay hain?",
         "question_audio_slug": "q_06_song",
         "correct_sentence_mr": "माया और लिओ गाना गा रहे हैं।",
         "correct_sentence_phonetic": "Maya aur Leo gaa-naa gaa ra-hay hain.",
@@ -1090,15 +1090,15 @@
         "comedy_sentence_en": "Silly Duck is dancing on the big drum to play it!",
         "comedy_audio_slug": "ans_06_comedy",
         "routine_choice": {
-          "mr": "गाना",
-          "phonetic": "gaa-naa",
-          "en": "Song",
+          "mr": "गाना गा रहे हैं",
+          "phonetic": "gaa-naa gaa ra-hay hain",
+          "en": "Singing a song",
           "audio_slug": "qz_06_a"
         },
         "comedy_choice": {
-          "mr": "ढोल!",
-          "phonetic": "dhol!",
-          "en": "Drum!",
+          "mr": "ढोल बजा रहे हैं!",
+          "phonetic": "dhol ba-jaa ra-hay hain!",
+          "en": "Playing a drum!",
           "audio_slug": "qz_06_b"
         }
       },
@@ -1289,9 +1289,9 @@
         "correct_sentence_phonetic": "Maya nay ap-naa dib-baa kho-laa.",
         "correct_sentence_en": "Maya opened her lunchbox.",
         "correct_audio_slug": "ans_07_correct",
-        "comedy_sentence_mr": "बत्तख ने एक बड़ा लड्डू उठा लिया!",
-        "comedy_sentence_phonetic": "bat-takh nay ayk ba-daa lad-doo oo-thaa li-yaa!",
-        "comedy_sentence_en": "Silly Duck grabbed a big golden ladoo!",
+        "comedy_sentence_mr": "छुट्टी में छतरी क्यों? माया ने डिब्बा खोला—और बत्तख ने एक बड़ा लड्डू उठा लिया!",
+        "comedy_sentence_phonetic": "chhut-tee mayn chha-tree kyon? Maya nay dib-baa kho-laa—aur bat-takh nay ayk ba-daa lad-doo u-thaa li-yaa!",
+        "comedy_sentence_en": "Why an umbrella at snack time? Maya opened her lunchbox—and Duck grabbed a big ladoo!",
         "comedy_audio_slug": "ans_07_comedy",
         "routine_choice": {
           "mr": "डिब्बा",
@@ -1300,9 +1300,9 @@
           "audio_slug": "qz_07_a"
         },
         "comedy_choice": {
-          "mr": "लड्डू!",
-          "phonetic": "lad-doo!",
-          "en": "Ladoo!",
+          "mr": "छतरी!",
+          "phonetic": "chha-tree!",
+          "en": "Umbrella!",
           "audio_slug": "qz_07_b"
         }
       },
