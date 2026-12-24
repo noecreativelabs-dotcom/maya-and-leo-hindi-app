@@ -1,0 +1,88 @@
+{
+  "app_version": "1.0.0",
+  "has_script": false,
+  "series_title_en": "Maya and Leo Learn Hindi",
+  "series_title_mr": "माया और लिओ हिंदी सीखते हैं",
+  "author_credit": "By Sukhada Fadnavis • Created with Antigravity",
+  "sensory_mode": "calm_non_overstimulating",
+  "lessons": [
+    {
+      "id": "hindi-01-morning-routine",
+      "book_number": 1,
+      "status": "available",
+      "title_mr": "सुबह हो गई!",
+      "title_translit": "Subah Ho Gai!",
+      "title_en": "Morning",
+      "word_count": 20,
+      "spread_count": 10,
+      "data_path": "books/hindi-01-morning-routine/book_data.json",
+      "asset_base": "books/hindi-01-morning-routine/",
+      "cover_image": "books/hindi-01-morning-routine/assets/scenes/cover.jpg",
+      "description": "Wake up, brush teeth, eat warm pohe, pack your school bag — and watch Silly Duck turn every step into comedy!"
+    },
+    {
+      "id": "hindi-02-journey-to-school",
+      "book_number": 2,
+      "status": "coming_soon",
+      "title_mr": "स्कूल का रास्ता",
+      "title_translit": "School Kaa Raastaa",
+      "title_en": "Way to School"
+    },
+    {
+      "id": "hindi-03-at-school",
+      "book_number": 3,
+      "status": "coming_soon",
+      "title_mr": "स्कूल",
+      "title_translit": "School",
+      "title_en": "School"
+    },
+    {
+      "id": "hindi-04-back-home",
+      "book_number": 4,
+      "status": "coming_soon",
+      "title_mr": "शाम का समय",
+      "title_translit": "Shaam Kaa Samay",
+      "title_en": "Evening at Home"
+    },
+    {
+      "id": "hindi-05-night-routine",
+      "book_number": 5,
+      "status": "coming_soon",
+      "title_mr": "शुभ रात्रि!",
+      "title_translit": "Shubh Raatri!",
+      "title_en": "Bedtime"
+    },
+    {
+      "id": "hindi-06-visiting-cousins",
+      "book_number": 6,
+      "status": "coming_soon",
+      "title_mr": "मामा के घर!",
+      "title_translit": "Maamaa Ke Ghar!",
+      "title_en": "At Mama's House"
+    },
+    {
+      "id": "hindi-07-christmas",
+      "book_number": 7,
+      "status": "coming_soon",
+      "title_mr": "क्रिसमस की मस्ती!",
+      "title_translit": "Christmas Kee Mastee!",
+      "title_en": "Christmas with Cousins"
+    },
+    {
+      "id": "hindi-08-disney-world",
+      "book_number": 8,
+      "status": "coming_soon",
+      "title_mr": "डिज़्नी वर्ल्ड की सैर!",
+      "title_translit": "Disney World Kee Sair!",
+      "title_en": "Trip to Disney World"
+    },
+    {
+      "id": "hindi-09-chaand-ka-saath",
+      "book_number": 9,
+      "status": "coming_soon",
+      "title_mr": "चाँद का साथ!",
+      "title_translit": "Chaand Kaa Saath!",
+      "title_en": "The Moon's Company"
+    }
+  ]
+}
