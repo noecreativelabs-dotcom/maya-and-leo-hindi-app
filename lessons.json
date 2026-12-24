@@ -1,5 +1,5 @@
 {
-  "app_version": "1.1.0",
+  "app_version": "1.2.0",
   "has_script": false,
   "series_title_en": "Maya and Leo Learn Hindi",
   "series_title_mr": "माया और लिओ हिंदी सीखते हैं",
@@ -37,10 +37,16 @@
     {
       "id": "hindi-03-at-school",
       "book_number": 3,
-      "status": "coming_soon",
+      "status": "available",
       "title_mr": "स्कूल",
       "title_translit": "School",
-      "title_en": "School"
+      "title_en": "School",
+      "word_count": 20,
+      "spread_count": 10,
+      "data_path": "books/hindi-03-at-school/book_data.json",
+      "asset_base": "books/hindi-03-at-school/",
+      "cover_image": "books/hindi-03-at-school/assets/scenes/cover.jpg",
+      "description": "Sit in the classroom, read picture books, draw with chalk and paint, stack tall blocks, sing with a drum, share ladoos, and swing at recess — with Silly Duck along for every laugh!"
     },
     {
       "id": "hindi-04-back-home",
