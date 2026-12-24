@@ -10,7 +10,7 @@
   "use strict";
 
   const STORAGE_KEY = "maya_leo_hindi_progress_v1";
-  const APP_ASSET_VER = "1.2.1";
+  const APP_ASSET_VER = "1.3.0";
 
   function withVer(url) {
     if (!url || /^(data:|blob:)/i.test(url)) return url;
