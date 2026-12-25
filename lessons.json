@@ -1,5 +1,5 @@
 {
-  "app_version": "1.3.0",
+  "app_version": "1.4.0",
   "has_script": true,
   "series_title_en": "Maya and Leo Learn Hindi",
   "series_title_mr": "माया और लिओ हिंदी सीखते हैं",
@@ -51,10 +51,16 @@
     {
       "id": "hindi-04-back-home",
       "book_number": 4,
-      "status": "coming_soon",
+      "status": "available",
       "title_mr": "शाम का समय",
       "title_translit": "Shaam Kaa Samay",
-      "title_en": "Evening at Home"
+      "title_en": "Evening at Home",
+      "word_count": 20,
+      "spread_count": 10,
+      "data_path": "books/hindi-04-back-home/book_data.json",
+      "asset_base": "books/hindi-04-back-home/",
+      "cover_image": "books/hindi-04-back-home/assets/scenes/cover.jpg",
+      "description": "Come back home, wash hands, eat sweet mango, do homework, play hide-and-seek, water the garden, meet the cat, listen to a story, and share big hugs — with Silly Duck along for every laugh!"
     },
     {
       "id": "hindi-05-night-routine",

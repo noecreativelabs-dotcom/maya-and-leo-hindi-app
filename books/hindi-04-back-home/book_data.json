@@ -1,0 +1,2110 @@
+{
+  "schema_version": "1.5.0",
+  "series": {
+    "id": "maya-and-leo-learn-hindi",
+    "title_en": "Maya and Leo Learn Hindi",
+    "title_mr": "माया और लिओ हिंदी सीखते हैं",
+    "book_number": 4,
+    "next_book_slug": "hindi-05-night-routine",
+    "next_book_title_en": "Bedtime",
+    "author_credit": "By Sukhada Fadnavis • Created with Antigravity",
+    "language_code": "hi-IN",
+    "target_age": "6-8",
+    "layout_mode": "two_word_minimal"
+  },
+  "book": {
+    "slug": "hindi-04-back-home",
+    "title_mr": "शाम का समय",
+    "title_translit": "Shaam Kaa Samay",
+    "title_phonetic": "shaam kaa sa-may",
+    "title_en": "Evening at Home",
+    "subtitle": "A Maya and Leo Learn Hindi Picture Book",
+    "cover_image": "assets/scenes/cover.jpg",
+    "welcome_note": "Read the story right from the pictures! Follow Maya, Leo, Mummy, Calling Bird, and Silly Duck back home for sweet mango, hide-and-seek, garden fun, and cozy family hugs—two everyday Hindi words on every page.",
+    "praise_text": "शाबाश! बहुत अच्छा पढ़ा!"
+  },
+  "app_flow": {
+    "sensory_guidelines": {
+      "philosophy": "calm_non_overstimulating",
+      "no_disruptive_noises": true,
+      "no_buzzers_or_alarms": true,
+      "no_flashing_or_confetti_explosions": true,
+      "audio_style": "Gentle, unhurried warm Hindi speech; zero loud or frantic noises.",
+      "pacing": "Child-led tap pacing with zero countdown timers and warm gentle transitions."
+    },
+    "stage_1_vocab_intro": {
+      "mode": "single_image_cards",
+      "cards_dir": "assets/vocab_cards/"
+    },
+    "stage_2_interactive_story": {
+      "mode": "choice_with_comedy_branch"
+    },
+    "stage_3_full_story_readaloud": {
+      "mode": "calm_leveled_readaloud_with_spotlights",
+      "default_level": "1",
+      "levels_meta": [
+        {
+          "id": "1",
+          "label": "Level 1 · Beginner",
+          "sub": "Short first sentences"
+        },
+        {
+          "id": "2",
+          "label": "Level 2 · Everyday",
+          "sub": "Simple spoken Hindi"
+        },
+        {
+          "id": "3",
+          "label": "Level 3 · Rich",
+          "sub": "Expressive storybook"
+        }
+      ]
+    }
+  },
+  "spreads": [
+    {
+      "page_number": 1,
+      "id": "p01_home",
+      "setting": "entryway",
+      "visual_summary": "Maya and Leo arrive back home to Mom waiting near the front door, while Silly Duck peeks playfully out from behind the open door.",
+      "calling_bird_accessory": "Cozy tiny polka-dot welcome scarf perched on the doorknob",
+      "image": "assets/scenes/scene_01.jpg",
+      "routine_word": {
+        "mr": "घर",
+        "translit": "Ghar",
+        "phonetic": "ghar",
+        "en": "Home",
+        "audio_slug": "mr_01_ghar",
+        "vocab_card_image": "assets/vocab_cards/card_01_ghar.jpg",
+        "vocab_card_visual": "A cozy sunlit cream-walled home exterior with warm terracotta roof, wooden front door, and blooming marigold pot beside the steps"
+      },
+      "comedy_word": {
+        "mr": "दरवाज़ा!",
+        "translit": "Darwaazaa!",
+        "phonetic": "dar-vaa-zaa!",
+        "en": "Door!",
+        "audio_slug": "mr_01_daar",
+        "vocab_card_image": "assets/vocab_cards/card_01_daar.jpg",
+        "vocab_card_visual": "Chubby cream-white Silly Duck (curly top feather) peeking grinning around the edge of a half-open warm honey-wood door"
+      },
+      "interactive_quiz": {
+        "question_en": "Where did Maya and Leo come back to?",
+        "question_mr": "माया और लिओ लौटकर कहाँ आए?",
+        "question_phonetic": "Maya aur Leo laut-kar ka-haan aa-yay?",
+        "question_audio_slug": "q_01_home",
+        "correct_sentence_mr": "माया और लिओ घर आ गए।",
+        "correct_sentence_phonetic": "Maya aur Leo ghar aa ga-yay.",
+        "correct_sentence_en": "Maya and Leo came home.",
+        "correct_audio_slug": "ans_01_correct",
+        "comedy_sentence_mr": "बत्तख दरवाज़े के पीछे से झाँक रही है!",
+        "comedy_sentence_phonetic": "bat-takh dar-vaa-zay kay pee-chhay say jhaank ra-hee hai!",
+        "comedy_sentence_en": "Silly Duck is peeking from behind the door!",
+        "comedy_audio_slug": "ans_01_comedy",
+        "routine_choice": {
+          "mr": "घर",
+          "phonetic": "ghar",
+          "en": "Home",
+          "audio_slug": "qz_01_a"
+        },
+        "comedy_choice": {
+          "mr": "दरवाज़े के पीछे!",
+          "phonetic": "dar-vaa-zay kay pee-chhay!",
+          "en": "Behind the door!",
+          "audio_slug": "qz_01_b"
+        }
+      },
+      "sentence_quiz": {
+        "prompt_en": "Duck is peeking from behind the door!",
+        "target_mr": "बत्तख दरवाज़े के पीछे से झाँक रही है!",
+        "target_phonetic": "bat-takh dar-vaa-zay kay pee-chhay say jhaank ra-hee hai!",
+        "audio_slug": "ans_01_comedy",
+        "spotlight_type": "comedy",
+        "sov_hint_en": "Who (बत्तख) + from behind where (दरवाज़े के पीछे से) + action (झाँक रही है!) at the end!",
+        "tokens": [
+          {
+            "mr": "बत्तख",
+            "phonetic": "bat-takh",
+            "en": "Duck",
+            "audio_slug": "sq_badak"
+          },
+          {
+            "mr": "दरवाज़े के पीछे से",
+            "phonetic": "dar-vaa-zay kay pee-chhay say",
+            "en": "from behind the door",
+            "audio_slug": "sq_daramagun"
+          },
+          {
+            "mr": "झाँक रही है!",
+            "phonetic": "jhaank ra-hee hai!",
+            "en": "is peeking",
+            "audio_slug": "sq_dokavtay"
+          }
+        ],
+        "distractors": [
+          {
+            "mr": "लिओ",
+            "phonetic": "Leo",
+            "en": "Leo",
+            "audio_slug": "sq_leo"
+          },
+          {
+            "mr": "घर",
+            "phonetic": "ghar",
+            "en": "home",
+            "audio_slug": "mr_01_ghar"
+          }
+        ]
+      },
+      "full_story": {
+        "levels": {
+          "1": {
+            "story_mr": "माया और लिओ घर आ गए। मम्मी दरवाज़े के पास खड़ी हैं। बत्तख दरवाज़े के पीछे से झाँक रही है!",
+            "story_phonetic": "Maya aur Leo ghar aa ga-yay. mam-mee dar-vaa-zay kay paas kha-dee hain. bat-takh dar-vaa-zay kay pee-chhay say jhaank ra-hee hai!",
+            "story_en": "Maya and Leo came home. Mom is standing near the door. Duck is peeking from behind the door!",
+            "story_audio_slug": "story_l1_01"
+          },
+          "2": {
+            "story_mr": "स्कूल से माया और लिओ मुस्कुराते हुए घर आ गए। मम्मी ने दरवाज़ा खोला—और बत्तख दरवाज़े के पीछे से धीरे-से झाँक रही है!",
+            "story_phonetic": "school say Maya aur Leo moos-koo-raa-tay hoo-ay ghar aa ga-yay. mam-mee nay dar-vaa-zaa kho-laa—aur bat-takh dar-vaa-zay kay pee-chhay say dhee-ray-say jhaank ra-hee hai!",
+            "story_en": "Maya and Leo came home smiling from school. Mom opened the door—and Duck is peeking gently from behind the door!",
+            "story_audio_slug": "story_l2_01"
+          },
+          "3": {
+            "story_mr": "दोपहर को माया और लिओ स्कूल से खुशी-खुशी घर लौटे। मम्मी ने प्यार से दरवाज़ा खोला, और अधखुले दरवाज़े के पीछे से बत्तख मस्ती करते हुए झाँकने लगी!",
+            "story_phonetic": "do-pa-har ko Maya aur Leo school say khoo-shee-khoo-shee ghar lau-tay. mam-mee nay pyaar say dar-vaa-zaa kho-laa, aur adh-khoo-lay dar-vaa-zay kay pee-chhay say bat-takh mas-tee kar-tay hoo-ay jhaank-nay la-gee!",
+            "story_en": "In the afternoon, Maya and Leo came happily back home from school. Mom lovingly opened the door, and from behind the half-open door Duck playfully peeked out!",
+            "story_audio_slug": "story_l3_01"
+          }
+        },
+        "story_mr": "माया और लिओ घर आ गए। मम्मी दरवाज़े के पास खड़ी हैं। बत्तख दरवाज़े के पीछे से झाँक रही है!",
+        "story_phonetic": "Maya aur Leo ghar aa ga-yay. mam-mee dar-vaa-zay kay paas kha-dee hain. bat-takh dar-vaa-zay kay pee-chhay say jhaank ra-hee hai!",
+        "story_en": "Maya and Leo came home. Mom is standing near the door. Duck is peeking from behind the door!",
+        "story_audio_slug": "story_l1_01",
+        "highlight_words": [
+          "घर",
+          "दरवाज़े",
+          "दरवाज़ा"
+        ],
+        "comedy_split": 0.56
+      },
+      "image_regions": {
+        "routine": {
+          "cx": 33,
+          "cy": 58,
+          "rx": 18,
+          "ry": 30
+        },
+        "comedy": {
+          "cx": 62,
+          "cy": 56,
+          "rx": 9,
+          "ry": 14
+        }
+      },
+      "speech_bubbles": [],
+      "story_beats": [
+        {
+          "id": "kids_home",
+          "type": "routine",
+          "scoped": "handoff",
+          "label_en": "Maya & Leo arrive home",
+          "region": {
+            "cx": 38,
+            "cy": 62,
+            "rx": 12,
+            "ry": 22
+          },
+          "match": {
+            "1": "माया और लिओ घर आ गए।",
+            "2": "स्कूल से माया और लिओ मुस्कुराते हुए घर आ गए।",
+            "3": "माया और लिओ स्कूल से खुशी-खुशी घर लौटे।"
+          }
+        },
+        {
+          "id": "ai_door",
+          "type": "routine",
+          "scoped": "handoff",
+          "label_en": "Mom opens the front door",
+          "region": {
+            "cx": 23,
+            "cy": 56,
+            "rx": 10,
+            "ry": 31
+          },
+          "match": {
+            "1": "मम्मी दरवाज़े के पास खड़ी हैं।",
+            "2": "मम्मी ने दरवाज़ा खोला—",
+            "3": "मम्मी ने प्यार से दरवाज़ा खोला,"
+          }
+        },
+        {
+          "id": "duck_door",
+          "type": "comedy",
+          "scoped": "handoff",
+          "label_en": "Duck peeks behind door",
+          "region": {
+            "cx": 62,
+            "cy": 56,
+            "rx": 9,
+            "ry": 14
+          },
+          "match": {
+            "1": "बत्तख दरवाज़े के पीछे से झाँक रही है!",
+            "2": "और बत्तख दरवाज़े के पीछे से धीरे-से झाँक रही है!",
+            "3": "और अधखुले दरवाज़े के पीछे से बत्तख मस्ती करते हुए झाँकने लगी!"
+          }
+        }
+      ]
+    },
+    {
+      "page_number": 2,
+      "id": "p02_hands_soap",
+      "setting": "bathroom",
+      "visual_summary": "Maya washes her hands at the sink and Leo dries his hands, while slippery pink soap pops out of Silly Duck's hands and flies straight up into the air.",
+      "calling_bird_accessory": "Tiny white spa towel turban perched on the mirror frame",
+      "image": "assets/scenes/scene_02.jpg",
+      "routine_word": {
+        "mr": "हाथ",
+        "translit": "Haath",
+        "phonetic": "haath",
+        "en": "Hands",
+        "audio_slug": "mr_02_haat",
+        "vocab_card_image": "assets/vocab_cards/card_02_haat.jpg",
+        "vocab_card_visual": "Two cheerful clean child's hands lathering gentle shimmering soap bubbles under a warm faucet trickle"
+      },
+      "comedy_word": {
+        "mr": "साबुन!",
+        "translit": "Saabun!",
+        "phonetic": "saa-boon!",
+        "en": "Soap!",
+        "audio_slug": "mr_02_saban",
+        "vocab_card_image": "assets/vocab_cards/card_02_saban.jpg",
+        "vocab_card_visual": "Chubby cream-white Silly Duck (curly top feather) looking up wide-eyed as a slippery pink bar of soap rockets upward with soap bubbles"
+      },
+      "interactive_quiz": {
+        "question_en": "What is Maya washing at the sink?",
+        "question_mr": "माया क्या धो रही है?",
+        "question_phonetic": "Maya kyaa dho ra-hee hai?",
+        "question_audio_slug": "q_02_hands",
+        "correct_sentence_mr": "माया हाथ धो रही है।",
+        "correct_sentence_phonetic": "Maya haath dho ra-hee hai.",
+        "correct_sentence_en": "Maya is washing her hands.",
+        "correct_audio_slug": "ans_02_correct",
+        "comedy_sentence_mr": "बत्तख के हाथों से साबुन फिसल गया। साबुन ऊपर उड़ गया!",
+        "comedy_sentence_phonetic": "bat-takh kay haa-thon say saa-boon phi-sal ga-yaa. saa-boon oo-par ood ga-yaa!",
+        "comedy_sentence_en": "The soap slipped out of Duck's hands. The soap flew up!",
+        "comedy_audio_slug": "ans_02_comedy",
+        "routine_choice": {
+          "mr": "हाथ",
+          "phonetic": "haath",
+          "en": "Hands",
+          "audio_slug": "qz_02_a"
+        },
+        "comedy_choice": {
+          "mr": "साबुन!",
+          "phonetic": "saa-boon!",
+          "en": "Soap!",
+          "audio_slug": "qz_02_b"
+        }
+      },
+      "sentence_quiz": {
+        "prompt_en": "Maya is washing her hands.",
+        "target_mr": "माया हाथ धो रही है।",
+        "target_phonetic": "Maya haath dho ra-hee hai.",
+        "audio_slug": "ans_02_correct",
+        "spotlight_type": "routine",
+        "sov_hint_en": "Who (माया) + what (हाथ) + action (धो रही है।) at the end!",
+        "tokens": [
+          {
+            "mr": "माया",
+            "phonetic": "Maya",
+            "en": "Maya",
+            "audio_slug": "sq_maya"
+          },
+          {
+            "mr": "हाथ",
+            "phonetic": "haath",
+            "en": "hands",
+            "audio_slug": "mr_02_haat"
+          },
+          {
+            "mr": "धो रही है।",
+            "phonetic": "dho ra-hee hai.",
+            "en": "is washing",
+            "audio_slug": "sq_dhutey"
+          }
+        ],
+        "distractors": [
+          {
+            "mr": "साबुन",
+            "phonetic": "saa-boon",
+            "en": "soap",
+            "audio_slug": "mr_02_saban"
+          },
+          {
+            "mr": "लिओ",
+            "phonetic": "Leo",
+            "en": "Leo",
+            "audio_slug": "sq_leo"
+          }
+        ]
+      },
+      "full_story": {
+        "levels": {
+          "1": {
+            "story_mr": "माया हाथ धो रही है। लिओ हाथ पोंछ रहा है। बत्तख के हाथों से साबुन फिसल गया। साबुन ऊपर उड़ गया!",
+            "story_phonetic": "Maya haath dho ra-hee hai. Leo haath ponchh ra-haa hai. bat-takh kay haa-thon say saa-boon phi-sal ga-yaa. saa-boon oo-par ood ga-yaa!",
+            "story_en": "Maya is washing her hands. Leo is wiping his hands. The soap slipped out of Duck's hands. The soap flew up!",
+            "story_audio_slug": "story_l1_02"
+          },
+          "2": {
+            "story_mr": "घर आकर माया साफ़ हाथ धो रही है और लिओ हाथ पोंछ रहा है। बत्तख के हाथों से चिकना साबुन फिसल गया—और सीधा ऊपर उड़ गया!",
+            "story_phonetic": "ghar aa-kar Maya saaf haath dho ra-hee hai aur Leo haath ponchh ra-haa hai. bat-takh kay haa-thon say chik-naa saa-boon phi-sal ga-yaa—aur see-dhaa oo-par ood ga-yaa!",
+            "story_en": "After coming home, Maya washes her hands clean and Leo dries his hands. The slippery soap slipped from Duck's hands—and flew straight up!",
+            "story_audio_slug": "story_l2_02"
+          },
+          "3": {
+            "story_mr": "घर आते ही माया और लिओ ने बाथरूम में अच्छे से हाथ धोए। बत्तख ने भी साबुन उठाया, पर चिकना गुलाबी साबुन उसके हाथों से फिसलकर सीधा हवा में ऊपर उड़ गया!",
+            "story_phonetic": "ghar aa-tay hee Maya aur Leo nay bathroom main ach-chhay say haath dho-ay. bat-takh nay bhee saa-boon oo-thaa-yaa, par chik-naa goo-laa-bee saa-boon oos-kay haa-thon say phi-sal-kar see-dhaa ha-vaa main oo-par ood ga-yaa!",
+            "story_en": "As soon as they came home, Maya and Leo washed their hands clean in the bathroom. Duck grabbed the soap too, but the slippery pink bar shot straight up into the air!",
+            "story_audio_slug": "story_l3_02"
+          }
+        },
+        "story_mr": "माया हाथ धो रही है। लिओ हाथ पोंछ रहा है। बत्तख के हाथों से साबुन फिसल गया। साबुन ऊपर उड़ गया!",
+        "story_phonetic": "Maya haath dho ra-hee hai. Leo haath ponchh ra-haa hai. bat-takh kay haa-thon say saa-boon phi-sal ga-yaa. saa-boon oo-par ood ga-yaa!",
+        "story_en": "Maya is washing her hands. Leo is wiping his hands. The soap slipped out of Duck's hands. The soap flew up!",
+        "story_audio_slug": "story_l1_02",
+        "highlight_words": [
+          "हाथ",
+          "साबुन"
+        ],
+        "comedy_split": 0.56
+      },
+      "image_regions": {
+        "routine": {
+          "cx": 50,
+          "cy": 62,
+          "rx": 16,
+          "ry": 26
+        },
+        "comedy": {
+          "cx": 64,
+          "cy": 38,
+          "rx": 12,
+          "ry": 24
+        }
+      },
+      "speech_bubbles": [],
+      "story_beats": [
+        {
+          "id": "maya_wash",
+          "type": "routine",
+          "scoped": "handoff",
+          "label_en": "Maya washes hands",
+          "region": {
+            "cx": 43,
+            "cy": 62,
+            "rx": 10,
+            "ry": 27
+          },
+          "match": {
+            "1": "माया हाथ धो रही है।",
+            "2": "माया साफ़ हाथ धो रही है"
+          }
+        },
+        {
+          "id": "leo_dry",
+          "type": "routine",
+          "scoped": "handoff",
+          "label_en": "Leo dries hands",
+          "region": {
+            "cx": 59,
+            "cy": 62,
+            "rx": 8,
+            "ry": 24
+          },
+          "match": {
+            "1": "लिओ हाथ पोंछ रहा है।",
+            "2": "और लिओ हाथ पोंछ रहा है।"
+          }
+        },
+        {
+          "id": "kids_wash",
+          "type": "routine",
+          "scoped": "handoff",
+          "label_en": "Maya & Leo wash hands cleanly",
+          "region": {
+            "cx": 50,
+            "cy": 62,
+            "rx": 17,
+            "ry": 28
+          },
+          "match": {
+            "3": "माया और लिओ ने बाथरूम में अच्छे से हाथ धोए।"
+          }
+        },
+        {
+          "id": "duck_soap",
+          "type": "comedy",
+          "scoped": "handoff",
+          "label_en": "Slippery soap slips from Duck",
+          "region": {
+            "cx": 68,
+            "cy": 48,
+            "rx": 8,
+            "ry": 14
+          },
+          "match": {
+            "1": "बत्तख के हाथों से साबुन फिसल गया।",
+            "2": "बत्तख के हाथों से चिकना साबुन फिसल गया—",
+            "3": "बत्तख ने भी साबुन उठाया,"
+          }
+        },
+        {
+          "id": "soap_flies",
+          "type": "comedy",
+          "scoped": "handoff",
+          "label_en": "Pink soap flies upward!",
+          "region": {
+            "cx": 59,
+            "cy": 23,
+            "rx": 7,
+            "ry": 9
+          },
+          "match": {
+            "1": "साबुन ऊपर उड़ गया!",
+            "2": "और सीधा ऊपर उड़ गया!",
+            "3": "पर चिकना गुलाबी साबुन उसके हाथों से फिसलकर सीधा हवा में ऊपर उड़ गया!"
+          }
+        }
+      ]
+    },
+    {
+      "page_number": 3,
+      "id": "p03_mango_table",
+      "setting": "kitchen",
+      "visual_summary": "Mom sets a plate of golden mango on the kitchen table for Maya and Leo, while Silly Duck peeks eagerly upward from under the table edge wanting mango too.",
+      "calling_bird_accessory": "Tiny golden woven sunhat perched on the fruit bowl",
+      "image": "assets/scenes/scene_03.jpg",
+      "routine_word": {
+        "mr": "आम",
+        "translit": "Aam",
+        "phonetic": "aam",
+        "en": "Mango",
+        "audio_slug": "mr_03_aamba",
+        "vocab_card_image": "assets/vocab_cards/card_03_aamba.jpg",
+        "vocab_card_visual": "A bright juicy ripe golden-orange mango and sweet golden mango slices on a small ceramic saucer"
+      },
+      "comedy_word": {
+        "mr": "मेज़!",
+        "translit": "Mez!",
+        "phonetic": "mayz!",
+        "en": "Table!",
+        "audio_slug": "mr_03_table",
+        "vocab_card_image": "assets/vocab_cards/card_03_table.jpg",
+        "vocab_card_visual": "Chubby cream-white Silly Duck (curly top feather) crouched under a warm wooden kitchen table peeking eagerly upward over the edge"
+      },
+      "interactive_quiz": {
+        "question_en": "What sweet treat did Mom place on the table?",
+        "question_mr": "मम्मी ने मेज़ पर मीठा क्या रखा है?",
+        "question_phonetic": "mam-mee nay mayz par mee-thaa kyaa ra-khaa hai?",
+        "question_audio_slug": "q_03_mango",
+        "correct_sentence_mr": "मम्मी ने मेज़ पर आम रखा।",
+        "correct_sentence_phonetic": "mam-mee nay mayz par aam ra-khaa.",
+        "correct_sentence_en": "Mom put mango on the table.",
+        "correct_audio_slug": "ans_03_correct",
+        "comedy_sentence_mr": "प्लेट में गेंद नहीं—मीठा आम है, और बत्तख मेज़ के नीचे से ऊपर झाँक रही है!",
+        "comedy_sentence_phonetic": "plate main gend na-heen—mee-thaa aam hai, aur bat-takh mayz kay nee-chay say oo-par jhaank ra-hee hai!",
+        "comedy_sentence_en": "Not a ball on the plate—it's sweet mango, and Duck is peeking up from under the table!",
+        "comedy_audio_slug": "ans_03_comedy",
+        "routine_choice": {
+          "mr": "आम",
+          "phonetic": "aam",
+          "en": "Mango",
+          "audio_slug": "qz_03_a"
+        },
+        "comedy_choice": {
+          "mr": "गेंद!",
+          "phonetic": "gend!",
+          "en": "Ball!",
+          "audio_slug": "qz_03_b"
+        }
+      },
+      "sentence_quiz": {
+        "prompt_en": "Mom put mango on the table.",
+        "target_mr": "मम्मी ने मेज़ पर आम रखा।",
+        "target_phonetic": "mam-mee nay mayz par aam ra-khaa.",
+        "audio_slug": "ans_03_correct",
+        "spotlight_type": "routine",
+        "sov_hint_en": "Who (मम्मी ने) + where (मेज़ पर) + what (आम) + action (रखा।) at the end!",
+        "tokens": [
+          {
+            "mr": "मम्मी ने",
+            "phonetic": "mam-mee nay",
+            "en": "Mom",
+            "audio_slug": "sq_aaine"
+          },
+          {
+            "mr": "मेज़ पर",
+            "phonetic": "mayz par",
+            "en": "on the table",
+            "audio_slug": "sq_tablavar"
+          },
+          {
+            "mr": "आम",
+            "phonetic": "aam",
+            "en": "mango",
+            "audio_slug": "mr_03_aamba"
+          },
+          {
+            "mr": "रखा।",
+            "phonetic": "ra-khaa.",
+            "en": "put",
+            "audio_slug": "sq_thevla"
+          }
+        ],
+        "distractors": [
+          {
+            "mr": "बत्तख",
+            "phonetic": "bat-takh",
+            "en": "Duck",
+            "audio_slug": "sq_badak"
+          },
+          {
+            "mr": "नीचे",
+            "phonetic": "nee-chay",
+            "en": "under",
+            "audio_slug": "mr_04_khali"
+          }
+        ]
+      },
+      "full_story": {
+        "levels": {
+          "1": {
+            "story_mr": "मम्मी ने मेज़ पर मीठा आम रखा। माया और लिओ आम खा रहे हैं। बत्तख मेज़ के नीचे से ऊपर झाँक रही है!",
+            "story_phonetic": "mam-mee nay mayz par mee-thaa aam ra-khaa. Maya aur Leo aam khaa ra-hay hain. bat-takh mayz kay nee-chay say oo-par jhaank ra-hee hai!",
+            "story_en": "Mom put sweet mango on the table. Maya and Leo are eating mango. Duck is peeking up from under the table!",
+            "story_audio_slug": "story_l1_03"
+          },
+          "2": {
+            "story_mr": "मम्मी ने मेज़ पर मीठा पीला आम रखा। माया और लिओ आम खा रहे हैं—और बत्तख मेज़ के नीचे से ऊपर झाँक रही है, क्योंकि उसे भी आम चाहिए!",
+            "story_phonetic": "mam-mee nay mayz par mee-thaa pee-laa aam ra-khaa. Maya aur Leo aam khaa ra-hay hain—aur bat-takh mayz kay nee-chay say oo-par jhaank ra-hee hai, kyon-ki oo-say bhee aam chaa-hi-yay!",
+            "story_en": "Mom put sweet yellow mango on the table. Maya and Leo are eating mango—and Duck is peeking up from under the table because it wants mango too!",
+            "story_audio_slug": "story_l2_03"
+          },
+          "3": {
+            "story_mr": "रसोई में मम्मी ने मेज़ पर ताज़े मीठे आम के टुकड़े रखे। माया और लिओ मज़े से आम खाने लगे, और बत्तख तो मेज़ के नीचे से ऊपर झाँकते हुए आम की राह देखने लगी!",
+            "story_phonetic": "ra-so-ee main mam-mee nay mayz par taa-zay mee-thay aam kay took-day ra-khay. Maya aur Leo ma-zay say aam khaa-nay la-gay, aur bat-takh to mayz kay nee-chay say oo-par jhaank-tay hoo-ay aam kee raah daykh-nay la-gee!",
+            "story_en": "In the kitchen, Mom placed fresh sweet mango slices on the table. Maya and Leo happily ate their mango, while Duck peeked upward from under the table hoping for a bite too!",
+            "story_audio_slug": "story_l3_03"
+          }
+        },
+        "story_mr": "मम्मी ने मेज़ पर मीठा आम रखा। माया और लिओ आम खा रहे हैं। बत्तख मेज़ के नीचे से ऊपर झाँक रही है!",
+        "story_phonetic": "mam-mee nay mayz par mee-thaa aam ra-khaa. Maya aur Leo aam khaa ra-hay hain. bat-takh mayz kay nee-chay say oo-par jhaank ra-hee hai!",
+        "story_en": "Mom put sweet mango on the table. Maya and Leo are eating mango. Duck is peeking up from under the table!",
+        "story_audio_slug": "story_l1_03",
+        "highlight_words": [
+          "आम",
+          "मेज़"
+        ],
+        "comedy_split": 0.56
+      },
+      "image_regions": {
+        "routine": {
+          "cx": 42,
+          "cy": 50,
+          "rx": 22,
+          "ry": 30
+        },
+        "comedy": {
+          "cx": 64,
+          "cy": 76,
+          "rx": 8,
+          "ry": 18
+        }
+      },
+      "speech_bubbles": [],
+      "story_beats": [
+        {
+          "id": "ai_mango",
+          "type": "routine",
+          "scoped": "handoff",
+          "label_en": "Mom places sweet mango on table",
+          "region": {
+            "cx": 28,
+            "cy": 48,
+            "rx": 14,
+            "ry": 32
+          },
+          "match": {
+            "1": "मम्मी ने मेज़ पर मीठा आम रखा।",
+            "2": "मम्मी ने मेज़ पर मीठा पीला आम रखा।",
+            "3": "मम्मी ने मेज़ पर ताज़े मीठे आम के टुकड़े रखे।"
+          }
+        },
+        {
+          "id": "kids_mango",
+          "type": "routine",
+          "scoped": "handoff",
+          "label_en": "Maya & Leo eat mango slices",
+          "region": {
+            "cx": 50,
+            "cy": 52,
+            "rx": 14,
+            "ry": 22
+          },
+          "match": {
+            "1": "माया और लिओ आम खा रहे हैं।",
+            "2": "माया और लिओ आम खा रहे हैं—",
+            "3": "माया और लिओ मज़े से आम खाने लगे,"
+          }
+        },
+        {
+          "id": "duck_under_table",
+          "type": "comedy",
+          "scoped": "handoff",
+          "label_en": "Duck peeks up from under table",
+          "region": {
+            "cx": 64,
+            "cy": 76,
+            "rx": 8,
+            "ry": 18
+          },
+          "match": {
+            "1": "बत्तख मेज़ के नीचे से ऊपर झाँक रही है!",
+            "2": "और बत्तख मेज़ के नीचे से ऊपर झाँक रही है, क्योंकि उसे भी आम चाहिए!",
+            "3": "और बत्तख तो मेज़ के नीचे से ऊपर झाँकते हुए आम की राह देखने लगी!"
+          }
+        }
+      ]
+    },
+    {
+      "page_number": 4,
+      "id": "p04_homework_under",
+      "setting": "living_room",
+      "visual_summary": "Maya and Leo sit neatly studying at the low living-room table, while Silly Duck sits right under the table playfully balancing and playing with a yellow pencil.",
+      "calling_bird_accessory": "Tiny gold round scholarly spectacles perched on the table edge",
+      "image": "assets/scenes/scene_04.jpg",
+      "routine_word": {
+        "mr": "पढ़ाई",
+        "translit": "Padhaaee",
+        "phonetic": "pa-dhaa-ee",
+        "en": "Study / Homework",
+        "audio_slug": "mr_04_abhyas",
+        "vocab_card_image": "assets/vocab_cards/card_04_abhyas.jpg",
+        "vocab_card_visual": "An open neat picture notebook with a yellow wooden pencil and two colorful crayons resting cleanly on a wooden study table"
+      },
+      "comedy_word": {
+        "mr": "नीचे!",
+        "translit": "Neeche!",
+        "phonetic": "nee-chay!",
+        "en": "Under!",
+        "audio_slug": "mr_04_khali",
+        "vocab_card_image": "assets/vocab_cards/card_04_khali.jpg",
+        "vocab_card_visual": "Chubby cream-white Silly Duck (curly top feather) sitting snugly underneath a wooden table playfully holding a yellow pencil across its beak"
+      },
+      "interactive_quiz": {
+        "question_en": "What are Maya and Leo doing at the table?",
+        "question_mr": "माया और लिओ क्या कर रहे हैं?",
+        "question_phonetic": "Maya aur Leo kyaa kar ra-hay hain?",
+        "question_audio_slug": "q_04_study",
+        "correct_sentence_mr": "माया पढ़ाई कर रही है।",
+        "correct_sentence_phonetic": "Maya pa-dhaa-ee kar ra-hee hai.",
+        "correct_sentence_en": "Maya is studying.",
+        "correct_audio_slug": "ans_04_correct",
+        "comedy_sentence_mr": "माया और लिओ पढ़ाई कर रहे हैं—मस्ती तो मेज़ के नीचे बैठकर बत्तख कर रही है!",
+        "comedy_sentence_phonetic": "Maya aur Leo pa-dhaa-ee kar ra-hay hain—mas-tee to mayz kay nee-chay baith-kar bat-takh kar ra-hee hai!",
+        "comedy_sentence_en": "Maya and Leo are doing homework—it's Duck goofing around under the table!",
+        "comedy_audio_slug": "ans_04_comedy",
+        "routine_choice": {
+          "mr": "पढ़ाई",
+          "phonetic": "pa-dhaa-ee",
+          "en": "Homework",
+          "audio_slug": "qz_04_a"
+        },
+        "comedy_choice": {
+          "mr": "मस्ती!",
+          "phonetic": "mas-tee!",
+          "en": "Goofing around!",
+          "audio_slug": "qz_04_b"
+        }
+      },
+      "sentence_quiz": {
+        "prompt_en": "Maya is studying.",
+        "target_mr": "माया पढ़ाई कर रही है।",
+        "target_phonetic": "Maya pa-dhaa-ee kar ra-hee hai.",
+        "audio_slug": "ans_04_correct",
+        "spotlight_type": "routine",
+        "sov_hint_en": "Who (माया) + what (पढ़ाई) + action (कर रही है।) at the end!",
+        "tokens": [
+          {
+            "mr": "माया",
+            "phonetic": "Maya",
+            "en": "Maya",
+            "audio_slug": "sq_maya"
+          },
+          {
+            "mr": "पढ़ाई",
+            "phonetic": "pa-dhaa-ee",
+            "en": "study / homework",
+            "audio_slug": "mr_04_abhyas"
+          },
+          {
+            "mr": "कर रही है।",
+            "phonetic": "kar ra-hee hai.",
+            "en": "is doing",
+            "audio_slug": "sq_kartey"
+          }
+        ],
+        "distractors": [
+          {
+            "mr": "लिओ",
+            "phonetic": "Leo",
+            "en": "Leo",
+            "audio_slug": "sq_leo"
+          },
+          {
+            "mr": "नीचे!",
+            "phonetic": "nee-chay",
+            "en": "under",
+            "audio_slug": "mr_04_khali"
+          }
+        ]
+      },
+      "full_story": {
+        "levels": {
+          "1": {
+            "story_mr": "माया पढ़ाई कर रही है। लिओ भी पढ़ाई कर रहा है। बत्तख मेज़ के नीचे बैठकर पेंसिल से खेल रही है!",
+            "story_phonetic": "Maya pa-dhaa-ee kar ra-hee hai. Leo bhee pa-dhaa-ee kar ra-haa hai. bat-takh mayz kay nee-chay baith-kar pencil say khayl ra-hee hai!",
+            "story_en": "Maya is studying. Leo is studying too. Duck is sitting under the table playing with a pencil!",
+            "story_audio_slug": "story_l1_04"
+          },
+          "2": {
+            "story_mr": "माया और लिओ मेज़ पर मन लगाकर पढ़ाई कर रहे हैं। और बत्तख मेज़ के नीचे बैठकर पीली पेंसिल से खेल रही है!",
+            "story_phonetic": "Maya aur Leo mayz par man la-gaa-kar pa-dhaa-ee kar ra-hay hain. aur bat-takh mayz kay nee-chay baith-kar pee-lee pencil say khayl ra-hee hai!",
+            "story_en": "Maya and Leo are studying nicely at the table. And Duck is sitting under the table playing with a yellow pencil!",
+            "story_audio_slug": "story_l2_04"
+          },
+          "3": {
+            "story_mr": "दोपहर को माया और लिओ ने शांत बैठकर अपनी पढ़ाई पूरी की। पर बत्तख ने तो मेज़ के नीचे बैठकर पीली पेंसिल चोंच में थामी और मस्त शरारतें शुरू कर दीं!",
+            "story_phonetic": "do-pa-har ko Maya aur Leo nay shaant baith-kar ap-nee pa-dhaa-ee poo-ree kee. par bat-takh nay to mayz kay nee-chay baith-kar pee-lee pencil chonch main thaa-mee aur mas-ta sha-raa-ra-tain shoo-roo kar deen!",
+            "story_en": "In the afternoon, Maya and Leo sat peacefully doing their homework. Meanwhile, Duck tucked itself under the table playing silly tricks with a yellow pencil!",
+            "story_audio_slug": "story_l3_04"
+          }
+        },
+        "story_mr": "माया पढ़ाई कर रही है। लिओ भी पढ़ाई कर रहा है। बत्तख मेज़ के नीचे बैठकर पेंसिल से खेल रही है!",
+        "story_phonetic": "Maya pa-dhaa-ee kar ra-hee hai. Leo bhee pa-dhaa-ee kar ra-haa hai. bat-takh mayz kay nee-chay baith-kar pencil say khayl ra-hee hai!",
+        "story_en": "Maya is studying. Leo is studying too. Duck is sitting under the table playing with a pencil!",
+        "story_audio_slug": "story_l1_04",
+        "highlight_words": [
+          "पढ़ाई",
+          "नीचे"
+        ],
+        "comedy_split": 0.56
+      },
+      "image_regions": {
+        "routine": {
+          "cx": 37,
+          "cy": 62,
+          "rx": 18,
+          "ry": 24
+        },
+        "comedy": {
+          "cx": 72,
+          "cy": 79,
+          "rx": 9,
+          "ry": 15
+        }
+      },
+      "speech_bubbles": [],
+      "story_beats": [
+        {
+          "id": "maya_study",
+          "type": "routine",
+          "scoped": "handoff",
+          "label_en": "Maya studies at table",
+          "region": {
+            "cx": 28,
+            "cy": 62,
+            "rx": 10,
+            "ry": 24
+          },
+          "match": {
+            "1": "माया पढ़ाई कर रही है।"
+          }
+        },
+        {
+          "id": "leo_study",
+          "type": "routine",
+          "scoped": "handoff",
+          "label_en": "Leo studies beside Maya",
+          "region": {
+            "cx": 45,
+            "cy": 62,
+            "rx": 9,
+            "ry": 22
+          },
+          "match": {
+            "1": "लिओ भी पढ़ाई कर रहा है।"
+          }
+        },
+        {
+          "id": "kids_study",
+          "type": "routine",
+          "scoped": "handoff",
+          "label_en": "Maya & Leo study peacefully",
+          "region": {
+            "cx": 37,
+            "cy": 62,
+            "rx": 18,
+            "ry": 25
+          },
+          "match": {
+            "2": "माया और लिओ मेज़ पर मन लगाकर पढ़ाई कर रहे हैं।",
+            "3": "माया और लिओ ने शांत बैठकर अपनी पढ़ाई पूरी की।"
+          }
+        },
+        {
+          "id": "duck_pencil_under",
+          "type": "comedy",
+          "scoped": "handoff",
+          "label_en": "Duck plays with pencil under table",
+          "region": {
+            "cx": 72,
+            "cy": 79,
+            "rx": 9,
+            "ry": 15
+          },
+          "match": {
+            "1": "बत्तख मेज़ के नीचे बैठकर पेंसिल से खेल रही है!",
+            "2": "और बत्तख मेज़ के नीचे बैठकर पीली पेंसिल से खेल रही है!",
+            "3": "पर बत्तख ने तो मेज़ के नीचे बैठकर पीली पेंसिल चोंच में थामी और मस्त शरारतें शुरू कर दीं!"
+          }
+        }
+      ]
+    },
+    {
+      "page_number": 5,
+      "id": "p05_toys_curtain",
+      "setting": "living_room",
+      "visual_summary": "Maya and Leo play with wooden toys on the living-room rug while Silly Duck hides behind the long window curtain with only its two bright orange feet poking out underneath.",
+      "calling_bird_accessory": "Tiny plaid Sherlock detective deerstalker hat pointing at the duck feet",
+      "image": "assets/scenes/scene_05.jpg",
+      "routine_word": {
+        "mr": "खिलौने",
+        "translit": "Khilaune",
+        "phonetic": "khi-lau-nay",
+        "en": "Toys",
+        "audio_slug": "mr_05_khelni",
+        "vocab_card_image": "assets/vocab_cards/card_05_khelni.jpg",
+        "vocab_card_visual": "A colorful wooden toy train and two cheerful painted wooden blocks on a warm woven rug"
+      },
+      "comedy_word": {
+        "mr": "पर्दा!",
+        "translit": "Pardaa!",
+        "phonetic": "par-daa!",
+        "en": "Curtain!",
+        "audio_slug": "mr_05_padada",
+        "vocab_card_image": "assets/vocab_cards/card_05_padada.jpg",
+        "vocab_card_visual": "A long cream-and-gold window curtain with a round hidden duck-shaped bump behind it and two bright orange webbed duck feet sticking out at the bottom"
+      },
+      "interactive_quiz": {
+        "question_en": "What are Maya and Leo playing with on the rug?",
+        "question_mr": "माया और लिओ किससे खेल रहे हैं?",
+        "question_phonetic": "Maya aur Leo kis-say khayl ra-hay hain?",
+        "question_audio_slug": "q_05_toys",
+        "correct_sentence_mr": "माया और लिओ खिलौनों से खेल रहे हैं।",
+        "correct_sentence_phonetic": "Maya aur Leo khi-lau-non say khayl ra-hay hain.",
+        "correct_sentence_en": "Maya and Leo are playing with toys.",
+        "correct_audio_slug": "ans_05_correct",
+        "comedy_sentence_mr": "बत्तख पर्दे के पीछे छिपी है। उसके दो पैर दिख रहे हैं!",
+        "comedy_sentence_phonetic": "bat-takh par-day kay pee-chhay chhi-pee hai. oos-kay do pair dikh ra-hay hain!",
+        "comedy_sentence_en": "Duck is hiding behind the curtain. Its two feet are showing!",
+        "comedy_audio_slug": "ans_05_comedy",
+        "routine_choice": {
+          "mr": "खिलौनों से",
+          "phonetic": "khi-lau-non say",
+          "en": "With toys",
+          "audio_slug": "qz_05_a"
+        },
+        "comedy_choice": {
+          "mr": "पर्दे से!",
+          "phonetic": "par-day say!",
+          "en": "With the curtain!",
+          "audio_slug": "qz_05_b"
+        }
+      },
+      "sentence_quiz": {
+        "prompt_en": "Duck is hiding behind the curtain!",
+        "target_mr": "बत्तख पर्दे के पीछे छिपी है!",
+        "target_phonetic": "bat-takh par-day kay pee-chhay chhi-pee hai!",
+        "audio_slug": "sq_sent_05",
+        "spotlight_type": "comedy",
+        "sov_hint_en": "Who (बत्तख) + behind where (पर्दे के पीछे) + state (छिपी है!) at the end!",
+        "tokens": [
+          {
+            "mr": "बत्तख",
+            "phonetic": "bat-takh",
+            "en": "Duck",
+            "audio_slug": "sq_badak"
+          },
+          {
+            "mr": "पर्दे के पीछे",
+            "phonetic": "par-day kay pee-chhay",
+            "en": "behind the curtain",
+            "audio_slug": "sq_padadyamage"
+          },
+          {
+            "mr": "छिपी है!",
+            "phonetic": "chhi-pee hai!",
+            "en": "is hiding",
+            "audio_slug": "sq_laplay"
+          }
+        ],
+        "distractors": [
+          {
+            "mr": "लिओ",
+            "phonetic": "Leo",
+            "en": "Leo",
+            "audio_slug": "sq_leo"
+          },
+          {
+            "mr": "खिलौने",
+            "phonetic": "khi-lau-nay",
+            "en": "toys",
+            "audio_slug": "mr_05_khelni"
+          }
+        ]
+      },
+      "full_story": {
+        "levels": {
+          "1": {
+            "story_mr": "माया और लिओ खिलौनों से खेल रहे हैं। बत्तख पर्दे के पीछे छिपी है। उसके दो पैर दिख रहे हैं!",
+            "story_phonetic": "Maya aur Leo khi-lau-non say khayl ra-hay hain. bat-takh par-day kay pee-chhay chhi-pee hai. oos-kay do pair dikh ra-hay hain!",
+            "story_en": "Maya and Leo are playing with toys. Duck is hiding behind the curtain. Its two feet are showing!",
+            "story_audio_slug": "story_l1_05"
+          },
+          "2": {
+            "story_mr": "माया और लिओ मज़े से खिलौनों से खेल रहे हैं। अचानक बत्तख पर्दे के पीछे छिप गई—देखो, नीचे उसके दो नारंगी पैर दिख रहे हैं!",
+            "story_phonetic": "Maya aur Leo ma-zay say khi-lau-non say khayl ra-hay hain. a-chaa-nak bat-takh par-day kay pee-chhay chhip ga-ee—day-kho, nee-chay oos-kay do naa-ran-gee pair dikh ra-hay hain!",
+            "story_en": "Maya and Leo are happily playing with toys. Suddenly Duck hid behind the curtain—look, its two orange feet are showing at the bottom!",
+            "story_audio_slug": "story_l2_05"
+          },
+          "3": {
+            "story_mr": "पढ़ाई के बाद माया और लिओ रंगीन खिलौनों से खेलने लगे। बत्तख ने लुका-छिपी शुरू की और वह पर्दे के पीछे छिप गई—पर नीचे से उसके दो नारंगी पैर बिल्कुल साफ़ दिख रहे थे!",
+            "story_phonetic": "pa-dhaa-ee kay baad Maya aur Leo ran-geen khi-lau-non say khayl-nay la-gay. bat-takh nay loo-kaa-chhi-pee shoo-roo kee aur vah par-day kay pee-chhay chhip ga-ee—par nee-chay say oos-kay do naa-ran-gee pair bil-kool saaf dikh ra-hay thay!",
+            "story_en": "After homework, Maya and Leo played with colorful toys on the rug. Duck started hide-and-seek behind the curtain—except its two bright orange feet stuck right out underneath!",
+            "story_audio_slug": "story_l3_05"
+          }
+        },
+        "story_mr": "माया और लिओ खिलौनों से खेल रहे हैं। बत्तख पर्दे के पीछे छिपी है। उसके दो पैर दिख रहे हैं!",
+        "story_phonetic": "Maya aur Leo khi-lau-non say khayl ra-hay hain. bat-takh par-day kay pee-chhay chhi-pee hai. oos-kay do pair dikh ra-hay hain!",
+        "story_en": "Maya and Leo are playing with toys. Duck is hiding behind the curtain. Its two feet are showing!",
+        "story_audio_slug": "story_l1_05",
+        "highlight_words": [
+          "खिलौनों",
+          "पर्दे"
+        ],
+        "comedy_split": 0.56
+      },
+      "image_regions": {
+        "routine": {
+          "cx": 34,
+          "cy": 72,
+          "rx": 18,
+          "ry": 20
+        },
+        "comedy": {
+          "cx": 84,
+          "cy": 72,
+          "rx": 11,
+          "ry": 20
+        }
+      },
+      "speech_bubbles": [],
+      "story_beats": [
+        {
+          "id": "kids_toys",
+          "type": "routine",
+          "scoped": "handoff",
+          "label_en": "Maya & Leo play with toys",
+          "region": {
+            "cx": 34,
+            "cy": 72,
+            "rx": 18,
+            "ry": 20
+          },
+          "match": {
+            "1": "माया और लिओ खिलौनों से खेल रहे हैं।",
+            "2": "माया और लिओ मज़े से खिलौनों से खेल रहे हैं।",
+            "3": "माया और लिओ रंगीन खिलौनों से खेलने लगे।"
+          }
+        },
+        {
+          "id": "duck_curtain",
+          "type": "comedy",
+          "scoped": "handoff",
+          "label_en": "Duck hides behind curtain",
+          "region": {
+            "cx": 86,
+            "cy": 68,
+            "rx": 10,
+            "ry": 20
+          },
+          "match": {
+            "1": "बत्तख पर्दे के पीछे छिपी है।",
+            "2": "अचानक बत्तख पर्दे के पीछे छिप गई—",
+            "3": "बत्तख ने लुका-छिपी शुरू की और वह पर्दे के पीछे छिप गई—"
+          }
+        },
+        {
+          "id": "duck_feet",
+          "type": "comedy",
+          "scoped": "handoff",
+          "label_en": "Two orange feet peek out!",
+          "region": {
+            "cx": 81,
+            "cy": 84,
+            "rx": 7,
+            "ry": 7
+          },
+          "match": {
+            "1": "उसके दो पैर दिख रहे हैं!",
+            "2": "देखो, नीचे उसके दो नारंगी पैर दिख रहे हैं!",
+            "3": "पर नीचे से उसके दो नारंगी पैर बिल्कुल साफ़ दिख रहे थे!"
+          }
+        }
+      ]
+    },
+    {
+      "page_number": 6,
+      "id": "p06_sofa_pillow",
+      "setting": "living_room",
+      "visual_summary": "Playing hide-and-seek, Leo searches behind the sage sofa while Maya giggles pointing at Silly Duck sitting right on top of the sofa underneath a fluffy cream pillow.",
+      "calling_bird_accessory": "Cozy tiny striped nightcap perched on top of the pillow",
+      "image": "assets/scenes/scene_06.jpg",
+      "routine_word": {
+        "mr": "सोफ़ा",
+        "translit": "Sofaa",
+        "phonetic": "sofa",
+        "en": "Sofa",
+        "audio_slug": "mr_06_sofa",
+        "vocab_card_image": "assets/vocab_cards/card_06_sofa.jpg",
+        "vocab_card_visual": "A cozy soft sage-green watercolor living-room sofa with warm cream throw pillows"
+      },
+      "comedy_word": {
+        "mr": "तकिया!",
+        "translit": "Takiyaa!",
+        "phonetic": "ta-ki-yaa!",
+        "en": "Pillow!",
+        "audio_slug": "mr_06_ushi",
+        "vocab_card_image": "assets/vocab_cards/card_06_ushi.jpg",
+        "vocab_card_visual": "Chubby cream-white Silly Duck (curly top feather) sitting deadpan under a big fluffy cream sofa pillow balanced on its head and back"
+      },
+      "interactive_quiz": {
+        "question_en": "Where is Leo looking for Duck?",
+        "question_mr": "लिओ बत्तख को कहाँ ढूँढ रहा है?",
+        "question_phonetic": "Leo bat-takh ko ka-haan dhoondh ra-haa hai?",
+        "question_audio_slug": "q_06_sofa",
+        "correct_sentence_mr": "लिओ सोफ़े के पीछे देख रहा है।",
+        "correct_sentence_phonetic": "Leo sofa kay pee-chhay daykh ra-haa hai.",
+        "correct_sentence_en": "Leo is looking behind the sofa.",
+        "correct_audio_slug": "ans_06_correct",
+        "comedy_sentence_mr": "बत्तख सोफ़े के तकिये के नीचे बैठी है!",
+        "comedy_sentence_phonetic": "bat-takh sofa kay ta-ki-yay kay nee-chay bai-thee hai!",
+        "comedy_sentence_en": "Silly Duck is sitting under the pillow on the sofa!",
+        "comedy_audio_slug": "ans_06_comedy",
+        "routine_choice": {
+          "mr": "सोफ़े के पीछे",
+          "phonetic": "sofa kay pee-chhay",
+          "en": "Behind the sofa",
+          "audio_slug": "qz_06_a"
+        },
+        "comedy_choice": {
+          "mr": "तकिये के नीचे!",
+          "phonetic": "ta-ki-yay kay nee-chay!",
+          "en": "Under the pillow!",
+          "audio_slug": "qz_06_b"
+        }
+      },
+      "sentence_quiz": {
+        "prompt_en": "Leo is looking behind the sofa.",
+        "target_mr": "लिओ सोफ़े के पीछे देख रहा है।",
+        "target_phonetic": "Leo sofa kay pee-chhay daykh ra-haa hai.",
+        "audio_slug": "ans_06_correct",
+        "spotlight_type": "routine",
+        "sov_hint_en": "Who (लिओ) + behind where (सोफ़े के पीछे) + action (देख रहा है।) at the end!",
+        "tokens": [
+          {
+            "mr": "लिओ",
+            "phonetic": "Leo",
+            "en": "Leo",
+            "audio_slug": "sq_leo"
+          },
+          {
+            "mr": "सोफ़े के पीछे",
+            "phonetic": "sofa kay pee-chhay",
+            "en": "behind the sofa",
+            "audio_slug": "sq_sofyamage"
+          },
+          {
+            "mr": "देख रहा है।",
+            "phonetic": "daykh ra-haa hai.",
+            "en": "is looking",
+            "audio_slug": "sq_baghtoy"
+          }
+        ],
+        "distractors": [
+          {
+            "mr": "तकिया!",
+            "phonetic": "ta-ki-yaa",
+            "en": "pillow",
+            "audio_slug": "mr_06_ushi"
+          },
+          {
+            "mr": "बत्तख",
+            "phonetic": "bat-takh",
+            "en": "Duck",
+            "audio_slug": "sq_badak"
+          }
+        ]
+      },
+      "full_story": {
+        "levels": {
+          "1": {
+            "story_mr": "लिओ बत्तख को ढूँढ रहा है। वह सोफ़े के पीछे देख रहा है। बत्तख वहाँ नहीं है! बत्तख सोफ़े के तकिये के नीचे बैठी है!",
+            "story_phonetic": "Leo bat-takh ko dhoondh ra-haa hai. vah sofa kay pee-chhay daykh ra-haa hai. bat-takh va-haan na-heen hai! bat-takh sofa kay ta-ki-yay kay nee-chay bai-thee hai!",
+            "story_en": "Leo is looking for Duck. He is looking behind the sofa. Duck is not there! Duck is sitting under the pillow on the sofa!",
+            "story_audio_slug": "story_l1_06"
+          },
+          "2": {
+            "story_mr": "लुका-छिपी में लिओ बत्तख को ढूँढ रहा है। वह सोफ़े के पीछे देख रहा है, पर बत्तख वहाँ नहीं है! माया हँस पड़ी—बत्तख सोफ़े के तकिये के नीचे छिपकर बैठी है!",
+            "story_phonetic": "loo-kaa-chhi-pee main Leo bat-takh ko dhoondh ra-haa hai. vah sofa kay pee-chhay daykh ra-haa hai, par bat-takh va-haan na-heen hai! Maya hans pa-dee—bat-takh sofa kay ta-ki-yay kay nee-chay chhip-kar bai-thee hai!",
+            "story_en": "In hide-and-seek, Leo is searching for Duck. He looks behind the sofa, but Duck isn't there! Maya laughed—Duck is sitting hidden under the pillow on the sofa!",
+            "story_audio_slug": "story_l2_06"
+          },
+          "3": {
+            "story_mr": "लुका-छिपी के खेल में लिओ हर तरफ़ बत्तख को ढूँढने लगा और सोफ़े के पीछे झुककर देखने लगा। पर माया को तुरंत मज़ाक दिख गया—सोफ़े के नरम तकिये के नीचे बत्तख बिल्कुल चुपचाप बैठी थी!",
+            "story_phonetic": "loo-kaa-chhi-pee kay khayl main Leo har ta-raf bat-takh ko dhoondh-nay la-gaa aur sofa kay pee-chhay jhook-kar daykh-nay la-gaa. par Maya ko too-rant ma-zaak dikh ga-yaa—sofa kay na-ram ta-ki-yay kay nee-chay bat-takh bil-kool choop-chaap bai-thee thee!",
+            "story_en": "During hide-and-seek, Leo searched everywhere and leaned behind the sofa. Maya spotted the trick right away—Duck was sitting completely still under the soft pillow right on top of the sofa!",
+            "story_audio_slug": "story_l3_06"
+          }
+        },
+        "story_mr": "लिओ बत्तख को ढूँढ रहा है। वह सोफ़े के पीछे देख रहा है। बत्तख वहाँ नहीं है! बत्तख सोफ़े के तकिये के नीचे बैठी है!",
+        "story_phonetic": "Leo bat-takh ko dhoondh ra-haa hai. vah sofa kay pee-chhay daykh ra-haa hai. bat-takh va-haan na-heen hai! bat-takh sofa kay ta-ki-yay kay nee-chay bai-thee hai!",
+        "story_en": "Leo is looking for Duck. He is looking behind the sofa. Duck is not there! Duck is sitting under the pillow on the sofa!",
+        "story_audio_slug": "story_l1_06",
+        "highlight_words": [
+          "सोफ़े",
+          "तकिये"
+        ],
+        "comedy_split": 0.56
+      },
+      "image_regions": {
+        "routine": {
+          "cx": 27,
+          "cy": 60,
+          "rx": 15,
+          "ry": 26
+        },
+        "comedy": {
+          "cx": 61,
+          "cy": 56,
+          "rx": 11,
+          "ry": 12
+        }
+      },
+      "speech_bubbles": [],
+      "story_beats": [
+        {
+          "id": "leo_seeks",
+          "type": "routine",
+          "scoped": "handoff",
+          "label_en": "Leo looks behind sofa",
+          "region": {
+            "cx": 33,
+            "cy": 58,
+            "rx": 8,
+            "ry": 18
+          },
+          "match": {
+            "1": "लिओ बत्तख को ढूँढ रहा है। वह सोफ़े के पीछे देख रहा है। बत्तख वहाँ नहीं है!",
+            "2": "लुका-छिपी में लिओ बत्तख को ढूँढ रहा है। वह सोफ़े के पीछे देख रहा है, पर बत्तख वहाँ नहीं है!",
+            "3": "लुका-छिपी के खेल में लिओ हर तरफ़ बत्तख को ढूँढने लगा और सोफ़े के पीछे झुककर देखने लगा।"
+          }
+        },
+        {
+          "id": "maya_points",
+          "type": "routine",
+          "scoped": "handoff",
+          "label_en": "Maya spots Duck with a smile",
+          "region": {
+            "cx": 20,
+            "cy": 63,
+            "rx": 9.5,
+            "ry": 27
+          },
+          "match": {
+            "2": "माया हँस पड़ी—",
+            "3": "पर माया को तुरंत मज़ाक दिख गया—"
+          }
+        },
+        {
+          "id": "duck_cushion",
+          "type": "comedy",
+          "scoped": "handoff",
+          "label_en": "Duck tucked under sofa cushion",
+          "region": {
+            "cx": 61,
+            "cy": 56,
+            "rx": 11,
+            "ry": 12
+          },
+          "match": {
+            "1": "बत्तख सोफ़े के तकिये के नीचे बैठी है!",
+            "2": "बत्तख सोफ़े के तकिये के नीचे छिपकर बैठी है!",
+            "3": "सोफ़े के नरम तकिये के नीचे बत्तख बिल्कुल चुपचाप बैठी थी!"
+          }
+        }
+      ]
+    },
+    {
+      "page_number": 7,
+      "id": "p07_garden_outside",
+      "setting": "backyard_garden",
+      "visual_summary": "Outside in the sunny backyard garden, Maya waters orange marigolds with Leo smiling beside the pots, while Silly Duck stands right under the water spray dancing joyfully.",
+      "calling_bird_accessory": "Tiny bright yellow sun visor perched on the garden wall",
+      "image": "assets/scenes/scene_07.jpg",
+      "routine_word": {
+        "mr": "बगीचा",
+        "translit": "Bageechaa",
+        "phonetic": "ba-gee-chaa",
+        "en": "Garden",
+        "audio_slug": "mr_07_baag",
+        "vocab_card_image": "assets/vocab_cards/card_07_baag.jpg",
+        "vocab_card_visual": "A sunny terracotta flower pot blooming with golden marigolds beside a sage-green watering can on soft green garden grass"
+      },
+      "comedy_word": {
+        "mr": "बाहर!",
+        "translit": "Baahar!",
+        "phonetic": "baa-har!",
+        "en": "Outside!",
+        "audio_slug": "mr_07_baher",
+        "vocab_card_image": "assets/vocab_cards/card_07_baher.jpg",
+        "vocab_card_visual": "Chubby cream-white Silly Duck (curly top feather) dancing joyfully outdoors on green grass under sparkling water droplets"
+      },
+      "interactive_quiz": {
+        "question_en": "Where did Maya and Leo go outside to water the plants?",
+        "question_mr": "माया और लिओ बाहर कहाँ आए?",
+        "question_phonetic": "Maya aur Leo baa-har ka-haan aa-yay?",
+        "question_audio_slug": "q_07_garden",
+        "correct_sentence_mr": "माया और लिओ बाहर बगीचे में आए।",
+        "correct_sentence_phonetic": "Maya aur Leo baa-har ba-gee-chay main aa-yay.",
+        "correct_sentence_en": "Maya and Leo came outside to the garden.",
+        "correct_audio_slug": "ans_07_correct",
+        "comedy_sentence_mr": "बत्तख पानी के नीचे खड़ी हो गई है। वह पानी में नाच रही है!",
+        "comedy_sentence_phonetic": "bat-takh paa-nee kay nee-chay kha-dee ho ga-ee hai. vah paa-nee main naach ra-hee hai!",
+        "comedy_sentence_en": "Duck stood under the water. It's dancing in the water!",
+        "comedy_audio_slug": "ans_07_comedy",
+        "routine_choice": {
+          "mr": "बगीचे में",
+          "phonetic": "ba-gee-chay main",
+          "en": "In the garden",
+          "audio_slug": "qz_07_a"
+        },
+        "comedy_choice": {
+          "mr": "रसोई में!",
+          "phonetic": "ra-so-ee main!",
+          "en": "In the kitchen!",
+          "audio_slug": "qz_07_b"
+        }
+      },
+      "sentence_quiz": {
+        "prompt_en": "Maya is watering the plants.",
+        "target_mr": "माया पौधों को पानी दे रही है।",
+        "target_phonetic": "Maya pau-dhon ko paa-nee day ra-hee hai.",
+        "audio_slug": "sq_sent_07",
+        "spotlight_type": "routine",
+        "sov_hint_en": "Who (माया) + to what (पौधों को) + what (पानी) + action (दे रही है।) at the end!",
+        "tokens": [
+          {
+            "mr": "माया",
+            "phonetic": "Maya",
+            "en": "Maya",
+            "audio_slug": "sq_maya"
+          },
+          {
+            "mr": "पौधों को",
+            "phonetic": "pau-dhon ko",
+            "en": "to the plants",
+            "audio_slug": "sq_jhadanna"
+          },
+          {
+            "mr": "पानी",
+            "phonetic": "paa-nee",
+            "en": "water",
+            "audio_slug": "sq_paani"
+          },
+          {
+            "mr": "दे रही है।",
+            "phonetic": "day ra-hee hai.",
+            "en": "is pouring",
+            "audio_slug": "sq_ghaltey"
+          }
+        ],
+        "distractors": [
+          {
+            "mr": "बाहर!",
+            "phonetic": "baa-har",
+            "en": "outside",
+            "audio_slug": "mr_07_baher"
+          },
+          {
+            "mr": "लिओ",
+            "phonetic": "Leo",
+            "en": "Leo",
+            "audio_slug": "sq_leo"
+          }
+        ]
+      },
+      "full_story": {
+        "levels": {
+          "1": {
+            "story_mr": "शाम को बच्चे बाहर बगीचे में आए। माया पौधों को पानी दे रही है। बत्तख सीधी पानी में खड़ी होकर नाच रही है!",
+            "story_phonetic": "shaam ko bach-chay baa-har ba-gee-chay main aa-yay. Maya pau-dhon ko paa-nee day ra-hee hai. bat-takh see-dhee paa-nee main kha-dee ho-kar naach ra-hee hai!",
+            "story_en": "In the evening, the kids came outside to the garden. Maya is watering the plants. Duck is standing right in the water dancing!",
+            "story_audio_slug": "story_l1_07"
+          },
+          "2": {
+            "story_mr": "शाम को माया और लिओ बाहर बगीचे में आए। माया पौधों को पानी दे रही है—और बत्तख सीधी पानी के नीचे खड़ी होकर नाच रही है!",
+            "story_phonetic": "shaam ko Maya aur Leo baa-har ba-gee-chay main aa-yay. Maya pau-dhon ko paa-nee day ra-hee hai—aur bat-takh see-dhee paa-nee kay nee-chay kha-dee ho-kar naach ra-hee hai!",
+            "story_en": "In the evening, Maya and Leo came outside to the garden. Maya is watering the plants—and Duck is standing right under the water dancing!",
+            "story_audio_slug": "story_l2_07"
+          },
+          "3": {
+            "story_mr": "ठंडी हवा में माया और लिओ घर से बाहर बगीचे में आए। माया ने फूलों के गमलों को पानी दिया, और बत्तख तो सीधी उस फुहार के नीचे खड़ी होकर खुशी से नाचने लगी!",
+            "story_phonetic": "than-dee ha-vaa main Maya aur Leo ghar say baa-har ba-gee-chay main aa-yay. Maya nay phoo-lon kay gam-lon ko paa-nee di-yaa, aur bat-takh to see-dhee oos phoo-haar kay nee-chay kha-dee ho-kar khoo-shee say naach-nay la-gee!",
+            "story_en": "In the cool afternoon breeze, Maya and Leo stepped outside into the garden. Maya watered the flower pots, and Duck hopped right under the gentle shower to dance!",
+            "story_audio_slug": "story_l3_07"
+          }
+        },
+        "story_mr": "शाम को बच्चे बाहर बगीचे में आए। माया पौधों को पानी दे रही है। बत्तख सीधी पानी में खड़ी होकर नाच रही है!",
+        "story_phonetic": "shaam ko bach-chay baa-har ba-gee-chay main aa-yay. Maya pau-dhon ko paa-nee day ra-hee hai. bat-takh see-dhee paa-nee main kha-dee ho-kar naach ra-hee hai!",
+        "story_en": "In the evening, the kids came outside to the garden. Maya is watering the plants. Duck is standing right in the water dancing!",
+        "story_audio_slug": "story_l1_07",
+        "highlight_words": [
+          "बाहर",
+          "बगीचे",
+          "पानी"
+        ],
+        "comedy_split": 0.56
+      },
+      "image_regions": {
+        "routine": {
+          "cx": 42,
+          "cy": 58,
+          "rx": 15,
+          "ry": 28
+        },
+        "comedy": {
+          "cx": 65,
+          "cy": 72,
+          "rx": 10,
+          "ry": 17
+        }
+      },
+      "speech_bubbles": [],
+      "story_beats": [
+        {
+          "id": "kids_garden",
+          "type": "routine",
+          "scoped": "handoff",
+          "label_en": "Kids step outside to garden",
+          "region": {
+            "cx": 42,
+            "cy": 57,
+            "rx": 14,
+            "ry": 29
+          },
+          "match": {
+            "1": "बच्चे बाहर बगीचे में आए।",
+            "2": "माया और लिओ बाहर बगीचे में आए।",
+            "3": "माया और लिओ घर से बाहर बगीचे में आए।"
+          }
+        },
+        {
+          "id": "maya_water_plants",
+          "type": "routine",
+          "scoped": "handoff",
+          "label_en": "Maya waters potted plants",
+          "region": {
+            "cx": 42,
+            "cy": 48,
+            "rx": 14,
+            "ry": 22
+          },
+          "match": {
+            "1": "माया पौधों को पानी दे रही है।",
+            "2": "माया पौधों को पानी दे रही है—",
+            "3": "माया ने फूलों के गमलों को पानी दिया,"
+          }
+        },
+        {
+          "id": "duck_water_dance",
+          "type": "comedy",
+          "scoped": "handoff",
+          "label_en": "Duck dances under water spray",
+          "region": {
+            "cx": 65,
+            "cy": 72,
+            "rx": 10,
+            "ry": 17
+          },
+          "match": {
+            "1": "बत्तख सीधी पानी में खड़ी होकर नाच रही है!",
+            "2": "और बत्तख सीधी पानी के नीचे खड़ी होकर नाच रही है!",
+            "3": "और बत्तख तो सीधी उस फुहार के नीचे खड़ी होकर खुशी से नाचने लगी!"
+          }
+        }
+      ]
+    },
+    {
+      "page_number": 8,
+      "id": "p08_cat_near",
+      "setting": "backyard_garden",
+      "visual_summary": "A slightly on-guard fluffy orange cat sits on the low garden wall; Silly Duck tiptoes too close, the cat lets out a sassy 'Meow!', and Duck quickly hops backward.",
+      "calling_bird_accessory": "Tiny brass explorer binoculars watching from a tree branch",
+      "image": "assets/scenes/scene_08.jpg",
+      "routine_word": {
+        "mr": "बिल्ली",
+        "translit": "Billee",
+        "phonetic": "bil-lee",
+        "en": "Cat",
+        "audio_slug": "mr_08_manjar",
+        "vocab_card_image": "assets/vocab_cards/card_08_manjar.jpg",
+        "vocab_card_visual": "A cute fluffy orange tabby cat sitting alert on a warm sandstone wall with ears perked and curved tail"
+      },
+      "comedy_word": {
+        "mr": "पास!",
+        "translit": "Paas!",
+        "phonetic": "paas!",
+        "en": "Near / Close!",
+        "audio_slug": "mr_08_jawal",
+        "vocab_card_image": "assets/vocab_cards/card_08_jawal.jpg",
+        "vocab_card_visual": "Chubby cream-white Silly Duck (curly top feather) hopping backward in playful surprise with fluttering wings right beside an alert little cat"
+      },
+      "interactive_quiz": {
+        "question_en": "Who is sitting on the garden wall?",
+        "question_mr": "दीवार पर कौन बैठा है?",
+        "question_phonetic": "dee-vaar par kaun bai-thaa hai?",
+        "question_audio_slug": "q_08_cat",
+        "correct_sentence_mr": "दीवार पर एक बिल्ली बैठी है।",
+        "correct_sentence_phonetic": "dee-vaar par ayk bil-lee bai-thee hai.",
+        "correct_sentence_en": "A cat is sitting on the wall.",
+        "correct_audio_slug": "ans_08_correct",
+        "comedy_sentence_mr": "बत्तख बिल्ली के बिल्कुल पास गई। बिल्ली बोली, \"म्याऊँ!\" बत्तख झट से पीछे हट गई!",
+        "comedy_sentence_phonetic": "bat-takh bil-lee kay bil-kool paas ga-ee. bil-lee bo-lee, \"myaa-oon!\" bat-takh jhat say pee-chhay hat ga-ee!",
+        "comedy_sentence_en": "Duck went very close to the cat. The cat said, \"Meow!\" Duck quickly stepped back!",
+        "comedy_audio_slug": "ans_08_comedy",
+        "routine_choice": {
+          "mr": "बिल्ली",
+          "phonetic": "bil-lee",
+          "en": "Cat",
+          "audio_slug": "qz_08_a"
+        },
+        "comedy_choice": {
+          "mr": "बत्तख!",
+          "phonetic": "bat-takh!",
+          "en": "Duck!",
+          "audio_slug": "qz_08_b"
+        }
+      },
+      "sentence_quiz": {
+        "prompt_en": "A cat is sitting on the wall.",
+        "target_mr": "दीवार पर एक बिल्ली बैठी है।",
+        "target_phonetic": "dee-vaar par ayk bil-lee bai-thee hai.",
+        "audio_slug": "ans_08_correct",
+        "spotlight_type": "routine",
+        "sov_hint_en": "Where (दीवार पर) + who (एक बिल्ली) + state (बैठी है।) at the end!",
+        "tokens": [
+          {
+            "mr": "दीवार पर",
+            "phonetic": "dee-vaar par",
+            "en": "on the wall",
+            "audio_slug": "sq_bhintivar"
+          },
+          {
+            "mr": "एक",
+            "phonetic": "ayk",
+            "en": "a",
+            "audio_slug": "sq_ek"
+          },
+          {
+            "mr": "बिल्ली",
+            "phonetic": "bil-lee",
+            "en": "cat",
+            "audio_slug": "mr_08_manjar"
+          },
+          {
+            "mr": "बैठी है।",
+            "phonetic": "bai-thee hai.",
+            "en": "is sitting",
+            "audio_slug": "sq_basliy"
+          }
+        ],
+        "distractors": [
+          {
+            "mr": "लिओ",
+            "phonetic": "Leo",
+            "en": "Leo",
+            "audio_slug": "sq_leo"
+          },
+          {
+            "mr": "पास!",
+            "phonetic": "paas",
+            "en": "near",
+            "audio_slug": "mr_08_jawal"
+          }
+        ]
+      },
+      "full_story": {
+        "levels": {
+          "1": {
+            "story_mr": "दीवार पर एक बिल्ली बैठी है। बत्तख बिल्ली के बिल्कुल पास गई। बिल्ली बोली, \"म्याऊँ!\" बत्तख झट से पीछे हट गई!",
+            "story_phonetic": "dee-vaar par ayk bil-lee bai-thee hai. bat-takh bil-lee kay bil-kool paas ga-ee. bil-lee bo-lee, \"myaa-oon!\" bat-takh jhat say pee-chhay hat ga-ee!",
+            "story_en": "A cat is sitting on the wall. Duck went very close to the cat. The cat said, \"Meow!\" Duck quickly stepped back!",
+            "story_audio_slug": "story_l1_08"
+          },
+          "2": {
+            "story_mr": "बगीचे की दीवार पर एक नारंगी बिल्ली बैठी है। बत्तख धीरे-से बिल्ली के बिल्कुल पास गई—बिल्ली ने चिढ़कर \"म्याऊँ!\" किया और बत्तख झट से पीछे हट गई!",
+            "story_phonetic": "ba-gee-chay kee dee-vaar par ayk naa-ran-gee bil-lee bai-thee hai. bat-takh dhee-ray-say bil-lee kay bil-kool paas ga-ee—bil-lee nay chi-dh-kar \"myaa-oon!\" ki-yaa aur bat-takh jhat say pee-chhay hat ga-ee!",
+            "story_en": "An orange cat is sitting on the garden wall. Duck crept very close to the cat—the cat let out a sassy \"Meow!\" and Duck quickly stepped back!",
+            "story_audio_slug": "story_l2_08"
+          },
+          "3": {
+            "story_mr": "बगीचे की दीवार पर एक नारंगी बिल्ली चौकन्नी होकर बैठी थी। माया और लिओ दूर से ही मुस्कुरा रहे थे, पर बत्तख बिल्कुल पास गई—और बिल्ली के ज़रा नाराज़ होकर \"म्याऊँ!\" करते ही बत्तख उछलकर पीछे हट गई!",
+            "story_phonetic": "ba-gee-chay kee dee-vaar par ayk naa-ran-gee bil-lee chau-kan-nee ho-kar bai-thee thee. Maya aur Leo door say hee moos-koo-raa ra-hay thay, par bat-takh bil-kool paas ga-ee—aur bil-lee kay za-raa naa-raaz ho-kar \"myaa-oon!\" kar-tay hee bat-takh oo-chhal-kar pee-chhay hat ga-ee!",
+            "story_en": "On the garden wall sat an alert orange cat. Maya and Leo smiled politely from a step away, while Duck crept right up close—until a mildly annoyed \"Meow!\" made Duck hop straight backward!",
+            "story_audio_slug": "story_l3_08"
+          }
+        },
+        "story_mr": "दीवार पर एक बिल्ली बैठी है। बत्तख बिल्ली के बिल्कुल पास गई। बिल्ली बोली, \"म्याऊँ!\" बत्तख झट से पीछे हट गई!",
+        "story_phonetic": "dee-vaar par ayk bil-lee bai-thee hai. bat-takh bil-lee kay bil-kool paas ga-ee. bil-lee bo-lee, \"myaa-oon!\" bat-takh jhat say pee-chhay hat ga-ee!",
+        "story_en": "A cat is sitting on the wall. Duck went very close to the cat. The cat said, \"Meow!\" Duck quickly stepped back!",
+        "story_audio_slug": "story_l1_08",
+        "highlight_words": [
+          "बिल्ली",
+          "पास",
+          "पीछे"
+        ],
+        "comedy_split": 0.56
+      },
+      "image_regions": {
+        "routine": {
+          "cx": 65,
+          "cy": 43,
+          "rx": 8,
+          "ry": 11
+        },
+        "comedy": {
+          "cx": 74,
+          "cy": 72,
+          "rx": 10,
+          "ry": 16
+        }
+      },
+      "speech_bubbles": [
+        {
+          "speaker": "cat",
+          "beat": "comedy",
+          "mr": "म्याऊँ!",
+          "en": "Meow!",
+          "x": 64,
+          "y": 22,
+          "tail": "bottom-left"
+        }
+      ],
+      "story_beats": [
+        {
+          "id": "cat_wall",
+          "type": "routine",
+          "scoped": "handoff",
+          "label_en": "Orange cat perched on garden wall",
+          "region": {
+            "cx": 64,
+            "cy": 42,
+            "rx": 8,
+            "ry": 12
+          },
+          "match": {
+            "1": "दीवार पर एक बिल्ली बैठी है।",
+            "2": "बगीचे की दीवार पर एक नारंगी बिल्ली बैठी है।",
+            "3": "बगीचे की दीवार पर एक नारंगी बिल्ली चौकन्नी होकर बैठी थी।"
+          }
+        },
+        {
+          "id": "kids_watch_cat",
+          "type": "routine",
+          "scoped": "handoff",
+          "label_en": "Maya & Leo smile from afar",
+          "region": {
+            "cx": 36,
+            "cy": 56,
+            "rx": 11,
+            "ry": 23
+          },
+          "match": {
+            "3": "माया और लिओ दूर से ही मुस्कुरा रहे थे,"
+          }
+        },
+        {
+          "id": "duck_near_cat",
+          "type": "comedy",
+          "scoped": "handoff",
+          "label_en": "Duck inches up close to cat",
+          "region": {
+            "cx": 71,
+            "cy": 59,
+            "rx": 12,
+            "ry": 23
+          },
+          "match": {
+            "1": "बत्तख बिल्ली के बिल्कुल पास गई। बिल्ली बोली, \"म्याऊँ!\"",
+            "2": "बत्तख धीरे-से बिल्ली के बिल्कुल पास गई—बिल्ली ने चिढ़कर \"म्याऊँ!\" किया",
+            "3": "पर बत्तख बिल्कुल पास गई—"
+          },
+          "bubble": {
+            "mr": "म्याऊँ!",
+            "en": "Meow!",
+            "x": 64,
+            "y": 22
+          }
+        },
+        {
+          "id": "duck_steps_back",
+          "type": "comedy",
+          "scoped": "handoff",
+          "label_en": "Duck hops quickly back",
+          "region": {
+            "cx": 74,
+            "cy": 71,
+            "rx": 10,
+            "ry": 16
+          },
+          "match": {
+            "1": "बत्तख झट से पीछे हट गई!",
+            "2": "और बत्तख झट से पीछे हट गई!",
+            "3": "और बिल्ली के ज़रा नाराज़ होकर \"म्याऊँ!\" करते ही बत्तख उछलकर पीछे हट गई!"
+          }
+        }
+      ]
+    },
+    {
+      "page_number": 9,
+      "id": "p09_story_behind",
+      "setting": "living_room",
+      "visual_summary": "In golden late-afternoon light, Mom sits on the sofa telling a story to Maya and Leo snuggled beside her, while Silly Duck perches right behind Mom's shoulder listening intently.",
+      "calling_bird_accessory": "Cozy burgundy knit beret perched peacefully on the glowing lamp shade",
+      "image": "assets/scenes/scene_09.jpg",
+      "routine_word": {
+        "mr": "कहानी",
+        "translit": "Kahaanee",
+        "phonetic": "ka-haa-nee",
+        "en": "Story",
+        "audio_slug": "mr_09_goshta",
+        "vocab_card_image": "assets/vocab_cards/card_09_goshta.jpg",
+        "vocab_card_visual": "A warm open cozy illustrated storybook glowing softly beside a bedside reading lamp with tiny dreamy golden stars above it"
+      },
+      "comedy_word": {
+        "mr": "पीछे!",
+        "translit": "Peeche!",
+        "phonetic": "pee-chhay!",
+        "en": "Behind!",
+        "audio_slug": "mr_09_mage",
+        "vocab_card_image": "assets/vocab_cards/card_09_mage.jpg",
+        "vocab_card_visual": "Chubby cream-white Silly Duck (curly top feather) peeking wide-eyed over the back top edge of a sage sofa cushion listening eagerly"
+      },
+      "interactive_quiz": {
+        "question_en": "What is Mom telling Maya and Leo?",
+        "question_mr": "मम्मी माया और लिओ को क्या सुना रही हैं?",
+        "question_phonetic": "mam-mee Maya aur Leo ko kyaa soo-naa ra-hee hain?",
+        "question_audio_slug": "q_09_story",
+        "correct_sentence_mr": "मम्मी कहानी सुना रही हैं।",
+        "correct_sentence_phonetic": "mam-mee ka-haa-nee soo-naa ra-hee hain.",
+        "correct_sentence_en": "Mom is telling a story.",
+        "correct_audio_slug": "ans_09_correct",
+        "comedy_sentence_mr": "बत्तख मम्मी के पीछे बैठी है। वह भी कहानी सुन रही है!",
+        "comedy_sentence_phonetic": "bat-takh mam-mee kay pee-chhay bai-thee hai. vah bhee ka-haa-nee soon ra-hee hai!",
+        "comedy_sentence_en": "Duck is sitting behind Mom. It is listening to the story too!",
+        "comedy_audio_slug": "ans_09_comedy",
+        "routine_choice": {
+          "mr": "कहानी",
+          "phonetic": "ka-haa-nee",
+          "en": "Story",
+          "audio_slug": "qz_09_a"
+        },
+        "comedy_choice": {
+          "mr": "गाना!",
+          "phonetic": "gaa-naa!",
+          "en": "Song!",
+          "audio_slug": "qz_09_b"
+        }
+      },
+      "sentence_quiz": {
+        "prompt_en": "Mom is telling a story.",
+        "target_mr": "मम्मी कहानी सुना रही हैं।",
+        "target_phonetic": "mam-mee ka-haa-nee soo-naa ra-hee hain.",
+        "audio_slug": "ans_09_correct",
+        "spotlight_type": "routine",
+        "sov_hint_en": "Who (मम्मी) + what (कहानी) + action (सुना रही हैं।) at the end!",
+        "tokens": [
+          {
+            "mr": "मम्मी",
+            "phonetic": "mam-mee",
+            "en": "Mom",
+            "audio_slug": "sq_aai"
+          },
+          {
+            "mr": "कहानी",
+            "phonetic": "ka-haa-nee",
+            "en": "story",
+            "audio_slug": "mr_09_goshta"
+          },
+          {
+            "mr": "सुना रही हैं।",
+            "phonetic": "soo-naa ra-hee hain.",
+            "en": "is telling",
+            "audio_slug": "sq_sangtey"
+          }
+        ],
+        "distractors": [
+          {
+            "mr": "लिओ",
+            "phonetic": "Leo",
+            "en": "Leo",
+            "audio_slug": "sq_leo"
+          },
+          {
+            "mr": "पीछे!",
+            "phonetic": "pee-chhay",
+            "en": "behind",
+            "audio_slug": "mr_09_mage"
+          }
+        ]
+      },
+      "full_story": {
+        "levels": {
+          "1": {
+            "story_mr": "मम्मी कहानी सुना रही हैं। माया और लिओ पास बैठे हैं। बत्तख मम्मी के पीछे बैठी है। वह भी कहानी सुन रही है!",
+            "story_phonetic": "mam-mee ka-haa-nee soo-naa ra-hee hain. Maya aur Leo paas bai-thay hain. bat-takh mam-mee kay pee-chhay bai-thee hai. vah bhee ka-haa-nee soon ra-hee hai!",
+            "story_en": "Mom is telling a story. Maya and Leo are sitting close. Duck is sitting behind Mom. It is listening to the story too!",
+            "story_audio_slug": "story_l1_09"
+          },
+          "2": {
+            "story_mr": "मम्मी सोफ़े पर बैठकर प्यारी कहानी सुना रही हैं। माया और लिओ पास बैठे हैं—और बत्तख मम्मी के पीछे बैठकर चुपचाप कहानी सुन रही है!",
+            "story_phonetic": "mam-mee sofa par baith-kar pyaa-ree ka-haa-nee soo-naa ra-hee hain. Maya aur Leo paas bai-thay hain—aur bat-takh mam-mee kay pee-chhay baith-kar choop-chaap ka-haa-nee soon ra-hee hai!",
+            "story_en": "Mom is sitting on the sofa telling a lovely story. Maya and Leo sit close—and Duck sits behind Mom listening quietly to the story too!",
+            "story_audio_slug": "story_l2_09"
+          },
+          "3": {
+            "story_mr": "शाम के समय मम्मी ने माया और लिओ को सोफ़े पर पास बिठाकर एक प्यारी कहानी सुनाना शुरू किया। तभी मम्मी के कंधे के पीछे धीरे-से बैठकर बत्तख भी बड़े चाव से कहानी सुनने लगी!",
+            "story_phonetic": "shaam kay sa-may mam-mee nay Maya aur Leo ko sofa par paas bi-thaa-kar ayk pyaa-ree ka-haa-nee soo-naa-naa shoo-roo ki-yaa. ta-bhee mam-mee kay kan-dhay kay pee-chhay dhee-ray-say baith-kar bat-takh bhee ba-day chaav say ka-haa-nee soon-nay la-gee!",
+            "story_en": "In the evening glow, Mom gathered Maya and Leo close on the sofa to read a sweet story. Quietly perched right behind Mom's shoulder, Duck leaned in fascinated to listen too!",
+            "story_audio_slug": "story_l3_09"
+          }
+        },
+        "story_mr": "मम्मी कहानी सुना रही हैं। माया और लिओ पास बैठे हैं। बत्तख मम्मी के पीछे बैठी है। वह भी कहानी सुन रही है!",
+        "story_phonetic": "mam-mee ka-haa-nee soo-naa ra-hee hain. Maya aur Leo paas bai-thay hain. bat-takh mam-mee kay pee-chhay bai-thee hai. vah bhee ka-haa-nee soon ra-hee hai!",
+        "story_en": "Mom is telling a story. Maya and Leo are sitting close. Duck is sitting behind Mom. It is listening to the story too!",
+        "story_audio_slug": "story_l1_09",
+        "highlight_words": [
+          "कहानी",
+          "पास",
+          "पीछे"
+        ],
+        "comedy_split": 0.56
+      },
+      "image_regions": {
+        "routine": {
+          "cx": 50,
+          "cy": 60,
+          "rx": 16,
+          "ry": 26
+        },
+        "comedy": {
+          "cx": 61,
+          "cy": 42,
+          "rx": 9,
+          "ry": 14
+        }
+      },
+      "speech_bubbles": [],
+      "story_beats": [
+        {
+          "id": "ai_story",
+          "type": "routine",
+          "scoped": "handoff",
+          "label_en": "Mom reads a story on sofa",
+          "region": {
+            "cx": 50,
+            "cy": 58,
+            "rx": 10,
+            "ry": 28
+          },
+          "match": {
+            "1": "मम्मी कहानी सुना रही हैं।",
+            "2": "मम्मी सोफ़े पर बैठकर प्यारी कहानी सुना रही हैं।"
+          }
+        },
+        {
+          "id": "ai_kids_story",
+          "type": "routine",
+          "scoped": "handoff",
+          "label_en": "Mom reads story with Maya & Leo",
+          "region": {
+            "cx": 50,
+            "cy": 60,
+            "rx": 17,
+            "ry": 27
+          },
+          "match": {
+            "3": "मम्मी ने माया और लिओ को सोफ़े पर पास बिठाकर एक प्यारी कहानी सुनाना शुरू किया।"
+          }
+        },
+        {
+          "id": "kids_listen",
+          "type": "routine",
+          "scoped": "handoff",
+          "label_en": "Maya & Leo sit close listening",
+          "region": {
+            "cx": 50,
+            "cy": 62,
+            "rx": 16,
+            "ry": 24
+          },
+          "match": {
+            "1": "माया और लिओ पास बैठे हैं।",
+            "2": "माया और लिओ पास बैठे हैं—"
+          }
+        },
+        {
+          "id": "duck_behind",
+          "type": "comedy",
+          "scoped": "handoff",
+          "label_en": "Duck listens from behind Mom",
+          "region": {
+            "cx": 61,
+            "cy": 42,
+            "rx": 9,
+            "ry": 14
+          },
+          "match": {
+            "1": "बत्तख मम्मी के पीछे बैठी है। वह भी कहानी सुन रही है!",
+            "2": "और बत्तख मम्मी के पीछे बैठकर चुपचाप कहानी सुन रही है!",
+            "3": "तभी मम्मी के कंधे के पीछे धीरे-से बैठकर बत्तख भी बड़े चाव से कहानी सुनने लगी!"
+          }
+        }
+      ]
+    },
+    {
+      "page_number": 10,
+      "id": "p10_inside_hug",
+      "setting": "living_room",
+      "visual_summary": "Warm sunset inside the living room: Maya and Leo wrap Mom in a big hug on the rug, and Silly Duck runs right in wrapping both wings around everyone in a giant joyful hug.",
+      "calling_bird_accessory": "Iconic Book 1 French tricolor beret and flowing red silk scarf swooping happily above",
+      "image": "assets/scenes/scene_10.jpg",
+      "routine_word": {
+        "mr": "अंदर",
+        "translit": "Andar",
+        "phonetic": "an-dar",
+        "en": "Inside",
+        "audio_slug": "mr_10_aat",
+        "vocab_card_image": "assets/vocab_cards/card_10_aat.jpg",
+        "vocab_card_visual": "A warm sunlit cozy home living room interior viewed warmly from the doorway with golden lamp glow and soft rug"
+      },
+      "comedy_word": {
+        "mr": "गले लगाना!",
+        "translit": "Gale Lagaanaa!",
+        "phonetic": "ga-lay la-gaa-naa!",
+        "en": "Hug!",
+        "audio_slug": "mr_10_mithi",
+        "vocab_card_image": "assets/vocab_cards/card_10_mithi.jpg",
+        "vocab_card_visual": "Chubby cream-white Silly Duck (curly top feather) spreading both fluffy wings wide with eyes happily closed in a giant loving hug"
+      },
+      "interactive_quiz": {
+        "question_en": "In the evening, where has everyone come?",
+        "question_mr": "शाम को सब कहाँ आ गए हैं?",
+        "question_phonetic": "shaam ko sab ka-haan aa ga-yay hain?",
+        "question_audio_slug": "q_10_inside",
+        "correct_sentence_mr": "सब घर के अंदर आ गए हैं।",
+        "correct_sentence_phonetic": "sab ghar kay an-dar aa ga-yay hain.",
+        "correct_sentence_en": "Everyone has come inside the house.",
+        "correct_audio_slug": "ans_10_correct",
+        "comedy_sentence_mr": "बत्तख भी दौड़कर आई। उसने सबको प्यार से गले लगाया!",
+        "comedy_sentence_phonetic": "bat-takh bhee daud-kar aa-ee. oos-nay sab-ko pyaar say ga-lay la-gaa-yaa!",
+        "comedy_sentence_en": "Duck came running too. It gave everyone a loving hug!",
+        "comedy_audio_slug": "ans_10_comedy",
+        "routine_choice": {
+          "mr": "घर के अंदर",
+          "phonetic": "ghar kay an-dar",
+          "en": "Inside home",
+          "audio_slug": "qz_10_a"
+        },
+        "comedy_choice": {
+          "mr": "आँगन में बाहर!",
+          "phonetic": "aan-gan main baa-har!",
+          "en": "Out in the yard!",
+          "audio_slug": "qz_10_b"
+        }
+      },
+      "sentence_quiz": {
+        "prompt_en": "Everyone has come inside the house.",
+        "target_mr": "सब घर के अंदर आ गए हैं।",
+        "target_phonetic": "sab ghar kay an-dar aa ga-yay hain.",
+        "audio_slug": "ans_10_correct",
+        "spotlight_type": "routine",
+        "sov_hint_en": "Who (सब) + where (घर के अंदर) + action (आ गए हैं।) at the end!",
+        "tokens": [
+          {
+            "mr": "सब",
+            "phonetic": "sab",
+            "en": "everyone",
+            "audio_slug": "sq_sagle"
+          },
+          {
+            "mr": "घर के",
+            "phonetic": "ghar kay",
+            "en": "in the house",
+            "audio_slug": "sq_gharat"
+          },
+          {
+            "mr": "अंदर",
+            "phonetic": "an-dar",
+            "en": "inside",
+            "audio_slug": "mr_10_aat"
+          },
+          {
+            "mr": "आ गए हैं।",
+            "phonetic": "aa ga-yay hain.",
+            "en": "have come",
+            "audio_slug": "sq_aalet"
+          }
+        ],
+        "distractors": [
+          {
+            "mr": "बगीचा",
+            "phonetic": "ba-gee-chaa",
+            "en": "garden",
+            "audio_slug": "mr_07_baag"
+          },
+          {
+            "mr": "गले लगाना!",
+            "phonetic": "ga-lay la-gaa-naa",
+            "en": "hug",
+            "audio_slug": "mr_10_mithi"
+          }
+        ]
+      },
+      "full_story": {
+        "levels": {
+          "1": {
+            "story_mr": "आख़िर में सब घर के अंदर आ गए हैं। माया और लिओ ने मम्मी को गले लगाया। बत्तख ने भी सबको गले लगाया!",
+            "story_phonetic": "aa-khir main sab ghar kay an-dar aa ga-yay hain. Maya aur Leo nay mam-mee ko ga-lay la-gaa-yaa. bat-takh nay bhee sab-ko ga-lay la-gaa-yaa!",
+            "story_en": "Finally everyone has come inside the house. Maya and Leo hugged Mom. Duck hugged everyone too!",
+            "story_audio_slug": "story_l1_10"
+          },
+          "2": {
+            "story_mr": "शाम हो गई, सब घर के अंदर आ गए हैं। माया और लिओ ने मम्मी को प्यार से गले लगाया—और बत्तख ने भी दौड़कर आकर सबको गले लगा लिया!",
+            "story_phonetic": "shaam ho ga-ee, sab ghar kay an-dar aa ga-yay hain. Maya aur Leo nay mam-mee ko pyaar say ga-lay la-gaa-yaa—aur bat-takh nay bhee daud-kar aa-kar sab-ko ga-lay la-gaa li-yaa!",
+            "story_en": "Evening has come and everyone is inside the house. Maya and Leo gave Mom a loving hug—and Duck came running to hug everyone too!",
+            "story_audio_slug": "story_l2_10"
+          },
+          "3": {
+            "story_mr": "बाहर सुनहरी शाम ढल आई और सब अपने प्यारे घर के अंदर आ गए। माया और लिओ ने मम्मी को प्यार से गले लगाया, और बत्तख ने भी पंख फैलाकर दौड़ते हुए आकर सबको गले लगा लिया!",
+            "story_phonetic": "baa-har soo-nah-ree shaam dhal aa-ee aur sab ap-nay pyaa-ray ghar kay an-dar aa ga-yay. Maya aur Leo nay mam-mee ko pyaar say ga-lay la-gaa-yaa, aur bat-takh nay bhee pankh phai-laa-kar daud-tay hoo-ay aa-kar sab-ko ga-lay la-gaa li-yaa!",
+            "story_en": "Golden evening arrived outside and everyone gathered inside their cozy home. Maya and Leo wrapped Mom in a loving hug, and Duck hurried right in spreading its fluffy wings to hug everyone too!",
+            "story_audio_slug": "story_l3_10"
+          }
+        },
+        "story_mr": "आख़िर में सब घर के अंदर आ गए हैं। माया और लिओ ने मम्मी को गले लगाया। बत्तख ने भी सबको गले लगाया!",
+        "story_phonetic": "aa-khir main sab ghar kay an-dar aa ga-yay hain. Maya aur Leo nay mam-mee ko ga-lay la-gaa-yaa. bat-takh nay bhee sab-ko ga-lay la-gaa-yaa!",
+        "story_en": "Finally everyone has come inside the house. Maya and Leo hugged Mom. Duck hugged everyone too!",
+        "story_audio_slug": "story_l1_10",
+        "highlight_words": [
+          "अंदर",
+          "गले लगाया"
+        ],
+        "comedy_split": 0.56
+      },
+      "image_regions": {
+        "routine": {
+          "cx": 52,
+          "cy": 56,
+          "rx": 16,
+          "ry": 28
+        },
+        "comedy": {
+          "cx": 48,
+          "cy": 77,
+          "rx": 10,
+          "ry": 16
+        }
+      },
+      "speech_bubbles": [],
+      "story_beats": [
+        {
+          "id": "all_inside",
+          "type": "routine",
+          "scoped": "handoff",
+          "label_en": "Everyone comes inside",
+          "region": {
+            "cx": 52,
+            "cy": 58,
+            "rx": 18,
+            "ry": 30
+          },
+          "match": {
+            "1": "सब घर के अंदर आ गए हैं।",
+            "2": "सब घर के अंदर आ गए हैं।",
+            "3": "सब अपने प्यारे घर के अंदर आ गए।"
+          }
+        },
+        {
+          "id": "kids_hug_ai",
+          "type": "routine",
+          "scoped": "handoff",
+          "label_en": "Maya & Leo hug Mom",
+          "region": {
+            "cx": 52,
+            "cy": 56,
+            "rx": 14,
+            "ry": 26
+          },
+          "match": {
+            "1": "माया और लिओ ने मम्मी को गले लगाया।",
+            "2": "माया और लिओ ने मम्मी को प्यार से गले लगाया—",
+            "3": "माया और लिओ ने मम्मी को प्यार से गले लगाया,"
+          }
+        },
+        {
+          "id": "duck_hug",
+          "type": "comedy",
+          "scoped": "handoff",
+          "label_en": "Duck joins the big hug",
+          "region": {
+            "cx": 48,
+            "cy": 77,
+            "rx": 10,
+            "ry": 16
+          },
+          "match": {
+            "1": "बत्तख ने भी सबको गले लगाया!",
+            "2": "और बत्तख ने भी दौड़कर आकर सबको गले लगा लिया!",
+            "3": "और बत्तख ने भी पंख फैलाकर दौड़ते हुए आकर सबको गले लगा लिया!"
+          }
+        }
+      ]
+    }
+  ],
+  "language": "hi"
+}
