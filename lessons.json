@@ -1,5 +1,5 @@
 {
-  "app_version": "1.4.0",
+  "app_version": "1.5.0",
   "has_script": true,
   "series_title_en": "Maya and Leo Learn Hindi",
   "series_title_mr": "माया और लिओ हिंदी सीखते हैं",
@@ -65,10 +65,16 @@
     {
       "id": "hindi-05-night-routine",
       "book_number": 5,
-      "status": "coming_soon",
+      "status": "available",
       "title_mr": "शुभ रात्रि!",
       "title_translit": "Shubh Raatri!",
-      "title_en": "Bedtime"
+      "title_en": "Bedtime",
+      "word_count": 20,
+      "spread_count": 10,
+      "data_path": "books/hindi-05-night-routine/book_data.json",
+      "asset_base": "books/hindi-05-night-routine/",
+      "cover_image": "books/hindi-05-night-routine/assets/scenes/cover.jpg",
+      "description": "Watch the moon, eat warm dinner, try on long pajamas, count twinkling stars, yawn wide, snuggle under a soft blanket, and drift into sweet mango dreams — with Silly Duck along for every laugh!"
     },
     {
       "id": "hindi-06-visiting-cousins",
