@@ -10,7 +10,7 @@
   "use strict";
 
   const STORAGE_KEY = "maya_leo_hindi_progress_v1";
-  const APP_ASSET_VER = "1.5.0";
+  const APP_ASSET_VER = "1.5.1";
 
   function withVer(url) {
     if (!url || /^(data:|blob:)/i.test(url)) return url;
@@ -733,7 +733,7 @@
     state.scriptQuizIndex = 0;
     state.scriptQuizPicked = null;
     setView("story");
-    renderStoryPage();
+    renderStoryPage(true);
   }
 
   function openLevelPicker(kind) {
@@ -1378,7 +1378,7 @@
     state.scriptQuizIndex = 0;
     state.scriptQuizPicked = null;
     setView("story");
-    renderStoryPage();
+    renderStoryPage(true);
   }
 
   function renderScriptLessonPills(containerId, onSelect) {
@@ -1682,7 +1682,7 @@
     }
   }
 
-  function renderScriptQuiz() {
+  function renderScriptQuiz(autoSpeak) {
     const sl = getActiveScriptLesson();
     if (!sl || !sl.quiz || !sl.quiz.length) return;
     if (state.scriptQuizIndex >= sl.quiz.length) state.scriptQuizIndex = 0;
@@ -1706,7 +1706,7 @@
         state.scriptQuizIndex = 0;
         state.scriptQuizPicked = null;
         syncModeBar("story");
-        renderScriptQuiz();
+        renderScriptQuiz(true);
       });
     }
 
@@ -1737,7 +1737,7 @@
       `;
       btn.addEventListener("click", () => {
         state.scriptQuizPicked = opt.mr;
-        renderScriptQuiz();
+        renderScriptQuiz(false);
         playScriptAudio(opt.audio_slug, opt.mr, null);
       });
       optsWrap.appendChild(btn);
@@ -1775,16 +1775,21 @@
       if (idx < state.scriptQuizIndex) dot.classList.add("done");
       if (idx === state.scriptQuizIndex) dot.classList.add("current");
       dot.addEventListener("click", () => {
+        if (idx === state.scriptQuizIndex) return;
         stopAudio();
         state.scriptQuizIndex = idx;
         state.scriptQuizPicked = null;
-        renderScriptQuiz();
+        renderScriptQuiz(true);
       });
       dotsWrap.appendChild(dot);
     });
+
+    if (autoSpeak && q.target_audio_slug) {
+      playScriptAudio(q.target_audio_slug, q.target_mr, document.getElementById("btn-scrq-speak"));
+    }
   }
 
-  function renderStoryPage() {
+  function renderStoryPage(autoSpeak) {
     syncQuizLevelButtons();
 
     const isStandaloneScriptQuiz = state.scriptOrigin === "home" && state.quizLevel === "3";
@@ -1814,7 +1819,7 @@
     if (body3) body3.classList.toggle("hidden", activeQuizLevel !== "3");
 
     if (activeQuizLevel === "3") {
-      renderScriptQuiz();
+      renderScriptQuiz(autoSpeak);
       return;
     }
     if (!sp) return;
@@ -1929,10 +1934,18 @@
         state.storyIndex = idx;
         state.storyPickedType = null;
         state.sqState = null;
-        renderStoryPage();
+        renderStoryPage(true);
       });
       dotsWrap.appendChild(dot);
     });
+
+    if (autoSpeak && activeQuizLevel === "1" && qz && qz.question_audio_slug) {
+      playMarathiAudio(
+        qz.question_audio_slug,
+        qz.question_mr,
+        document.getElementById("btn-question-speak")
+      );
+    }
   }
 
   // ---------- Soft Watercolor Spotlight & Dialogue Speech Bubbles ----------
@@ -3166,7 +3179,7 @@
           state.scriptQuizIndex = 0;
           state.scriptQuizPicked = null;
           setView("story");
-          renderStoryPage();
+          renderStoryPage(true);
         });
         if (nextScript) {
           addAction(`Try Next Script (Lesson ${nextScript.lesson_number})`, "secondary-btn", () => {
@@ -3186,7 +3199,7 @@
               state.scriptQuizIndex = 0;
               state.scriptQuizPicked = null;
               setView("story");
-              renderStoryPage();
+              renderStoryPage(true);
             }
           });
         }
@@ -3362,7 +3375,7 @@
         state.scriptQuizIndex = 0;
         state.scriptQuizPicked = null;
         setView("story");
-        renderStoryPage();
+        renderStoryPage(true);
       });
     }
 
@@ -3438,7 +3451,7 @@
         state.storyIndex = 0;
         state.storyPickedType = null;
         setView("story");
-        renderStoryPage();
+        renderStoryPage(true);
       });
     }
 
@@ -3449,7 +3462,7 @@
         state.quizLevel = btn.dataset.quizLevel;
         saveProgress();
         syncQuizLevelButtons();
-        renderStoryPage();
+        renderStoryPage(true);
       });
     });
 
@@ -3519,15 +3532,16 @@
           stopAudio();
           state.scriptQuizIndex -= 1;
           state.scriptQuizPicked = null;
-          renderScriptQuiz();
+          renderScriptQuiz(true);
         }
         return;
       }
       if (state.storyIndex > 0) {
+        stopAudio();
         state.storyIndex -= 1;
         state.storyPickedType = null;
         state.sqState = null;
-        renderStoryPage();
+        renderStoryPage(true);
       }
     });
 
@@ -3539,7 +3553,7 @@
         if (state.scriptQuizIndex < sl.quiz.length - 1) {
           state.scriptQuizIndex += 1;
           state.scriptQuizPicked = null;
-          renderScriptQuiz();
+          renderScriptQuiz(true);
         } else {
           setView("complete");
           renderComplete({ mode: "quiz-3" });
@@ -3547,10 +3561,11 @@
         return;
       }
       if (state.storyIndex < state.bookData.spreads.length - 1) {
+        stopAudio();
         state.storyIndex += 1;
         state.storyPickedType = null;
         state.sqState = null;
-        renderStoryPage();
+        renderStoryPage(true);
       } else {
         setView("complete");
         renderComplete({ mode: `quiz-${state.quizLevel || "1"}` });
@@ -3862,7 +3877,7 @@
   function refreshCurrentView() {
     if (state.view === "vocab") renderVocabCard(false);
     else if (state.view === "script") renderScriptView(false);
-    else if (state.view === "story") renderStoryPage();
+    else if (state.view === "story") renderStoryPage(false);
     else if (state.view === "readaloud") renderReadaloudPage(false);
     else if (state.view === "complete") renderComplete(state.lastCompleteSummary);
   }
